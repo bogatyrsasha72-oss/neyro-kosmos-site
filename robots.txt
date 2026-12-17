@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://neyro-kosmos.netlify.app/sitemap.xml
+Sitemap: https://bogatyrsasha72-oss.github.io/neyro-kosmos-site/sitemap.xml

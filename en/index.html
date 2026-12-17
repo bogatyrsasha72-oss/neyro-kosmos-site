@@ -6,17 +6,17 @@
   <title>NEYROSETI | AI Websites & Projects for Beginners — Guides, Prompts & Books</title>
   <meta name="description" content="Official English hub of NEYROSETI by Alexey Bogatyr: beginner-friendly AI guides, prompt builder, AI tools map, glossary, and practical books.">
   <meta name="robots" content="index, follow">
-  <link rel="canonical" href="https://neyro-kosmos.netlify.app/en/">
-  <link rel="alternate" hreflang="ru" href="https://neyro-kosmos.netlify.app/">
-  <link rel="alternate" hreflang="en" href="https://neyro-kosmos.netlify.app/en/">
-  <link rel="alternate" hreflang="x-default" href="https://neyro-kosmos.netlify.app/">
+  <link rel="canonical" href="https://bogatyrsasha72-oss.github.io/neyro-kosmos-site/en/">
+  <link rel="alternate" hreflang="ru" href="https://bogatyrsasha72-oss.github.io/neyro-kosmos-site/">
+  <link rel="alternate" hreflang="en" href="https://bogatyrsasha72-oss.github.io/neyro-kosmos-site/en/">
+  <link rel="alternate" hreflang="x-default" href="https://bogatyrsasha72-oss.github.io/neyro-kosmos-site/">
   <link rel="icon" type="image/svg+xml" href="../favicon.svg">
   <meta property="og:title" content="NEYROSETI | AI Websites & Projects for Beginners — Guides, Prompts & Books">
   <meta property="og:description" content="Official English hub of NEYROSETI by Alexey Bogatyr: beginner-friendly AI guides, prompt builder, AI tools map, glossary, and practical books.">
   <meta property="og:type" content="website">
-  <meta property="og:url" content="https://neyro-kosmos.netlify.app/en/">
+  <meta property="og:url" content="https://bogatyrsasha72-oss.github.io/neyro-kosmos-site/en/">
   <meta property="og:locale" content="en_US">
-  <meta property="og:image" content="https://neyro-kosmos.netlify.app/cover.jpg">
+  <meta property="og:image" content="https://bogatyrsasha72-oss.github.io/neyro-kosmos-site/cover.jpg">
   
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -199,7 +199,7 @@
         <h2 class="text-2xl font-black text-iceWhite">Message the Author</h2>
         <p class="text-sm text-slate-400">Have a question about AI setup, a topic request, or feedback? Send a message directly below.</p>
       </div>
-      <form id="feedbackFormEn" name="feedback" method="POST" data-netlify="true" netlify-honeypot="bot-field" class="rounded-2xl border border-slate-700/80 bg-space/75 p-5 space-y-3.5">
+      <form id="feedbackFormEn" name="feedback" class="rounded-2xl border border-slate-700/80 bg-space/75 p-5 space-y-3.5">
         <input type="hidden" name="form-name" value="feedback" />
         <p class="hidden"><label>Leave empty: <input name="bot-field" /></label></p>
         <div class="grid grid-cols-1 sm:grid-cols-2 gap-3">
@@ -239,14 +239,21 @@
       if (!f) return;
       f.addEventListener('submit', function (e) {
         e.preventDefault();
-        fetch('/', {
-          method: 'POST',
-          headers: { 'Content-Type': 'application/x-www-form-urlencoded' },
-          body: new URLSearchParams(new FormData(f)).toString()
-        }).then(function (r) {
-          if (r.ok) { f.reset(); if (s) s.classList.remove('hidden'); }
-          else f.submit();
-        }).catch(function () { f.submit(); });
+        var fd = new FormData(f);
+        var text = 'Message from NEYROSETI Hub\n'
+          + 'Name: ' + (fd.get('name') || '') + '\n'
+          + 'Contact: ' + (fd.get('contact') || '') + '\n'
+          + 'Topic: ' + (fd.get('topic') || '') + '\n'
+          + 'Message: ' + (fd.get('message') || '');
+        if (navigator.clipboard && navigator.clipboard.writeText) {
+          navigator.clipboard.writeText(text).catch(function () {});
+        }
+        f.reset();
+        if (s) {
+          s.textContent = 'Copied! Paste your message into the opened VK chat or Telegram.';
+          s.classList.remove('hidden');
+        }
+        window.open('https://vk.com/im?sel=-243820089', '_blank', 'noopener');
       });
     })();
   </script>

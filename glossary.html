@@ -1,0 +1,228 @@
+<!DOCTYPE html>
+<html lang="ru" class="scroll-smooth">
+<head>
+  <title>Словарь ИИ простыми словами для новичков — НЕЙРОСЕТИ</title>
+  <meta name="description" content="Понятный словарь терминов искусственного интеллекта для новичков: промпт, токен, галлюцинации, память, проекты, RAG и ИИ-агенты.">
+  <link rel="canonical" href="https://neyro-kosmos.netlify.app/glossary.html">
+  <meta property="og:title" content="Словарь ИИ простыми словами — НЕЙРОСЕТИ">
+  <meta property="og:description" content="12 главных терминов нейросетей без заумных определений.">
+  <meta property="og:type" content="article">
+  <meta property="og:url" content="https://neyro-kosmos.netlify.app/glossary.html">
+  <meta property="og:locale" content="ru_RU">
+  <meta property="og:image" content="https://neyro-kosmos.netlify.app/cover.jpg">
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          { "@type": "ListItem", "position": 1, "name": "Главная", "item": "https://neyro-kosmos.netlify.app/" },
+          { "@type": "ListItem", "position": 2, "name": "Словарь ИИ", "item": "https://neyro-kosmos.netlify.app/glossary.html" }
+        ]
+      }
+    ]
+  }
+  </script>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="robots" content="index, follow">
+  <link rel="icon" type="image/svg+xml" href="favicon.svg">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
+  <script src="https://cdn.tailwindcss.com/3.4.17"></script>
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          fontFamily: { sans: ['Montserrat', 'system-ui', 'sans-serif'] },
+          colors: {
+            space: '#070B1E',
+            cyanNeon: '#00E5FF',
+            magentaCyber: '#D946EF',
+            blueElectric: '#3B82F6',
+            iceWhite: '#F8FAFC'
+          }
+        }
+      }
+    };
+  </script>
+  <style>
+    body {
+      background:
+        radial-gradient(circle at 15% 15%, rgba(0, 229, 255, 0.14) 0%, transparent 42%),
+        radial-gradient(circle at 85% 20%, rgba(217, 70, 239, 0.14) 0%, transparent 40%),
+        #070B1E;
+      color: #F8FAFC;
+      font-family: 'Montserrat', system-ui, sans-serif;
+    }
+    .glass-card {
+      background: rgba(15, 23, 52, 0.65);
+      backdrop-filter: blur(14px);
+      border: 1px solid rgba(0, 229, 255, 0.22);
+    }
+    .neon-btn {
+      background: linear-gradient(90deg, #00E5FF 0%, #3B82F6 55%, #D946EF 100%);
+      color: #070B1E;
+      font-weight: 800;
+    }
+  </style>
+  <!-- Yandex.Metrika counter -->
+  <script type="text/javascript">
+    (function(m,e,t,r,i,k,a){
+        m[i]=m[i]||function(){(m[i].a=m[i].a||[]).push(arguments)};
+        m[i].l=1*new Date();
+        for (var j = 0; j < document.scripts.length; j++) {if (document.scripts[j].src === r) { return; }
+        k=e.createElement(t),a=e.getElementsByTagName(t)[0],k.async=1,k.src=r,a.parentNode.insertBefore(k,a)
+    })(window, document, 'script', 'https://mc.yandex.ru/metrika/tag.js?id=115129971', 'ym');
+    ym(115129971, 'init', {ssr:true, webvisor:true, clickmap:true, accurateTrackBounce:true, trackLinks:true});
+  </script>
+  <noscript><div><img src="https://mc.yandex.ru/watch/115129971" style="position:absolute; left:-9999px;" alt="" /></div></noscript>
+  <!-- /Yandex.Metrika counter -->
+  <link rel="alternate" hreflang="ru" href="https://neyro-kosmos.netlify.app/glossary.html">
+  <link rel="alternate" hreflang="en" href="https://neyro-kosmos.netlify.app/en/glossary.html">
+  <link rel="alternate" hreflang="x-default" href="https://neyro-kosmos.netlify.app/glossary.html">
+</head>
+<body class="min-h-screen antialiased">
+  <div id="readProgress" class="fixed top-0 left-0 h-1 bg-gradient-to-r from-cyanNeon via-blueElectric to-magentaCyber z-50 transition-all duration-150" style="width:0%"></div>
+  <header class="sticky top-0 z-40 border-b border-cyanNeon/20 bg-space/85 backdrop-blur-md">
+    <div class="max-w-5xl mx-auto px-4 sm:px-6 py-3.5 flex flex-wrap items-center justify-between gap-3">
+      <a href="index.html" class="text-sm font-black text-iceWhite hover:text-cyanNeon transition">← НЕЙРОСЕТИ | Главная</a>
+      <nav class="flex flex-wrap items-center gap-3 sm:gap-4 text-xs font-bold text-slate-300">
+        <a href="articles.html" class="hover:text-cyanNeon transition">Статьи</a>
+        <a href="books.html" class="hover:text-cyanNeon transition">Книги</a>
+        <a href="cases.html" class="hover:text-cyanNeon transition">Кейсы</a>
+        <a href="prompts.html" class="hover:text-cyanNeon transition">Промпты</a>
+        <a href="tools.html" class="hover:text-cyanNeon transition">Карта ИИ</a>
+        <a href="glossary.html" class="hover:text-cyanNeon transition">Словарь</a>
+        <a href="index.html#feedback" class="text-cyanNeon hover:underline">Обратная связь</a>
+        <div class="inline-flex items-center rounded-lg border border-cyanNeon/40 bg-space/80 overflow-hidden text-[11px] font-extrabold"><span class="px-2 py-1 bg-cyanNeon text-space">RU</span><a href="en/glossary.html" class="px-2 py-1 text-slate-300 hover:text-cyanNeon transition">EN</a></div>
+      </nav>
+    </div>
+  </header>
+  <main class="max-w-5xl mx-auto px-4 sm:px-6 py-8 sm:py-12 space-y-8">
+    <div class="flex flex-wrap items-center justify-between gap-2 pb-4 text-xs text-slate-400"><nav aria-label="Хлебные крошки"><a href="index.html" class="hover:text-cyanNeon">Главная</a> <span class="text-slate-600">/</span> <span class="text-slate-200">Словарь ИИ</span></nav></div>
+    <section class="glass-card rounded-3xl p-6 sm:p-8 space-y-6">
+      <div class="space-y-2">
+        <span class="text-xs font-bold uppercase tracking-wider text-cyanNeon">База знаний новичка</span>
+        <h1 class="text-2xl sm:text-4xl font-black text-iceWhite">Словарь ИИ простыми словами</h1>
+        <p class="text-sm text-slate-300">Короткие объяснения терминов, которые чаще всего встречаются в статьях и настройках нейросетей.</p>
+      </div>
+
+      <input id="termSearch" type="search" placeholder="Быстрый поиск по терминам (например: промпт, память, токен)..." class="w-full rounded-xl border border-slate-700 bg-space/90 px-4 py-3 text-sm text-iceWhite placeholder-slate-500 focus:border-cyanNeon focus:outline-none" />
+
+      <div id="termGrid" class="grid grid-cols-1 md:grid-cols-2 gap-4">
+        <article class="term-card rounded-2xl border border-slate-700/80 bg-space/75 p-4 space-y-1.5">
+          <h2 class="font-extrabold text-sm sm:text-base text-cyanNeon">Промпт (Prompt)</h2>
+          <p class="text-xs sm:text-sm text-slate-300 leading-relaxed">Запрос или задание, которое вы пишете нейросети. Чем точнее описана роль, цель и формат ответа, тем лучше результат.</p>
+        </article>
+        <article class="term-card rounded-2xl border border-slate-700/80 bg-space/75 p-4 space-y-1.5">
+          <h2 class="font-extrabold text-sm sm:text-base text-cyanNeon">Токен (Token)</h2>
+          <p class="text-xs sm:text-sm text-slate-300 leading-relaxed">Кусочек слова, которым нейросети «измеряют» объём текста. Примерно 1 русское слово = 2–3 токена.</p>
+        </article>
+        <article class="term-card rounded-2xl border border-slate-700/80 bg-space/75 p-4 space-y-1.5">
+          <h2 class="font-extrabold text-sm sm:text-base text-cyanNeon">Контекстное окно</h2>
+          <p class="text-xs sm:text-sm text-slate-300 leading-relaxed">«Краткосрочная память» текущего чата: сколько текста, файлов и истории диалога модель удерживает за один раз.</p>
+        </article>
+        <article class="term-card rounded-2xl border border-slate-700/80 bg-space/75 p-4 space-y-1.5">
+          <h2 class="font-extrabold text-sm sm:text-base text-cyanNeon">Галлюцинации ИИ</h2>
+          <p class="text-xs sm:text-sm text-slate-300 leading-relaxed">Ситуация, когда нейросеть уверенно придумывает несуществующий факт, дату или ссылку. Важные цифры всегда проверяйте.</p>
+        </article>
+        <article class="term-card rounded-2xl border border-slate-700/80 bg-space/75 p-4 space-y-1.5">
+          <h2 class="font-extrabold text-sm sm:text-base text-cyanNeon">Custom Instructions</h2>
+          <p class="text-xs sm:text-sm text-slate-300 leading-relaxed">Постоянные пользовательские инструкции в ChatGPT: кто вы и как модель должна вам отвечать в каждом новом чате.</p>
+        </article>
+        <article class="term-card rounded-2xl border border-slate-700/80 bg-space/75 p-4 space-y-1.5">
+          <h2 class="font-extrabold text-sm sm:text-base text-cyanNeon">Память (Memory)</h2>
+          <p class="text-xs sm:text-sm text-slate-300 leading-relaxed">Долгосрочная память ассистента между разными диалогами: сохраняет важные факты о вас и ваших проектах.</p>
+        </article>
+        <article class="term-card rounded-2xl border border-slate-700/80 bg-space/75 p-4 space-y-1.5">
+          <h2 class="font-extrabold text-sm sm:text-base text-cyanNeon">Проекты (Projects)</h2>
+          <p class="text-xs sm:text-sm text-slate-300 leading-relaxed">Отдельные рабочие папки в ChatGPT и других ИИ со своими загруженными файлами, историей и правилами.</p>
+        </article>
+        <article class="term-card rounded-2xl border border-slate-700/80 bg-space/75 p-4 space-y-1.5">
+          <h2 class="font-extrabold text-sm sm:text-base text-cyanNeon">Временный чат (Temporary Chat)</h2>
+          <p class="text-xs sm:text-sm text-slate-300 leading-relaxed">Приватный диалог «на один раз»: не попадает в историю, не меняет память и не используется для обучения моделей.</p>
+        </article>
+        <article class="term-card rounded-2xl border border-slate-700/80 bg-space/75 p-4 space-y-1.5">
+          <h2 class="font-extrabold text-sm sm:text-base text-cyanNeon">RAG (поиск по своим файлам)</h2>
+          <p class="text-xs sm:text-sm text-slate-300 leading-relaxed">Подход, когда ИИ отвечает не «из головы», а находит точные фрагменты из ваших загруженных документов, PDF или базы знаний.</p>
+        </article>
+        <article class="term-card rounded-2xl border border-slate-700/80 bg-space/75 p-4 space-y-1.5">
+          <h2 class="font-extrabold text-sm sm:text-base text-cyanNeon">Мультимодальность</h2>
+          <p class="text-xs sm:text-sm text-slate-300 leading-relaxed">Способность одной нейросети понимать сразу несколько форматов: текст, картинки, голос, таблицы и видео.</p>
+        </article>
+        <article class="term-card rounded-2xl border border-slate-700/80 bg-space/75 p-4 space-y-1.5">
+          <h2 class="font-extrabold text-sm sm:text-base text-cyanNeon">ИИ-агент</h2>
+          <p class="text-xs sm:text-sm text-slate-300 leading-relaxed">Продвинутый помощник, который не просто отвечает текстом, а сам выполняет цепочку действий: ищет, сравнивает, заполняет таблицы.</p>
+        </article>
+        <article class="term-card rounded-2xl border border-slate-700/80 bg-space/75 p-4 space-y-1.5">
+          <h2 class="font-extrabold text-sm sm:text-base text-cyanNeon">Системный промпт</h2>
+          <p class="text-xs sm:text-sm text-slate-300 leading-relaxed">Скрытая или базовая установка для модели, которая задаёт её правила поведения ещё до первого сообщения пользователя.</p>
+        </article>
+      </div>
+    </section>
+
+    <section class="glass-card rounded-3xl p-6 sm:p-7 flex flex-wrap items-center justify-between gap-4">
+      <div class="space-y-1">
+        <h2 class="text-lg font-black text-iceWhite">Переходите от теории к практике</h2>
+        <p class="text-xs sm:text-sm text-slate-300">Попробуйте собрать свой первый запрос в конструкторе промптов.</p>
+      </div>
+      <a href="prompts.html" class="neon-btn px-4 py-2.5 rounded-xl text-xs">Открыть конструктор промптов</a>
+    </section>
+  </main>
+  <section class="max-w-5xl mx-auto px-4 sm:px-6 pb-8">
+    <div class="glass-card rounded-3xl p-5 sm:p-6 flex flex-wrap items-center justify-between gap-4">
+      <div class="space-y-1">
+        <span class="text-[11px] font-bold uppercase tracking-wider text-cyanNeon">Читайте нас там, где удобно</span>
+        <p class="text-xs sm:text-sm text-slate-300">Новые гайды, разборы и анонсы книг выходят на всех площадках проекта.</p>
+      </div>
+      <div class="flex flex-wrap gap-2.5 text-xs font-bold">
+        <a href="https://vk.ru/neyro_kosmos" target="_blank" rel="noopener noreferrer" class="px-3.5 py-2 rounded-xl border border-cyanNeon/40 bg-space/80 hover:bg-cyanNeon/15 text-iceWhite transition">ВКонтакте</a>
+        <a href="https://dzen.ru/neyro_kosmos" target="_blank" rel="noopener noreferrer" class="px-3.5 py-2 rounded-xl border border-cyanNeon/40 bg-space/80 hover:bg-cyanNeon/15 text-iceWhite transition">Дзен</a>
+        <a href="https://t.me/neyro_kosmos" target="_blank" rel="noopener noreferrer" class="px-3.5 py-2 rounded-xl border border-cyanNeon/40 bg-space/80 hover:bg-cyanNeon/15 text-iceWhite transition">Telegram</a>
+        <a href="https://max.ru/channel_neyro_kosmos" target="_blank" rel="noopener noreferrer" class="px-3.5 py-2 rounded-xl border border-magentaCyber/40 bg-space/80 hover:bg-magentaCyber/15 text-iceWhite transition">MAX</a>
+      </div>
+    </div>
+  </section>
+  <footer class="border-t border-slate-800 bg-space/90 py-6">
+    <div class="max-w-5xl mx-auto px-4 sm:px-6 flex flex-col sm:flex-row items-center justify-between gap-3 text-xs text-slate-400">
+      <span>© 2026 НЕЙРОСЕТИ | Сайты и проекты с ИИ для новичков • Алексей Богатырь</span>
+      <div class="flex flex-wrap items-center gap-4">
+        <a href="articles.html" class="hover:text-cyanNeon transition">Статьи</a>
+        <a href="books.html" class="hover:text-cyanNeon transition">Книги</a>
+        <a href="prompts.html" class="hover:text-cyanNeon transition">Промпты</a>
+        <a href="rss.xml" class="hover:text-cyanNeon transition">RSS</a>
+        <a href="index.html#feedback" class="text-cyanNeon hover:underline">Обратная связь</a>
+      </div>
+    </div>
+  </footer>
+  <script>
+    document.getElementById('termSearch').addEventListener('input', function (e) {
+      var q = e.target.value.trim().toLowerCase();
+      document.querySelectorAll('.term-card').forEach(function (card) {
+        card.style.display = card.textContent.toLowerCase().indexOf(q) !== -1 ? '' : 'none';
+      });
+    });
+  </script>
+  <button id="backToTopBtn" type="button" aria-label="Наверх" class="fixed bottom-5 right-5 z-40 hidden w-11 h-11 rounded-full bg-space/90 border border-cyanNeon/50 text-cyanNeon hover:bg-cyanNeon hover:text-space font-black shadow-lg transition cursor-pointer">↑</button>
+  <script>
+    (function () {
+      var bar = document.getElementById('readProgress');
+      var topBtn = document.getElementById('backToTopBtn');
+      window.addEventListener('scroll', function () {
+        var h = document.documentElement;
+        var st = h.scrollTop || document.body.scrollTop;
+        var sh = h.scrollHeight - h.clientHeight;
+        if (bar && sh > 0) bar.style.width = Math.min(100, (st / sh) * 100) + '%';
+        if (topBtn) {
+          if (st > 320) topBtn.classList.remove('hidden');
+          else topBtn.classList.add('hidden');
+        }
+      });
+      if (topBtn) topBtn.addEventListener('click', function () { window.scrollTo({ top: 0, behavior: 'smooth' }); });
+    })();
+  </script>
+</body>
+</html>

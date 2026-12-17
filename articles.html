@@ -1,0 +1,266 @@
+<!DOCTYPE html>
+<html lang="ru" class="scroll-smooth">
+<head>
+  <title>Статьи и публикации по нейросетям — НЕЙРОСЕТИ</title>
+  <meta name="description" content="Все статьи и пошаговые разборы проекта НЕЙРОСЕТИ: настройка ChatGPT, Google + ИИ, обзоры сервисов, промпты и запуск проектов.">
+  <link rel="canonical" href="https://neyro-kosmos.netlify.app/articles.html">
+  <link rel="alternate" hreflang="ru" href="https://neyro-kosmos.netlify.app/articles.html">
+  <link rel="alternate" hreflang="en" href="https://neyro-kosmos.netlify.app/en/articles.html">
+  <meta property="og:title" content="Статьи и публикации по нейросетям — НЕЙРОСЕТИ">
+  <meta property="og:description" content="Пошаговые инструкции, обзоры и практические кейсы для новичков.">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://neyro-kosmos.netlify.app/articles.html">
+  <meta property="og:locale" content="ru_RU">
+  <meta property="og:image" content="https://neyro-kosmos.netlify.app/cover.jpg">
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="robots" content="index, follow">
+  <link rel="icon" type="image/svg+xml" href="favicon.svg">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
+  <script src="https://cdn.tailwindcss.com/3.4.17"></script>
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          fontFamily: { sans: ['Montserrat', 'system-ui', 'sans-serif'] },
+          colors: {
+            space: '#070B1E',
+            cyanNeon: '#00E5FF',
+            magentaCyber: '#D946EF',
+            blueElectric: '#3B82F6',
+            iceWhite: '#F8FAFC'
+          }
+        }
+      }
+    };
+  </script>
+  <style>
+    body {
+      background:
+        radial-gradient(circle at 15% 15%, rgba(0, 229, 255, 0.14) 0%, transparent 42%),
+        radial-gradient(circle at 85% 20%, rgba(217, 70, 239, 0.14) 0%, transparent 40%),
+        #070B1E;
+      color: #F8FAFC;
+      font-family: 'Montserrat', system-ui, sans-serif;
+    }
+    .glass-card {
+      background: rgba(15, 23, 52, 0.65);
+      backdrop-filter: blur(14px);
+      border: 1px solid rgba(0, 229, 255, 0.22);
+    }
+    .neon-btn {
+      background: linear-gradient(90deg, #00E5FF 0%, #3B82F6 55%, #D946EF 100%);
+      color: #070B1E;
+      font-weight: 800;
+    }
+  </style>
+  <!-- Yandex.Metrika counter -->
+  <script type="text/javascript">
+    (function(m,e,t,r,i,k,a){
+        m[i]=m[i]||function(){(m[i].a=m[i].a||[]).push(arguments)};
+        m[i].l=1*new Date();
+        for (var j = 0; j < document.scripts.length; j++) {if (document.scripts[j].src === r) { return; }}
+        k=e.createElement(t),a=e.getElementsByTagName(t)[0],k.async=1,k.src=r,a.parentNode.insertBefore(k,a)
+    })(window, document, 'script', 'https://mc.yandex.ru/metrika/tag.js?id=115129971', 'ym');
+    ym(115129971, 'init', {ssr:true, webvisor:true, clickmap:true, accurateTrackBounce:true, trackLinks:true});
+  </script>
+  <noscript><div><img src="https://mc.yandex.ru/watch/115129971" style="position:absolute; left:-9999px;" alt="" /></div></noscript>
+  <!-- /Yandex.Metrika counter -->
+  <link rel="alternate" type="application/rss+xml" title="НЕЙРОСЕТИ RSS" href="https://neyro-kosmos.netlify.app/rss.xml">
+</head>
+<body class="min-h-screen antialiased">
+  <div id="readProgress" class="fixed top-0 left-0 h-1 bg-gradient-to-r from-cyanNeon via-blueElectric to-magentaCyber z-50 transition-all duration-150" style="width:0%"></div>
+  <header class="sticky top-0 z-40 border-b border-cyanNeon/20 bg-space/85 backdrop-blur-md">
+    <div class="max-w-5xl mx-auto px-4 sm:px-6 py-3.5 flex flex-wrap items-center justify-between gap-3">
+      <a href="index.html" class="text-sm font-black text-iceWhite hover:text-cyanNeon transition">← НЕЙРОСЕТИ | Главная</a>
+      <nav class="flex flex-wrap items-center gap-3 sm:gap-4 text-xs font-bold text-slate-300">
+        <a href="articles.html" class="hover:text-cyanNeon transition">Статьи</a>
+        <a href="books.html" class="hover:text-cyanNeon transition">Книги</a>
+        <a href="cases.html" class="hover:text-cyanNeon transition">Кейсы</a>
+        <a href="prompts.html" class="hover:text-cyanNeon transition">Промпты</a>
+        <a href="tools.html" class="hover:text-cyanNeon transition">Карта ИИ</a>
+        <a href="glossary.html" class="hover:text-cyanNeon transition">Словарь</a>
+        <a href="index.html#feedback" class="text-cyanNeon hover:underline">Обратная связь</a>
+        <div class="inline-flex items-center rounded-lg border border-cyanNeon/40 bg-space/80 overflow-hidden text-[11px] font-extrabold"><span class="px-2 py-1 bg-cyanNeon text-space">RU</span><a href="en/articles.html" class="px-2 py-1 text-slate-300 hover:text-cyanNeon transition">EN</a></div>
+      </nav>
+    </div>
+  </header>
+  <main class="max-w-5xl mx-auto px-4 sm:px-6 py-8 sm:py-12 space-y-8">
+    <div class="flex flex-wrap items-center justify-between gap-2 pb-4 text-xs text-slate-400"><nav aria-label="Хлебные крошки"><a href="index.html" class="hover:text-cyanNeon">Главная</a> <span class="text-slate-600">/</span> <span class="text-slate-200">Статьи и публикации</span></nav><div class="inline-flex items-center gap-1.5 text-[11px] font-bold"><span class="text-slate-400">Шрифт:</span><button id="fontMinus" type="button" class="px-2 py-0.5 rounded border border-slate-700 text-slate-300 hover:border-cyanNeon cursor-pointer">А-</button><button id="fontPlus" type="button" class="px-2 py-0.5 rounded border border-slate-700 text-slate-300 hover:border-cyanNeon cursor-pointer">А+</button></div></div>
+    <section class="glass-card rounded-3xl p-6 sm:p-8 space-y-6">
+      <div class="flex flex-wrap items-center justify-between gap-4">
+        <div class="space-y-1.5">
+          <span class="text-xs font-bold uppercase tracking-wider text-cyanNeon">Журнал проекта</span>
+          <h1 class="text-2xl sm:text-4xl font-black text-iceWhite">Статьи и публикации</h1>
+          <p class="text-sm text-slate-300">Пошаговые разборы с иллюстрациями, примерами промптов и практическими схемами.</p>
+        </div>
+        <a href="editor.html" class="px-4 py-2.5 rounded-xl border border-magentaCyber/50 bg-magentaCyber/10 hover:bg-magentaCyber/20 text-xs font-bold text-iceWhite transition">+ Добавить статью (Редактор)</a>
+      </div>
+
+      <div class="flex flex-col sm:flex-row gap-3 items-stretch sm:items-center justify-between">
+        <div class="flex flex-wrap gap-2 text-xs font-bold" id="artFilters">
+          <button type="button" data-cat="all" class="a-filter px-3 py-1.5 rounded-lg bg-cyanNeon text-space cursor-pointer">Все статьи</button>
+          <button type="button" data-cat="setup" class="a-filter px-3 py-1.5 rounded-lg border border-slate-700 text-slate-300 hover:border-cyanNeon cursor-pointer">Настройка ИИ</button>
+          <button type="button" data-cat="tools" class="a-filter px-3 py-1.5 rounded-lg border border-slate-700 text-slate-300 hover:border-cyanNeon cursor-pointer">Сервисы</button>
+          <button type="button" data-cat="projects" class="a-filter px-3 py-1.5 rounded-lg border border-slate-700 text-slate-300 hover:border-cyanNeon cursor-pointer">Проекты</button>
+        </div>
+        <input id="artSearch" type="search" placeholder="Поиск по статьям..." class="rounded-xl border border-slate-700 bg-space/90 px-3.5 py-2 text-xs sm:text-sm text-iceWhite placeholder-slate-500 focus:border-cyanNeon focus:outline-none sm:w-64" />
+      </div>
+
+      <div id="artGrid" class="grid grid-cols-1 md:grid-cols-2 gap-5">
+        <article data-cat="tools" class="art-card rounded-2xl border border-cyanNeon/35 bg-space/75 overflow-hidden flex flex-col">
+          <img src="ai-guide-2026-cover.jpg" alt="Гид по лучшим ИИ-чатам и сервисам под разные задачи" class="w-full h-44 object-cover border-b border-slate-800" />
+          <div class="p-5 space-y-3 flex-1 flex flex-col justify-between">
+            <div class="space-y-2">
+              <div class="flex items-center justify-between text-[11px] font-bold text-cyanNeon"><span>СЕРВИСЫ</span><span>17 дек 2026</span></div>
+              <h2 class="text-lg font-black text-iceWhite leading-snug">Гид по лучшим ИИ-чатам и сервисам под разные задачи</h2>
+              <p class="text-xs text-slate-300 leading-relaxed">ChatGPT, Claude, Gemini, Perplexity, DeepSeek и российские сервисы без VPN: что выбрать новичку.</p>
+            </div>
+            <div class="flex flex-wrap gap-3 pt-2 text-xs font-bold">
+              <a href="ai-guide-2026.html" class="text-cyanNeon hover:underline">Читать на сайте →</a>
+              <a href="tools.html" class="text-slate-400 hover:text-iceWhite">Карта ИИ ↗</a>
+            </div>
+          </div>
+        </article>
+        <article data-cat="setup" class="art-card rounded-2xl border border-cyanNeon/35 bg-space/75 overflow-hidden flex flex-col">
+          <img src="chatgpt-cover.jpg" alt="Как настроить ChatGPT новичку с нуля" class="w-full h-44 object-cover border-b border-slate-800" />
+          <div class="p-5 space-y-3 flex-1 flex flex-col justify-between">
+            <div class="space-y-2">
+              <div class="flex items-center justify-between text-[11px] font-bold text-cyanNeon"><span>НАСТРОЙКА ИИ</span><span>16 дек 2026</span></div>
+              <h2 class="text-lg font-black text-iceWhite leading-snug">Как настроить ChatGPT новичку с нуля под свои нужды</h2>
+              <p class="text-xs text-slate-300 leading-relaxed">Custom Instructions, Память, Проекты, Временный чат и защита от обучения на ваших данных.</p>
+            </div>
+            <div class="flex flex-wrap gap-3 pt-2 text-xs font-bold">
+              <a href="chatgpt.html" class="text-cyanNeon hover:underline">Читать на сайте →</a>
+              <a href="https://dzen.ru/a/ayIxkadPhiIeNu_J" target="_blank" rel="noopener noreferrer" class="text-slate-400 hover:text-iceWhite">В Дзене ↗</a>
+            </div>
+          </div>
+        </article>
+
+        <article data-cat="setup" class="art-card rounded-2xl border border-magentaCyber/35 bg-space/75 overflow-hidden flex flex-col">
+          <img src="google-ai-cover.jpg" alt="Как объединить сервисы Google с ИИ" class="w-full h-44 object-cover border-b border-slate-800" />
+          <div class="p-5 space-y-3 flex-1 flex flex-col justify-between">
+            <div class="space-y-2">
+              <div class="flex items-center justify-between text-[11px] font-bold text-magentaCyber"><span>НАСТРОЙКА ИИ</span><span>15 дек 2026</span></div>
+              <h2 class="text-lg font-black text-iceWhite leading-snug">Как объединить все сервисы Google с ИИ в единую систему</h2>
+              <p class="text-xs text-slate-300 leading-relaxed">Практические связки для Gmail, Google Диска, Документов, Таблиц и Календаря.</p>
+            </div>
+            <div class="flex flex-wrap gap-3 pt-2 text-xs font-bold">
+              <a href="google-ai.html" class="text-magentaCyber hover:underline">Читать на сайте →</a>
+              <a href="https://vk.ru/@neyro_kosmos-kak-obedinit-vse-servisy-google-s-ii-v-edinuu-sistemu-ruko-2" target="_blank" rel="noopener noreferrer" class="text-slate-400 hover:text-iceWhite">ВКонтакте ↗</a>
+            </div>
+          </div>
+        </article>
+
+        <article data-cat="tools" class="art-card rounded-2xl border border-slate-700/80 bg-space/75 overflow-hidden flex flex-col">
+          <img src="cover.jpg" alt="Карта нейросетей 2026" class="w-full h-44 object-cover border-b border-slate-800" />
+          <div class="p-5 space-y-3 flex-1 flex flex-col justify-between">
+            <div class="space-y-2">
+              <div class="flex items-center justify-between text-[11px] font-bold text-cyanNeon"><span>СЕРВИСЫ</span><span>16 дек 2026</span></div>
+              <h2 class="text-lg font-black text-iceWhite leading-snug">Карта нейросетей 2026: какую выбрать под свою задачу</h2>
+              <p class="text-xs text-slate-300 leading-relaxed">Честное сравнение ChatGPT, Gemini, Claude, Perplexity и DeepSeek для новичков.</p>
+            </div>
+            <a href="tools.html" class="text-xs font-bold text-cyanNeon hover:underline pt-2">Открыть обзор →</a>
+          </div>
+        </article>
+
+        <article data-cat="projects" class="art-card rounded-2xl border border-slate-700/80 bg-space/75 overflow-hidden flex flex-col">
+          <img src="cover.jpg" alt="Кейсы и проекты на ИИ" class="w-full h-44 object-cover border-b border-slate-800" />
+          <div class="p-5 space-y-3 flex-1 flex flex-col justify-between">
+            <div class="space-y-2">
+              <div class="flex items-center justify-between text-[11px] font-bold text-magentaCyber"><span>ПРОЕКТЫ</span><span>16 дек 2026</span></div>
+              <h2 class="text-lg font-black text-iceWhite leading-snug">Реальные проекты на ИИ: сайт-хаб, 4 книги и 4 медиаканала</h2>
+              <p class="text-xs text-slate-300 leading-relaxed">Как выстроена экосистема «НЕЙРОСЕТИ» и смежных проектов с помощью нейросетей.</p>
+            </div>
+            <a href="cases.html" class="text-xs font-bold text-magentaCyber hover:underline pt-2">Смотреть кейсы →</a>
+          </div>
+        </article>
+      </div>
+    </section>
+  </main>
+  <section class="max-w-5xl mx-auto px-4 sm:px-6 pb-8">
+    <div class="glass-card rounded-3xl p-5 sm:p-6 flex flex-wrap items-center justify-between gap-4">
+      <div class="space-y-1">
+        <span class="text-[11px] font-bold uppercase tracking-wider text-cyanNeon">Читайте нас там, где удобно</span>
+        <p class="text-xs sm:text-sm text-slate-300">Новые гайды, разборы и анонсы книг выходят на всех площадках проекта.</p>
+      </div>
+      <div class="flex flex-wrap gap-2.5 text-xs font-bold">
+        <a href="https://vk.ru/neyro_kosmos" target="_blank" rel="noopener noreferrer" class="px-3.5 py-2 rounded-xl border border-cyanNeon/40 bg-space/80 hover:bg-cyanNeon/15 text-iceWhite transition">ВКонтакте</a>
+        <a href="https://dzen.ru/neyro_kosmos" target="_blank" rel="noopener noreferrer" class="px-3.5 py-2 rounded-xl border border-cyanNeon/40 bg-space/80 hover:bg-cyanNeon/15 text-iceWhite transition">Дзен</a>
+        <a href="https://t.me/neyro_kosmos" target="_blank" rel="noopener noreferrer" class="px-3.5 py-2 rounded-xl border border-cyanNeon/40 bg-space/80 hover:bg-cyanNeon/15 text-iceWhite transition">Telegram</a>
+        <a href="https://max.ru/channel_neyro_kosmos" target="_blank" rel="noopener noreferrer" class="px-3.5 py-2 rounded-xl border border-magentaCyber/40 bg-space/80 hover:bg-magentaCyber/15 text-iceWhite transition">MAX</a>
+      </div>
+    </div>
+  </section>
+  <footer class="border-t border-slate-800 bg-space/90 py-6">
+    <div class="max-w-5xl mx-auto px-4 sm:px-6 flex flex-col sm:flex-row items-center justify-between gap-3 text-xs text-slate-400">
+      <span>© 2026 НЕЙРОСЕТИ | Сайты и проекты с ИИ для новичков • Алексей Богатырь</span>
+      <div class="flex flex-wrap items-center gap-4">
+        <a href="articles.html" class="hover:text-cyanNeon transition">Статьи</a>
+        <a href="books.html" class="hover:text-cyanNeon transition">Книги</a>
+        <a href="prompts.html" class="hover:text-cyanNeon transition">Промпты</a>
+        <a href="rss.xml" class="hover:text-cyanNeon transition">RSS</a>
+        <a href="index.html#feedback" class="text-cyanNeon hover:underline">Обратная связь</a>
+      </div>
+    </div>
+  </footer>
+  <script>
+    (function () {
+      var grid = document.getElementById('artGrid');
+      var search = document.getElementById('artSearch');
+      var activeCat = 'all';
+      function filterCards() {
+        var q = (search.value || '').trim().toLowerCase();
+        document.querySelectorAll('.art-card').forEach(function (c) {
+          var okCat = activeCat === 'all' || c.getAttribute('data-cat') === activeCat;
+          var okText = !q || c.textContent.toLowerCase().indexOf(q) !== -1;
+          c.style.display = (okCat && okText) ? '' : 'none';
+        });
+      }
+      document.querySelectorAll('.a-filter').forEach(function (btn) {
+        btn.addEventListener('click', function () {
+          activeCat = btn.getAttribute('data-cat');
+          document.querySelectorAll('.a-filter').forEach(function (b) {
+            b.className = 'a-filter px-3 py-1.5 rounded-lg border border-slate-700 text-slate-300 hover:border-cyanNeon cursor-pointer';
+          });
+          btn.className = 'a-filter px-3 py-1.5 rounded-lg bg-cyanNeon text-space cursor-pointer';
+          filterCards();
+        });
+      });
+      search.addEventListener('input', filterCards);
+    })();
+  </script>
+  <button id="backToTopBtn" type="button" aria-label="Наверх" class="fixed bottom-5 right-5 z-40 hidden w-11 h-11 rounded-full bg-space/90 border border-cyanNeon/50 text-cyanNeon hover:bg-cyanNeon hover:text-space font-black shadow-lg transition cursor-pointer">↑</button>
+  <script>
+    (function () {
+      var bar = document.getElementById('readProgress');
+      var topBtn = document.getElementById('backToTopBtn');
+      window.addEventListener('scroll', function () {
+        var h = document.documentElement;
+        var st = h.scrollTop || document.body.scrollTop;
+        var sh = h.scrollHeight - h.clientHeight;
+        if (bar && sh > 0) bar.style.width = Math.min(100, (st / sh) * 100) + '%';
+        if (topBtn) {
+          if (st > 320) topBtn.classList.remove('hidden');
+          else topBtn.classList.add('hidden');
+        }
+      });
+      if (topBtn) topBtn.addEventListener('click', function () { window.scrollTo({ top: 0, behavior: 'smooth' }); });
+    })();
+  </script>
+  <script>
+    (function () {
+      var fs = 100;
+      var mainEl = document.querySelector('main');
+      var minus = document.getElementById('fontMinus');
+      var plus = document.getElementById('fontPlus');
+      if (mainEl && minus && plus) {
+        minus.addEventListener('click', function () { fs = Math.max(85, fs - 10); mainEl.style.fontSize = fs + '%'; });
+        plus.addEventListener('click', function () { fs = Math.min(130, fs + 10); mainEl.style.fontSize = fs + '%'; });
+      }
+    })();
+  </script>
+</body>
+</html>

@@ -1,0 +1,214 @@
+<!DOCTYPE html>
+<html lang="ru" class="scroll-smooth">
+<head>
+  <title>Редактор публикаций для сайта — НЕЙРОСЕТИ</title>
+  <meta name="robots" content="noindex, nofollow">
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="robots" content="index, follow">
+  <link rel="icon" type="image/svg+xml" href="favicon.svg">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
+  <script src="https://cdn.tailwindcss.com/3.4.17"></script>
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          fontFamily: { sans: ['Montserrat', 'system-ui', 'sans-serif'] },
+          colors: {
+            space: '#070B1E',
+            cyanNeon: '#00E5FF',
+            magentaCyber: '#D946EF',
+            blueElectric: '#3B82F6',
+            iceWhite: '#F8FAFC'
+          }
+        }
+      }
+    };
+  </script>
+  <style>
+    body {
+      background:
+        radial-gradient(circle at 15% 15%, rgba(0, 229, 255, 0.14) 0%, transparent 42%),
+        radial-gradient(circle at 85% 20%, rgba(217, 70, 239, 0.14) 0%, transparent 40%),
+        #070B1E;
+      color: #F8FAFC;
+      font-family: 'Montserrat', system-ui, sans-serif;
+    }
+    .glass-card {
+      background: rgba(15, 23, 52, 0.65);
+      backdrop-filter: blur(14px);
+      border: 1px solid rgba(0, 229, 255, 0.22);
+    }
+    .neon-btn {
+      background: linear-gradient(90deg, #00E5FF 0%, #3B82F6 55%, #D946EF 100%);
+      color: #070B1E;
+      font-weight: 800;
+    }
+  </style>
+  <!-- Yandex.Metrika counter -->
+  <script type="text/javascript">
+    (function(m,e,t,r,i,k,a){
+        m[i]=m[i]||function(){(m[i].a=m[i].a||[]).push(arguments)};
+        m[i].l=1*new Date();
+        for (var j = 0; j < document.scripts.length; j++) {if (document.scripts[j].src === r) { return; }}
+        k=e.createElement(t),a=e.getElementsByTagName(t)[0],k.async=1,k.src=r,a.parentNode.insertBefore(k,a)
+    })(window, document, 'script', 'https://mc.yandex.ru/metrika/tag.js?id=115129971', 'ym');
+    ym(115129971, 'init', {ssr:true, webvisor:true, clickmap:true, accurateTrackBounce:true, trackLinks:true});
+  </script>
+  <noscript><div><img src="https://mc.yandex.ru/watch/115129971" style="position:absolute; left:-9999px;" alt="" /></div></noscript>
+  <!-- /Yandex.Metrika counter -->
+</head>
+<body class="min-h-screen antialiased">
+  <div id="readProgress" class="fixed top-0 left-0 h-1 bg-gradient-to-r from-cyanNeon via-blueElectric to-magentaCyber z-50 transition-all duration-150" style="width:0%"></div>
+  <header class="sticky top-0 z-40 border-b border-cyanNeon/20 bg-space/85 backdrop-blur-md">
+    <div class="max-w-5xl mx-auto px-4 sm:px-6 py-3.5 flex flex-wrap items-center justify-between gap-3">
+      <a href="index.html" class="text-sm font-black text-iceWhite hover:text-cyanNeon transition">← НЕЙРОСЕТИ | Главная</a>
+      <nav class="flex flex-wrap items-center gap-3 sm:gap-4 text-xs font-bold text-slate-300">
+        <a href="articles.html" class="hover:text-cyanNeon transition">Статьи</a>
+        <a href="books.html" class="hover:text-cyanNeon transition">Книги</a>
+        <a href="cases.html" class="hover:text-cyanNeon transition">Кейсы</a>
+        <a href="prompts.html" class="hover:text-cyanNeon transition">Промпты</a>
+        <a href="tools.html" class="hover:text-cyanNeon transition">Карта ИИ</a>
+        <a href="glossary.html" class="hover:text-cyanNeon transition">Словарь</a>
+        <a href="index.html#feedback" class="text-cyanNeon hover:underline">Обратная связь</a>
+        <div class="inline-flex items-center rounded-lg border border-cyanNeon/40 bg-space/80 overflow-hidden text-[11px] font-extrabold"><span class="px-2 py-1 bg-cyanNeon text-space">RU</span><a href="en/articles.html" class="px-2 py-1 text-slate-300 hover:text-cyanNeon transition">EN</a></div>
+      </nav>
+    </div>
+  </header>
+  <main class="max-w-5xl mx-auto px-4 sm:px-6 py-8 sm:py-12 space-y-8">
+    <section class="glass-card rounded-3xl p-6 sm:p-8 space-y-6">
+      <div class="space-y-1.5">
+        <span class="text-xs font-bold uppercase tracking-wider text-magentaCyber">Внутренний инструмент автора</span>
+        <h1 class="text-2xl sm:text-3xl font-black text-iceWhite">Конструктор новой статьи и публикации</h1>
+        <p class="text-sm text-slate-300">Заполните поля, выберите картинку-обложку с компьютера и нажмите «Скачать HTML статьи» — готовая страница с дизайном, Яндекс Метрикой и SEO скачается сразу, останется только закинуть её в папку сайта и перетащить в Netlify.</p>
+      </div>
+
+      <div class="grid grid-cols-1 md:grid-cols-2 gap-4">
+        <label class="block space-y-1.5">
+          <span class="text-xs font-bold text-slate-300">Заголовок статьи *</span>
+          <input id="eTitle" type="text" placeholder="Например: 5 задач для ИИ в малом бизнесе" class="w-full rounded-xl border border-slate-700 bg-space/90 px-3.5 py-2.5 text-sm text-iceWhite focus:border-cyanNeon focus:outline-none" />
+        </label>
+        <label class="block space-y-1.5">
+          <span class="text-xs font-bold text-slate-300">Имя файла (латиницей, без пробелов) *</span>
+          <input id="eSlug" type="text" value="new-article.html" class="w-full rounded-xl border border-slate-700 bg-space/90 px-3.5 py-2.5 text-sm text-iceWhite focus:border-cyanNeon focus:outline-none" />
+        </label>
+        <label class="block space-y-1.5">
+          <span class="text-xs font-bold text-slate-300">Рубрика</span>
+          <select id="eCat" class="w-full rounded-xl border border-slate-700 bg-space/90 px-3.5 py-2.5 text-sm text-iceWhite">
+            <option value="НАСТРОЙКА ИИ">Настройка ИИ</option>
+            <option value="СЕРВИСЫ">Сервисы и обзоры</option>
+            <option value="ПРОМПТЫ">Промпты</option>
+            <option value="ПРОЕКТЫ">Проекты и бизнес</option>
+          </select>
+        </label>
+        <label class="block space-y-1.5">
+          <span class="text-xs font-bold text-slate-300">Имя файла картинки-обложки (например cover.jpg)</span>
+          <input id="eImgName" type="text" value="cover.jpg" class="w-full rounded-xl border border-slate-700 bg-space/90 px-3.5 py-2.5 text-sm text-iceWhite focus:border-cyanNeon focus:outline-none" />
+        </label>
+      </div>
+
+      <div class="rounded-2xl border border-slate-700/80 bg-space/70 p-4 space-y-2">
+        <span class="block text-xs font-bold text-slate-300">Предпросмотр картинки с компьютера (необязательно — имя файла подставится автоматически):</span>
+        <input id="eFile" type="file" accept="image/*" class="text-xs text-slate-300" />
+        <img id="ePreviewImg" src="cover.jpg" alt="Превью обложки" class="hidden max-h-48 rounded-xl border border-cyanNeon/30 mt-2" />
+      </div>
+
+      <label class="block space-y-1.5">
+        <span class="text-xs font-bold text-slate-300">Краткое описание (для поиска и карточки)</span>
+        <input id="eDesc" type="text" placeholder="Коротко: о чём эта статья и кому поможет" class="w-full rounded-xl border border-slate-700 bg-space/90 px-3.5 py-2.5 text-sm text-iceWhite focus:border-cyanNeon focus:outline-none" />
+      </label>
+
+      <label class="block space-y-1.5">
+        <span class="text-xs font-bold text-slate-300">Текст статьи (подзаголовки можно начинать с «## », абзацы разделяйте пустой строкой) *</span>
+        <textarea id="eBody" rows="10" placeholder="Первый абзац...&#10;&#10;## Подзаголовок шага 1&#10;Текст шага..." class="w-full rounded-xl border border-slate-700 bg-space/90 px-4 py-3 text-sm text-iceWhite focus:border-cyanNeon focus:outline-none"></textarea>
+      </label>
+
+      <div class="grid grid-cols-1 md:grid-cols-2 gap-4">
+        <label class="block space-y-1.5">
+          <span class="text-xs font-bold text-slate-300">Ссылка на статью в Дзене (если есть)</span>
+          <input id="eDzen" type="url" placeholder="https://dzen.ru/a/..." class="w-full rounded-xl border border-slate-700 bg-space/90 px-3.5 py-2.5 text-sm text-iceWhite" />
+        </label>
+        <label class="block space-y-1.5">
+          <span class="text-xs font-bold text-slate-300">Ссылка на статью ВКонтакте (если есть)</span>
+          <input id="eVk" type="url" placeholder="https://vk.ru/@neyro_kosmos-..." class="w-full rounded-xl border border-slate-700 bg-space/90 px-3.5 py-2.5 text-sm text-iceWhite" />
+        </label>
+      </div>
+
+      <div class="flex flex-wrap gap-3 pt-2">
+        <button id="downloadHtmlBtn" type="button" class="neon-btn px-5 py-3 rounded-xl text-xs sm:text-sm cursor-pointer">Скачать готовую страницу (.html)</button>
+        <button id="copyCardBtn" type="button" class="px-4 py-3 rounded-xl border border-cyanNeon/40 text-xs font-bold text-iceWhite hover:bg-cyanNeon/15 cursor-pointer">Скопировать карточку для articles.html</button>
+      </div>
+      <pre id="cardSnippet" class="hidden rounded-2xl border border-slate-700 bg-space/90 p-4 text-xs text-cyanNeon overflow-x-auto"></pre>
+    </section>
+  </main>
+  <script>
+    (function () {
+      var fIn = document.getElementById('eFile');
+      var pImg = document.getElementById('ePreviewImg');
+      var imgName = document.getElementById('eImgName');
+      fIn.addEventListener('change', function () {
+        var f = fIn.files && fIn.files[0];
+        if (!f) return;
+        imgName.value = f.name;
+        var r = new FileReader();
+        r.onload = function (ev) { pImg.src = ev.target.result; pImg.classList.remove('hidden'); };
+        r.readAsDataURL(f);
+      });
+
+      function esc(s) {
+        return String(s || '').replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/>/g,'&gt;').replace(/"/g,'&quot;');
+      }
+
+      function buildBodyHtml(raw) {
+        return raw.split(/\n\s*\n/).map(function (blk) {
+          blk = blk.trim();
+          if (!blk) return '';
+          if (blk.indexOf('## ') === 0) {
+            return '<h2 class="text-xl font-black text-iceWhite pt-2">' + esc(blk.slice(3).trim()) + '</h2>';
+          }
+          return '<p class="text-sm text-slate-300 leading-relaxed">' + esc(blk).replace(/\n/g, '<br>') + '</p>';
+        }).filter(Boolean).join('\n      ');
+      }
+
+      document.getElementById('downloadHtmlBtn').addEventListener('click', function () {
+        var title = document.getElementById('eTitle').value.trim() || 'Новая статья — НЕЙРОСЕТИ';
+        var slug = (document.getElementById('eSlug').value.trim() || 'new-article.html').replace(/[^a-zA-Z0-9._-]/g, '-');
+        if (!slug.endsWith('.html')) slug += '.html';
+        var cat = document.getElementById('eCat').value;
+        var desc = document.getElementById('eDesc').value.trim() || title;
+        var img = document.getElementById('eImgName').value.trim() || 'cover.jpg';
+        var body = buildBodyHtml(document.getElementById('eBody').value);
+        var dzen = document.getElementById('eDzen').value.trim();
+        var vk = document.getElementById('eVk').value.trim();
+
+        var linksHtml = '';
+        if (dzen) linksHtml += '<a href="' + esc(dzen) + '" target="_blank" rel="noopener noreferrer" class="px-4 py-2.5 rounded-xl border border-cyanNeon/40 text-xs font-bold text-iceWhite">Читать в Дзене</a>';
+        if (vk) linksHtml += '<a href="' + esc(vk) + '" target="_blank" rel="noopener noreferrer" class="px-4 py-2.5 rounded-xl border border-cyanNeon/40 text-xs font-bold text-iceWhite">Статья ВКонтакте</a>';
+
+        var html = '<!DOCTYPE html>\n<html lang="ru" class="scroll-smooth">\n<head>\n  <meta charset="UTF-8">\n  <meta name="viewport" content="width=device-width, initial-scale=1.0">\n  <title>' + esc(title) + ' — НЕЙРОСЕТИ</title>\n  <meta name="description" content="' + esc(desc) + '">\n  <meta name="robots" content="index, follow">\n  <link rel="canonical" href="https://bogatyrsasha72-oss.github.io/neyro-kosmos-site/' + esc(slug) + '">\n  <link rel="icon" type="image/svg+xml" href="favicon.svg">\n  <script src="https://cdn.tailwindcss.com/3.4.17"><\/script>\n  <style>body{background:#070B1E;color:#F8FAFC;font-family:Montserrat,system-ui,sans-serif}.glass-card{background:rgba(15,23,52,.65);border:1px solid rgba(0,229,255,.22)}.neon-btn{background:linear-gradient(90deg,#00E5FF,#3B82F6,#D946EF);color:#070B1E;font-weight:800}</style>\n  <script type="text/javascript">(function(m,e,t,r,i,k,a){m[i]=m[i]||function(){(m[i].a=m[i].a||[]).push(arguments)};m[i].l=1*new Date();k=e.createElement(t),a=e.getElementsByTagName(t)[0],k.async=1,k.src=r,a.parentNode.insertBefore(k,a)})(window,document,"script","https://mc.yandex.ru/metrika/tag.js?id=115129971","ym");ym(115129971,"init",{ssr:true,webvisor:true,clickmap:true,accurateTrackBounce:true,trackLinks:true});<\/script>\n</head>\n<body class="min-h-screen antialiased">\n  <header class="border-b border-cyan-400/20 bg-[#070B1E]/90 px-4 py-3.5"><div class="max-w-4xl mx-auto flex justify-between items-center text-xs font-bold"><a href="index.html">← НЕЙРОСЕТИ | Главная</a><a href="articles.html" class="text-cyan-300">Все статьи</a></div></header>\n  <main class="max-w-4xl mx-auto px-4 py-8"><article class="glass-card rounded-3xl p-6 sm:p-10 space-y-6"><span class="text-xs font-bold uppercase text-cyan-300">' + esc(cat) + '</span><h1 class="text-2xl sm:text-4xl font-black">' + esc(title) + '</h1><img src="' + esc(img) + '" alt="' + esc(title) + '" class="w-full rounded-2xl border border-cyan-400/30" />' + body + '<div class="pt-4 border-t border-slate-700 flex flex-wrap gap-3"><a href="https://vk.ru/market/product/iskusstvenny-intellekt-ot-pervykh-idey-do-novoy-epokhi-kniga-1-seria-ii-dlya-vsekh-243820089-14336115" target="_blank" rel="noopener noreferrer" class="neon-btn px-4 py-2.5 rounded-xl text-xs">Книга № 1 (490 ₽)</a>' + linksHtml + '</div></article></main>\n</body>\n</html>';
+
+        var blob = new Blob([html], { type: 'text/html;charset=utf-8' });
+        var a = document.createElement('a');
+        a.href = URL.createObjectURL(blob);
+        a.download = slug;
+        a.click();
+      });
+
+      document.getElementById('copyCardBtn').addEventListener('click', function () {
+        var title = document.getElementById('eTitle').value.trim() || 'Новая статья';
+        var slug = (document.getElementById('eSlug').value.trim() || 'new-article.html').replace(/[^a-zA-Z0-9._-]/g, '-');
+        var cat = document.getElementById('eCat').value;
+        var desc = document.getElementById('eDesc').value.trim() || title;
+        var img = document.getElementById('eImgName').value.trim() || 'cover.jpg';
+        var snip = '<article data-cat="setup" class="art-card rounded-2xl border border-cyanNeon/35 bg-space/75 overflow-hidden flex flex-col">\n  <img src="' + esc(img) + '" alt="' + esc(title) + '" class="w-full h-44 object-cover border-b border-slate-800" />\n  <div class="p-5 space-y-2"><span class="text-[11px] font-bold text-cyanNeon">' + esc(cat) + '</span><h2 class="text-lg font-black text-iceWhite">' + esc(title) + '</h2><p class="text-xs text-slate-300">' + esc(desc) + '</p><a href="' + esc(slug) + '" class="text-xs font-bold text-cyanNeon">Читать на сайте →</a></div>\n</article>';
+        var pre = document.getElementById('cardSnippet');
+        pre.textContent = snip;
+        pre.classList.remove('hidden');
+        if (navigator.clipboard) navigator.clipboard.writeText(snip);
+      });
+    })();
+  </script>
+</body>
+</html>

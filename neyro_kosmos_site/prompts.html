@@ -1,0 +1,357 @@
+<!DOCTYPE html>
+<html lang="ru" class="scroll-smooth">
+<head>
+  <title>Библиотека промптов и конструктор запросов для новичков — НЕЙРОСЕТИ</title>
+  <meta name="description" content="Интерактивный конструктор промптов и библиотека готовых запросов для ChatGPT и Gemini: тексты, бизнес, учёба, сайты и генерация изображений.">
+  <link rel="canonical" href="https://bogatyrsasha72-oss.github.io/neyro-kosmos-site/prompts.html">
+  <meta property="og:title" content="Библиотека промптов и конструктор запросов для новичков — НЕЙРОСЕТИ">
+  <meta property="og:description" content="Соберите сильный промпт за 10 секунд или скопируйте готовый шаблон под свою задачу.">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://bogatyrsasha72-oss.github.io/neyro-kosmos-site/prompts.html">
+  <meta property="og:locale" content="ru_RU">
+  <meta property="og:image" content="https://bogatyrsasha72-oss.github.io/neyro-kosmos-site/cover.jpg">
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "WebApplication",
+        "name": "Конструктор и библиотека промптов для новичков",
+        "url": "https://bogatyrsasha72-oss.github.io/neyro-kosmos-site/prompts.html",
+        "applicationCategory": "EducationalApplication",
+        "operatingSystem": "Web",
+        "author": { "@type": "Person", "name": "Алексей Богатырь" }
+      },
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          { "@type": "ListItem", "position": 1, "name": "Главная", "item": "https://bogatyrsasha72-oss.github.io/neyro-kosmos-site/" },
+          { "@type": "ListItem", "position": 2, "name": "Библиотека промптов", "item": "https://bogatyrsasha72-oss.github.io/neyro-kosmos-site/prompts.html" }
+        ]
+      }
+    ]
+  }
+  </script>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="robots" content="index, follow">
+  <link rel="icon" type="image/svg+xml" href="favicon.svg">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
+  <script src="https://cdn.tailwindcss.com/3.4.17"></script>
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          fontFamily: { sans: ['Montserrat', 'system-ui', 'sans-serif'] },
+          colors: {
+            space: '#070B1E',
+            cyanNeon: '#00E5FF',
+            magentaCyber: '#D946EF',
+            blueElectric: '#3B82F6',
+            iceWhite: '#F8FAFC'
+          }
+        }
+      }
+    };
+  </script>
+  <style>
+    body {
+      background:
+        radial-gradient(circle at 15% 15%, rgba(0, 229, 255, 0.14) 0%, transparent 42%),
+        radial-gradient(circle at 85% 20%, rgba(217, 70, 239, 0.14) 0%, transparent 40%),
+        #070B1E;
+      color: #F8FAFC;
+      font-family: 'Montserrat', system-ui, sans-serif;
+    }
+    .glass-card {
+      background: rgba(15, 23, 52, 0.65);
+      backdrop-filter: blur(14px);
+      border: 1px solid rgba(0, 229, 255, 0.22);
+    }
+    .neon-btn {
+      background: linear-gradient(90deg, #00E5FF 0%, #3B82F6 55%, #D946EF 100%);
+      color: #070B1E;
+      font-weight: 800;
+    }
+  </style>
+  <!-- Yandex.Metrika counter -->
+  <script type="text/javascript">
+    (function(m,e,t,r,i,k,a){
+        m[i]=m[i]||function(){(m[i].a=m[i].a||[]).push(arguments)};
+        m[i].l=1*new Date();
+        for (var j = 0; j < document.scripts.length; j++) {if (document.scripts[j].src === r) { return; }
+        k=e.createElement(t),a=e.getElementsByTagName(t)[0],k.async=1,k.src=r,a.parentNode.insertBefore(k,a)
+    })(window, document, 'script', 'https://mc.yandex.ru/metrika/tag.js?id=115129971', 'ym');
+    ym(115129971, 'init', {ssr:true, webvisor:true, clickmap:true, accurateTrackBounce:true, trackLinks:true});
+  </script>
+  <noscript><div><img src="https://mc.yandex.ru/watch/115129971" style="position:absolute; left:-9999px;" alt="" /></div></noscript>
+  <!-- /Yandex.Metrika counter -->
+  <link rel="alternate" hreflang="ru" href="https://bogatyrsasha72-oss.github.io/neyro-kosmos-site/prompts.html">
+  <link rel="alternate" hreflang="en" href="https://bogatyrsasha72-oss.github.io/neyro-kosmos-site/en/prompts.html">
+  <link rel="alternate" hreflang="x-default" href="https://bogatyrsasha72-oss.github.io/neyro-kosmos-site/prompts.html">
+</head>
+<body class="min-h-screen antialiased">
+  <div id="readProgress" class="fixed top-0 left-0 h-1 bg-gradient-to-r from-cyanNeon via-blueElectric to-magentaCyber z-50 transition-all duration-150" style="width:0%"></div>
+  <header class="sticky top-0 z-40 border-b border-cyanNeon/20 bg-space/85 backdrop-blur-md">
+    <div class="max-w-5xl mx-auto px-4 sm:px-6 py-3.5 flex flex-wrap items-center justify-between gap-3">
+      <a href="index.html" class="text-sm font-black text-iceWhite hover:text-cyanNeon transition">← НЕЙРОСЕТИ | Главная</a>
+      <nav class="flex flex-wrap items-center gap-3 sm:gap-4 text-xs font-bold text-slate-300">
+        <a href="articles.html" class="hover:text-cyanNeon transition">Статьи</a>
+        <a href="books.html" class="hover:text-cyanNeon transition">Книги</a>
+        <a href="cases.html" class="hover:text-cyanNeon transition">Кейсы</a>
+        <a href="prompts.html" class="hover:text-cyanNeon transition">Промпты</a>
+        <a href="tools.html" class="hover:text-cyanNeon transition">Карта ИИ</a>
+        <a href="glossary.html" class="hover:text-cyanNeon transition">Словарь</a>
+        <a href="index.html#feedback" class="text-cyanNeon hover:underline">Обратная связь</a>
+        <div class="inline-flex items-center rounded-lg border border-cyanNeon/40 bg-space/80 overflow-hidden text-[11px] font-extrabold"><span class="px-2 py-1 bg-cyanNeon text-space">RU</span><a href="en/prompts.html" class="px-2 py-1 text-slate-300 hover:text-cyanNeon transition">EN</a></div>
+      </nav>
+    </div>
+  </header>
+  <main class="max-w-5xl mx-auto px-4 sm:px-6 py-8 sm:py-12 space-y-8">
+    <div class="flex flex-wrap items-center justify-between gap-2 pb-4 text-xs text-slate-400"><nav aria-label="Хлебные крошки"><a href="index.html" class="hover:text-cyanNeon">Главная</a> <span class="text-slate-600">/</span> <span class="text-slate-200">Конструктор промптов</span></nav></div>
+    <section class="glass-card rounded-3xl p-6 sm:p-8 space-y-6">
+      <div class="space-y-2">
+        <span class="text-xs font-bold uppercase tracking-wider text-cyanNeon">Интерактивный инструмент</span>
+        <h1 class="text-2xl sm:text-4xl font-black text-iceWhite">Конструктор промптов для новичка</h1>
+        <p class="text-sm text-slate-300">Выберите 4 параметра и напишите свою тему — получите готовый запрос, который сразу понимает любая нейросеть.</p>
+      </div>
+
+      <div class="grid grid-cols-1 md:grid-cols-2 gap-4">
+        <label class="block space-y-1.5">
+          <span class="text-xs font-bold text-slate-300">1. Роль нейросети</span>
+          <select id="pRole" class="w-full rounded-xl border border-slate-700 bg-space/90 px-3.5 py-2.5 text-sm text-iceWhite focus:border-cyanNeon focus:outline-none">
+            <option value="опытный редактор и копирайтер">Редактор и копирайтер</option>
+            <option value="маркетолог для малого бизнеса">Маркетолог для бизнеса</option>
+            <option value="терпеливый преподаватель для новичка">Преподаватель (простым языком)</option>
+            <option value="разработчик сайтов и автоматизаций">Разработчик сайтов и ИИ</option>
+            <option value="личный бизнес-ассистент">Личный ассистент</option>
+          </select>
+        </label>
+        <label class="block space-y-1.5">
+          <span class="text-xs font-bold text-slate-300">2. Что нужно сделать</span>
+          <select id="pTask" class="w-full rounded-xl border border-slate-700 bg-space/90 px-3.5 py-2.5 text-sm text-iceWhite focus:border-cyanNeon focus:outline-none">
+            <option value="напиши понятный пошаговый план действий">Пошаговый план</option>
+            <option value="составь пост или статью без воды">Пост или статью</option>
+            <option value="объясни тему простыми словами с примерами">Объяснить простыми словами</option>
+            <option value="проверь мой текст и предложи 3 улучшения">Проверить и улучшить</option>
+            <option value="придумай 10 свежих идей с коротким разбором">10 идей под задачу</option>
+          </select>
+        </label>
+        <label class="block space-y-1.5">
+          <span class="text-xs font-bold text-slate-300">3. Стиль и тон ответа</span>
+          <select id="pTone" class="w-full rounded-xl border border-slate-700 bg-space/90 px-3.5 py-2.5 text-sm text-iceWhite focus:border-cyanNeon focus:outline-none">
+            <option value="живым человеческим языком, без канцелярита и сложных терминов">Простой и живой</option>
+            <option value="максимально кратко, только факты и конкретные шаги">Коротко и по делу</option>
+            <option value="дружелюбно и вовлекающе, как для соцсетей">Дружелюбный для соцсетей</option>
+            <option value="убедительно и деловым стилем, с опорой на выгоду">Деловой и убедительный</option>
+          </select>
+        </label>
+        <label class="block space-y-1.5">
+          <span class="text-xs font-bold text-slate-300">4. Формат результата</span>
+          <select id="pFormat" class="w-full rounded-xl border border-slate-700 bg-space/90 px-3.5 py-2.5 text-sm text-iceWhite focus:border-cyanNeon focus:outline-none">
+            <option value="структурированный список из 5–7 пунктов">Список с пунктами</option>
+            <option value="компактная таблица сравнения + главный вывод">Таблица + вывод</option>
+            <option value="готовый текст, который можно сразу скопировать и опубликовать">Готовый текст к публикации</option>
+            <option value="чеклист с галочками для проверки">Чек-лист</option>
+          </select>
+        </label>
+      </div>
+
+      <label class="block space-y-1.5">
+        <span class="text-xs font-bold text-slate-300">5. Ваша тема или задача</span>
+        <input id="pTopic" type="text" value="запуск мини-сайта для продажи своих услуг" placeholder="Например: как вести канал про кулинарию или продавать курсы" class="w-full rounded-xl border border-slate-700 bg-space/90 px-4 py-3 text-sm text-iceWhite focus:border-cyanNeon focus:outline-none" />
+      </label>
+
+      <div class="rounded-2xl border border-cyanNeon/35 bg-space/85 p-4 sm:p-5 space-y-3">
+        <div class="flex flex-wrap items-center justify-between gap-2">
+          <span class="text-xs font-extrabold uppercase tracking-wider text-cyanNeon">Готовый промпт</span>
+          <button id="copyBuilderBtn" type="button" class="neon-btn px-4 py-2 rounded-xl text-xs cursor-pointer">Скопировать промпт</button>
+        </div>
+        <p id="promptOutput" class="text-xs sm:text-sm text-slate-200 leading-relaxed whitespace-pre-line"></p>
+      </div>
+    </section>
+
+    <section class="glass-card rounded-3xl p-6 sm:p-8 space-y-6">
+      <div class="flex flex-wrap items-center justify-between gap-3">
+        <div>
+          <h2 class="text-xl sm:text-2xl font-black text-iceWhite">Библиотека готовых промптов</h2>
+          <p class="text-xs sm:text-sm text-slate-400">Нажмите «Скопировать» и подставьте свои данные в квадратные скобки.</p>
+        </div>
+        <div class="flex flex-wrap gap-2 text-xs font-bold" id="promptFilters">
+          <button type="button" data-cat="all" class="filter-btn px-3 py-1.5 rounded-lg bg-cyanNeon text-space cursor-pointer">Все</button>
+          <button type="button" data-cat="text" class="filter-btn px-3 py-1.5 rounded-lg border border-slate-700 text-slate-300 hover:border-cyanNeon cursor-pointer">Тексты</button>
+          <button type="button" data-cat="business" class="filter-btn px-3 py-1.5 rounded-lg border border-slate-700 text-slate-300 hover:border-cyanNeon cursor-pointer">Бизнес</button>
+          <button type="button" data-cat="study" class="filter-btn px-3 py-1.5 rounded-lg border border-slate-700 text-slate-300 hover:border-cyanNeon cursor-pointer">Учёба</button>
+          <button type="button" data-cat="site" class="filter-btn px-3 py-1.5 rounded-lg border border-slate-700 text-slate-300 hover:border-cyanNeon cursor-pointer">Сайты и ИИ</button>
+        </div>
+      </div>
+
+      <div id="promptGrid" class="grid grid-cols-1 md:grid-cols-2 gap-4">
+        <article data-cat="text" class="prompt-card rounded-2xl border border-slate-700/80 bg-space/75 p-4 space-y-3">
+          <div class="flex items-center justify-between gap-2">
+            <span class="text-[11px] font-bold text-cyanNeon uppercase">Тексты</span>
+            <button type="button" class="copy-card px-3 py-1 rounded-lg border border-cyanNeon/40 text-[11px] font-bold text-iceWhite hover:bg-cyanNeon/15 cursor-pointer">Скопировать</button>
+          </div>
+          <h3 class="font-extrabold text-sm text-iceWhite">Пост для ВК, Telegram или Дзена без воды</h3>
+          <p class="prompt-text text-xs text-slate-300 leading-relaxed">Напиши пост на тему [тема] для аудитории [кто читает]. Структура: 1 цепляющий первый абзац с болью читателя, 3 практических совета списком и мягкий призыв к действию в конце. Пиши простым живым языком до 1 200 знаков.</p>
+        </article>
+
+        <article data-cat="business" class="prompt-card rounded-2xl border border-slate-700/80 bg-space/75 p-4 space-y-3">
+          <div class="flex items-center justify-between gap-2">
+            <span class="text-[11px] font-bold text-magentaCyber uppercase">Бизнес</span>
+            <button type="button" class="copy-card px-3 py-1 rounded-lg border border-cyanNeon/40 text-[11px] font-bold text-iceWhite hover:bg-cyanNeon/15 cursor-pointer">Скопировать</button>
+          </div>
+          <h3 class="font-extrabold text-sm text-iceWhite">Разбор возражений клиентов</h3>
+          <p class="prompt-text text-xs text-slate-300 leading-relaxed">Я продаю [товар или услуга] по цене [цена]. Перечисли 5 самых частых возражений клиентов перед покупкой и напиши для каждого короткий, вежливый и убедительный ответ в 2–3 предложения.</p>
+        </article>
+
+        <article data-cat="study" class="prompt-card rounded-2xl border border-slate-700/80 bg-space/75 p-4 space-y-3">
+          <div class="flex items-center justify-between gap-2">
+            <span class="text-[11px] font-bold text-cyanNeon uppercase">Учёба</span>
+            <button type="button" class="copy-card px-3 py-1 rounded-lg border border-cyanNeon/40 text-[11px] font-bold text-iceWhite hover:bg-cyanNeon/15 cursor-pointer">Скопировать</button>
+          </div>
+          <h3 class="font-extrabold text-sm text-iceWhite">Объяснить сложную тему «на пальцах»</h3>
+          <p class="prompt-text text-xs text-slate-300 leading-relaxed">Объясни тему [название темы] так, чтобы её понял новичок за 3 минуты. Используй 1 бытовую аналогию, не применяй сложные термины без пояснения и в конце дай 3 вопроса для самопроверки.</p>
+        </article>
+
+        <article data-cat="site" class="prompt-card rounded-2xl border border-slate-700/80 bg-space/75 p-4 space-y-3">
+          <div class="flex items-center justify-between gap-2">
+            <span class="text-[11px] font-bold text-magentaCyber uppercase">Сайты и ИИ</span>
+            <button type="button" class="copy-card px-3 py-1 rounded-lg border border-cyanNeon/40 text-[11px] font-bold text-iceWhite hover:bg-cyanNeon/15 cursor-pointer">Скопировать</button>
+          </div>
+          <h3 class="font-extrabold text-sm text-iceWhite">Структура одностраничного сайта (лендинга)</h3>
+          <p class="prompt-text text-xs text-slate-300 leading-relaxed">Составь структуру одностраничного сайта для [проект или услуга]. Распиши 6 блоков сверху вниз: заголовок первого экрана, выгоды, каталог/тарифы, ответы на частые вопросы, призыв к действию. Для каждого блока напиши готовый черновик текста.</p>
+        </article>
+
+        <article data-cat="text" class="prompt-card rounded-2xl border border-slate-700/80 bg-space/75 p-4 space-y-3">
+          <div class="flex items-center justify-between gap-2">
+            <span class="text-[11px] font-bold text-cyanNeon uppercase">Тексты</span>
+            <button type="button" class="copy-card px-3 py-1 rounded-lg border border-cyanNeon/40 text-[11px] font-bold text-iceWhite hover:bg-cyanNeon/15 cursor-pointer">Скопировать</button>
+          </div>
+          <h3 class="font-extrabold text-sm text-iceWhite">Редактура и сокращение длинного текста</h3>
+          <p class="prompt-text text-xs text-slate-300 leading-relaxed">Сократи этот текст на 30%, убери слова-паразиты и длинные вступления, сохранив все факты и цифры. Разбей на короткие абзацы и подзаголовки: [вставьте текст].</p>
+        </article>
+
+        <article data-cat="business" class="prompt-card rounded-2xl border border-slate-700/80 bg-space/75 p-4 space-y-3">
+          <div class="flex items-center justify-between gap-2">
+            <span class="text-[11px] font-bold text-magentaCyber uppercase">Бизнес</span>
+            <button type="button" class="copy-card px-3 py-1 rounded-lg border border-cyanNeon/40 text-[11px] font-bold text-iceWhite hover:bg-cyanNeon/15 cursor-pointer">Скопировать</button>
+          </div>
+          <h3 class="font-extrabold text-sm text-iceWhite">Контент-план на 7 дней для канала</h3>
+          <p class="prompt-text text-xs text-slate-300 leading-relaxed">Составь контент-план на 7 дней для канала про [тематика]. Включи баланс: 3 полезных разбора, 2 коротких совета дня, 1 историю из практики и 1 пост с предложением продукта. Оформи таблицей: день, тема, формат, цель.</p>
+        </article>
+      </div>
+    </section>
+
+    <section class="glass-card rounded-3xl p-6 sm:p-7 flex flex-wrap items-center justify-between gap-4">
+      <div class="space-y-1">
+        <h2 class="text-lg font-black text-iceWhite">Хотите системно освоить нейросети?</h2>
+        <p class="text-xs sm:text-sm text-slate-300">Книга № 1 «Искусственный интеллект: от первых идей до новой эпохи» — понятный старт с нуля.</p>
+      </div>
+      <div class="flex flex-wrap gap-3">
+        <a href="https://vk.ru/market/product/iskusstvenny-intellekt-ot-pervykh-idey-do-novoy-epokhi-kniga-1-seria-ii-dlya-vsekh-243820089-14336115" target="_blank" rel="noopener noreferrer" class="neon-btn px-4 py-2.5 rounded-xl text-xs">Открыть Книгу № 1 (490 ₽)</a>
+        <a href="chatgpt.html" class="px-4 py-2.5 rounded-xl border border-cyanNeon/40 text-xs font-bold text-iceWhite hover:bg-cyanNeon/15 transition">Настройка ChatGPT</a>
+      </div>
+    </section>
+  </main>
+  <section class="max-w-5xl mx-auto px-4 sm:px-6 pb-8">
+    <div class="glass-card rounded-3xl p-5 sm:p-6 flex flex-wrap items-center justify-between gap-4">
+      <div class="space-y-1">
+        <span class="text-[11px] font-bold uppercase tracking-wider text-cyanNeon">Читайте нас там, где удобно</span>
+        <p class="text-xs sm:text-sm text-slate-300">Новые гайды, разборы и анонсы книг выходят на всех площадках проекта.</p>
+      </div>
+      <div class="flex flex-wrap gap-2.5 text-xs font-bold">
+        <a href="https://vk.ru/neyro_kosmos" target="_blank" rel="noopener noreferrer" class="px-3.5 py-2 rounded-xl border border-cyanNeon/40 bg-space/80 hover:bg-cyanNeon/15 text-iceWhite transition">ВКонтакте</a>
+        <a href="https://dzen.ru/neyro_kosmos" target="_blank" rel="noopener noreferrer" class="px-3.5 py-2 rounded-xl border border-cyanNeon/40 bg-space/80 hover:bg-cyanNeon/15 text-iceWhite transition">Дзен</a>
+        <a href="https://t.me/neyro_kosmos" target="_blank" rel="noopener noreferrer" class="px-3.5 py-2 rounded-xl border border-cyanNeon/40 bg-space/80 hover:bg-cyanNeon/15 text-iceWhite transition">Telegram</a>
+        <a href="https://max.ru/channel_neyro_kosmos" target="_blank" rel="noopener noreferrer" class="px-3.5 py-2 rounded-xl border border-magentaCyber/40 bg-space/80 hover:bg-magentaCyber/15 text-iceWhite transition">MAX</a>
+      </div>
+    </div>
+  </section>
+  <footer class="border-t border-slate-800 bg-space/90 py-6">
+    <div class="max-w-5xl mx-auto px-4 sm:px-6 flex flex-col sm:flex-row items-center justify-between gap-3 text-xs text-slate-400">
+      <span>© 2026 НЕЙРОСЕТИ | Сайты и проекты с ИИ для новичков • Алексей Богатырь</span>
+      <div class="flex flex-wrap items-center gap-4">
+        <a href="articles.html" class="hover:text-cyanNeon transition">Статьи</a>
+        <a href="books.html" class="hover:text-cyanNeon transition">Книги</a>
+        <a href="prompts.html" class="hover:text-cyanNeon transition">Промпты</a>
+        <a href="rss.xml" class="hover:text-cyanNeon transition">RSS</a>
+        <a href="index.html#feedback" class="text-cyanNeon hover:underline">Обратная связь</a>
+      </div>
+    </div>
+  </footer>
+
+  <script>
+    (function () {
+      var role = document.getElementById('pRole');
+      var task = document.getElementById('pTask');
+      var tone = document.getElementById('pTone');
+      var fmt = document.getElementById('pFormat');
+      var topic = document.getElementById('pTopic');
+      var out = document.getElementById('promptOutput');
+      var copyBtn = document.getElementById('copyBuilderBtn');
+
+      function renderPrompt() {
+        var t = (topic.value || '').trim() || '[ваша тема]';
+        out.textContent =
+          'Выступи как ' + role.value + '.\n' +
+          'Задача: ' + task.value + ' по теме «' + t + '».\n' +
+          'Стиль: ' + tone.value + '.\n' +
+          'Формат ответа: ' + fmt.value + '.\n' +
+          'Если для точного ответа не хватает вводных данных, сначала задай 2–3 коротких уточняющих вопроса.';
+      }
+      [role, task, tone, fmt].forEach(function (el) { el.addEventListener('change', renderPrompt); });
+      topic.addEventListener('input', renderPrompt);
+      renderPrompt();
+
+      copyBtn.addEventListener('click', function () {
+        if (navigator.clipboard) navigator.clipboard.writeText(out.textContent);
+        copyBtn.textContent = 'Скопировано ✓';
+        setTimeout(function () { copyBtn.textContent = 'Скопировать промпт'; }, 1800);
+      });
+
+      document.querySelectorAll('.filter-btn').forEach(function (btn) {
+        btn.addEventListener('click', function () {
+          var cat = btn.getAttribute('data-cat');
+          document.querySelectorAll('.filter-btn').forEach(function (b) {
+            b.className = 'filter-btn px-3 py-1.5 rounded-lg border border-slate-700 text-slate-300 hover:border-cyanNeon cursor-pointer';
+          });
+          btn.className = 'filter-btn px-3 py-1.5 rounded-lg bg-cyanNeon text-space cursor-pointer';
+          document.querySelectorAll('.prompt-card').forEach(function (card) {
+            card.style.display = (cat === 'all' || card.getAttribute('data-cat') === cat) ? '' : 'none';
+          });
+        });
+      });
+
+      document.querySelectorAll('.copy-card').forEach(function (btn) {
+        btn.addEventListener('click', function () {
+          var txt = btn.closest('.prompt-card').querySelector('.prompt-text').textContent;
+          if (navigator.clipboard) navigator.clipboard.writeText(txt);
+          btn.textContent = 'Готово ✓';
+          setTimeout(function () { btn.textContent = 'Скопировать'; }, 1600);
+        });
+      });
+    })();
+  </script>
+  <button id="backToTopBtn" type="button" aria-label="Наверх" class="fixed bottom-5 right-5 z-40 hidden w-11 h-11 rounded-full bg-space/90 border border-cyanNeon/50 text-cyanNeon hover:bg-cyanNeon hover:text-space font-black shadow-lg transition cursor-pointer">↑</button>
+  <script>
+    (function () {
+      var bar = document.getElementById('readProgress');
+      var topBtn = document.getElementById('backToTopBtn');
+      window.addEventListener('scroll', function () {
+        var h = document.documentElement;
+        var st = h.scrollTop || document.body.scrollTop;
+        var sh = h.scrollHeight - h.clientHeight;
+        if (bar && sh > 0) bar.style.width = Math.min(100, (st / sh) * 100) + '%';
+        if (topBtn) {
+          if (st > 320) topBtn.classList.remove('hidden');
+          else topBtn.classList.add('hidden');
+        }
+      });
+      if (topBtn) topBtn.addEventListener('click', function () { window.scrollTo({ top: 0, behavior: 'smooth' }); });
+    })();
+  </script>
+</body>
+</html>

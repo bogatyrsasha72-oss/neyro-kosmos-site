@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://bogatyrsasha72-oss.github.io/neyro-kosmos-site/sitemap.xml

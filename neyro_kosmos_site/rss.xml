@@ -1,0 +1,52 @@
+<?xml version="1.0" encoding="UTF-8" ?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+<channel>
+  <title>НЕЙРОСЕТИ | Сайты и проекты с ИИ для новичков</title>
+  <link>https://bogatyrsasha72-oss.github.io/neyro-kosmos-site/</link>
+  <description>Пошаговые гайды по нейросетям, промпты, обзоры ИИ-сервисов и книги для новичков. Автор: Алексей Богатырь.</description>
+  <language>ru</language>
+  <atom:link href="https://bogatyrsasha72-oss.github.io/neyro-kosmos-site/rss.xml" rel="self" type="application/rss+xml" />
+  <item>
+    <title>Гид по лучшим ИИ-чатам и сервисам под разные задачи</title>
+    <link>https://bogatyrsasha72-oss.github.io/neyro-kosmos-site/ai-guide-2026.html</link>
+    <guid>https://bogatyrsasha72-oss.github.io/neyro-kosmos-site/ai-guide-2026.html</guid>
+    <pubDate>Thu, 17 Dec 2026 10:00:00 +0300</pubDate>
+    <description>Какую нейросеть выбрать в конце 2026 года для текстов, поиска, Google-документов, картинок, презентаций и старта в России без VPN.</description>
+  </item>
+  <item>
+    <title>Как настроить ChatGPT новичку с нуля под свои нужды</title>
+    <link>https://bogatyrsasha72-oss.github.io/neyro-kosmos-site/chatgpt.html</link>
+    <guid>https://bogatyrsasha72-oss.github.io/neyro-kosmos-site/chatgpt.html</guid>
+    <pubDate>Wed, 16 Dec 2026 09:00:00 +0300</pubDate>
+    <description>Custom Instructions, Память, Проекты, Временный чат и защита приватности за 5 минут.</description>
+  </item>
+  <item>
+    <title>Как объединить все сервисы Google с ИИ в единую систему</title>
+    <link>https://bogatyrsasha72-oss.github.io/neyro-kosmos-site/google-ai.html</link>
+    <guid>https://bogatyrsasha72-oss.github.io/neyro-kosmos-site/google-ai.html</guid>
+    <pubDate>Tue, 15 Dec 2026 12:00:00 +0300</pubDate>
+    <description>Связка Gmail, Календаря, Google Диска, Документов и Таблиц с ИИ без рутины.</description>
+  </item>
+  <item>
+    <title>Конструктор промптов и библиотека готовых запросов</title>
+    <link>https://bogatyrsasha72-oss.github.io/neyro-kosmos-site/prompts.html</link>
+    <guid>https://bogatyrsasha72-oss.github.io/neyro-kosmos-site/prompts.html</guid>
+    <pubDate>Wed, 16 Dec 2026 10:00:00 +0300</pubDate>
+    <description>Интерактивный сборщик промптов из 4 шагов и готовые шаблоны для текстов, бизнеса и учёбы.</description>
+  </item>
+  <item>
+    <title>Карта нейросетей 2026: какую выбрать новичку</title>
+    <link>https://bogatyrsasha72-oss.github.io/neyro-kosmos-site/tools.html</link>
+    <guid>https://bogatyrsasha72-oss.github.io/neyro-kosmos-site/tools.html</guid>
+    <pubDate>Wed, 16 Dec 2026 10:00:00 +0300</pubDate>
+    <description>Сравнение ChatGPT, Google Gemini, Claude, Perplexity и DeepSeek под разные задачи.</description>
+  </item>
+  <item>
+    <title>Словарь ИИ простыми словами для новичков</title>
+    <link>https://bogatyrsasha72-oss.github.io/neyro-kosmos-site/glossary.html</link>
+    <guid>https://bogatyrsasha72-oss.github.io/neyro-kosmos-site/glossary.html</guid>
+    <pubDate>Wed, 16 Dec 2026 10:00:00 +0300</pubDate>
+    <description>Промпт, токен, контекстное окно, галлюцинации, память, RAG и ИИ-агенты без сложных терминов.</description>
+  </item>
+</channel>
+</rss>

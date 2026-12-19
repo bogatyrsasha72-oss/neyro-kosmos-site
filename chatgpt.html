@@ -1,58 +1,27 @@
 <!DOCTYPE html>
-<html lang="ru" class="scroll-smooth">
+<html lang="en" class="scroll-smooth">
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Как настроить ChatGPT новичку с нуля под свои нужды — НЕЙРОСЕТИ</title>
-  <meta name="description" content="Пошаговая настройка ChatGPT с нуля: Custom Instructions, готовый шаблон инструкций, Память, Проекты, примеры промптов и отключение обучения.">
+  <title>How to Set Up ChatGPT From Scratch for Beginners — NEYROSETI</title>
+  <meta name="description" content="Step-by-step ChatGPT setup: Custom Instructions, Memory, Projects, Temporary Chat, and Data Controls privacy settings.">
   <meta name="robots" content="index, follow">
-  <link rel="canonical" href="https://bogatyrsasha72-oss.github.io/neyro-kosmos-site/chatgpt.html">
-  <link rel="icon" type="image/svg+xml" href="favicon.svg">
-
-  <meta property="og:title" content="Как настроить ChatGPT новичку с нуля под свои нужды — НЕЙРОСЕТИ">
-  <meta property="og:description" content="Пошаговая настройка ChatGPT с нуля: Custom Instructions, готовый шаблон инструкций, Память, Проекты, примеры промптов и отключение обучения.">
+  <link rel="canonical" href="https://bogatyrsasha72-oss.github.io/neyro-kosmos-site/en/chatgpt.html">
+  <link rel="alternate" hreflang="ru" href="https://bogatyrsasha72-oss.github.io/neyro-kosmos-site/chatgpt.html">
+  <link rel="alternate" hreflang="en" href="https://bogatyrsasha72-oss.github.io/neyro-kosmos-site/en/chatgpt.html">
+  <link rel="alternate" hreflang="x-default" href="https://bogatyrsasha72-oss.github.io/neyro-kosmos-site/chatgpt.html">
+  <link rel="icon" type="image/svg+xml" href="../favicon.svg">
+  <meta property="og:title" content="How to Set Up ChatGPT From Scratch for Beginners — NEYROSETI">
+  <meta property="og:description" content="Step-by-step ChatGPT setup: Custom Instructions, Memory, Projects, Temporary Chat, and Data Controls privacy settings.">
   <meta property="og:type" content="article">
-  <meta property="og:url" content="https://bogatyrsasha72-oss.github.io/neyro-kosmos-site/chatgpt.html">
-  <meta property="og:locale" content="ru_RU">
-  <meta property="og:image" content="https://bogatyrsasha72-oss.github.io/neyro-kosmos-site/chatgpt-cover.jpg">
-  <meta property="og:image:width" content="1200">
-  <meta property="og:image:height" content="675">
-  <meta name="twitter:card" content="summary_large_image">
-  <meta name="twitter:image" content="https://bogatyrsasha72-oss.github.io/neyro-kosmos-site/chatgpt-cover.jpg">
-
-  <script type="application/ld+json">
-  {
-    "@context": "https://schema.org",
-    "@graph": [
-      {
-        "@type": "Article",
-        "headline": "Как настроить ChatGPT новичку с нуля под свои нужды",
-        "description": "Пошаговая настройка ChatGPT с нуля: Custom Instructions, готовый шаблон инструкций, Память, Проекты, примеры промптов и отключение обучения.",
-        "image": "https://bogatyrsasha72-oss.github.io/neyro-kosmos-site/chatgpt-cover.jpg",
-        "author": { "@type": "Person", "name": "Алексей Богатырь" },
-        "publisher": {
-          "@type": "Organization",
-          "name": "НЕЙРОСЕТИ | Сайты и проекты с ИИ для новичков",
-          "url": "https://bogatyrsasha72-oss.github.io/neyro-kosmos-site/"
-        },
-        "datePublished": "2026-12-16",
-        "mainEntityOfPage": "https://bogatyrsasha72-oss.github.io/neyro-kosmos-site/chatgpt.html"
-      },
-      {
-        "@type": "BreadcrumbList",
-        "itemListElement": [
-          { "@type": "ListItem", "position": 1, "name": "Главная", "item": "https://bogatyrsasha72-oss.github.io/neyro-kosmos-site/" },
-          { "@type": "ListItem", "position": 2, "name": "Как настроить ChatGPT новичку с нуля под свои нужды", "item": "https://bogatyrsasha72-oss.github.io/neyro-kosmos-site/chatgpt.html" }
-        ]
-      }
-    ]
-  }
-  </script>
-
+  <meta property="og:url" content="https://bogatyrsasha72-oss.github.io/neyro-kosmos-site/en/chatgpt.html">
+  <meta property="og:locale" content="en_US">
+  <meta property="og:image" content="https://bogatyrsasha72-oss.github.io/neyro-kosmos-site/cover.jpg">
+  
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="tailwind.css">
+  <link rel="stylesheet" href="../tailwind.css">
   <style>
     body {
       background:
@@ -73,7 +42,6 @@
       font-weight: 800;
     }
   </style>
-  <!-- Yandex.Metrika counter -->
   <script type="text/javascript">
     (function(m,e,t,r,i,k,a){
         m[i]=m[i]||function(){(m[i].a=m[i].a||[]).push(arguments)};
@@ -81,161 +49,78 @@
         for (var j = 0; j < document.scripts.length; j++) {if (document.scripts[j].src === r) { return; }}
         k=e.createElement(t),a=e.getElementsByTagName(t)[0],k.async=1,k.src=r,a.parentNode.insertBefore(k,a)
     })(window, document, 'script', 'https://mc.yandex.ru/metrika/tag.js?id=115129971', 'ym');
-
     ym(115129971, 'init', {ssr:true, webvisor:true, clickmap:true, accurateTrackBounce:true, trackLinks:true});
   </script>
   <noscript><div><img src="https://mc.yandex.ru/watch/115129971" style="position:absolute; left:-9999px;" alt="" /></div></noscript>
-  <!-- /Yandex.Metrika counter -->
-  <link rel="alternate" hreflang="ru" href="https://bogatyrsasha72-oss.github.io/neyro-kosmos-site/chatgpt.html">
-  <link rel="alternate" hreflang="en" href="https://bogatyrsasha72-oss.github.io/neyro-kosmos-site/en/chatgpt.html">
-  <link rel="alternate" hreflang="x-default" href="https://bogatyrsasha72-oss.github.io/neyro-kosmos-site/chatgpt.html">
 </head>
 <body class="min-h-screen antialiased">
-    <div id="readProgress" class="fixed top-0 left-0 h-1 bg-gradient-to-r from-cyanNeon via-blueElectric to-magentaCyber z-50 transition-all duration-150" style="width:0%"></div>
+  <div id="readProgress" class="fixed top-0 left-0 h-1 bg-gradient-to-r from-cyanNeon via-blueElectric to-magentaCyber z-50 transition-all duration-150" style="width:0%"></div>
   <header class="sticky top-0 z-40 border-b border-cyanNeon/20 bg-space/85 backdrop-blur-md">
     <div class="max-w-5xl mx-auto px-4 sm:px-6 py-3.5 flex flex-wrap items-center justify-between gap-3">
-      <a href="index.html" class="text-sm font-black text-iceWhite hover:text-cyanNeon transition">← НЕЙРОСЕТИ | Главная</a>
+      <a href="index.html" class="text-sm font-black text-iceWhite hover:text-cyanNeon transition">← NEYROSETI | Home</a>
       <nav class="flex flex-wrap items-center gap-3 sm:gap-4 text-xs font-bold text-slate-300">
-        <a href="articles.html" class="hover:text-cyanNeon transition">Статьи</a>
-        <a href="books.html" class="hover:text-cyanNeon transition">Книги</a>
-        <a href="cases.html" class="hover:text-cyanNeon transition">Кейсы</a>
-        <a href="prompts.html" class="hover:text-cyanNeon transition">Промпты</a>
-        <a href="tools.html" class="hover:text-cyanNeon transition">Карта ИИ</a>
-        <a href="glossary.html" class="hover:text-cyanNeon transition">Словарь</a>
-        <a href="index.html#feedback" class="text-cyanNeon hover:underline">Обратная связь</a>
-        <div class="inline-flex items-center rounded-lg border border-cyanNeon/40 bg-space/80 overflow-hidden text-[11px] font-extrabold"><span class="px-2 py-1 bg-cyanNeon text-space">RU</span><a href="en/chatgpt.html" class="px-2 py-1 text-slate-300 hover:text-cyanNeon transition">EN</a></div>
+        <a href="books.html" class="hover:text-cyanNeon transition">Books</a>
+        <a href="cases.html" class="hover:text-cyanNeon transition">Cases</a>
+        <a href="chatgpt.html" class="hover:text-cyanNeon transition">ChatGPT</a>
+        <a href="google-ai.html" class="hover:text-cyanNeon transition">Google + AI</a>
+        <a href="prompts.html" class="hover:text-cyanNeon transition">Prompts</a>
+        <a href="tools.html" class="hover:text-cyanNeon transition">AI Map</a>
+        <a href="glossary.html" class="hover:text-cyanNeon transition">Glossary</a>
+        <a href="index.html#feedback" class="text-cyanNeon hover:underline">Contact</a>
+        <div class="inline-flex items-center rounded-lg border border-cyanNeon/40 bg-space/80 overflow-hidden text-[11px] font-extrabold">
+          <a href="../chatgpt.html" class="px-2 py-1 text-slate-300 hover:text-cyanNeon transition">RU</a>
+          <span class="px-2 py-1 bg-cyanNeon text-space">EN</span>
+        </div>
       </nav>
     </div>
   </header>
-
-  <main class="max-w-4xl mx-auto px-4 sm:px-6 py-10 space-y-8">
-    <div class="flex flex-wrap items-center justify-between gap-2 pb-4 text-xs text-slate-400"><nav aria-label="Хлебные крошки"><a href="index.html" class="hover:text-cyanNeon">Главная</a> <span class="text-slate-600">/</span> <a href="articles.html" class="hover:text-cyanNeon">Статьи</a> <span class="text-slate-600">/</span> <span class="text-slate-200">Настройка ChatGPT с нуля</span></nav><div class="inline-flex items-center gap-1.5 text-[11px] font-bold"><span class="text-slate-400">Шрифт:</span><button id="fontMinus" type="button" class="px-2 py-0.5 rounded border border-slate-700 text-slate-300 hover:border-cyanNeon cursor-pointer">А-</button><button id="fontPlus" type="button" class="px-2 py-0.5 rounded border border-slate-700 text-slate-300 hover:border-cyanNeon cursor-pointer">А+</button></div></div>
+  <main class="max-w-4xl mx-auto px-4 sm:px-6 py-8 sm:py-12">
     <article class="glass-card rounded-3xl p-6 sm:p-10 space-y-7">
       <div class="space-y-3">
-        <span class="inline-block px-3 py-1 rounded-full bg-cyanNeon/15 border border-cyanNeon/35 text-xs font-bold text-cyanNeon">Пошаговый гайд • Декабрь 2026</span>
-        <h1 class="text-2xl sm:text-4xl font-black text-iceWhite leading-tight">Как настроить ChatGPT новичку с нуля под свои нужды</h1>
-        <p class="text-sm sm:text-base text-slate-300 leading-relaxed">Полное руководство с готовым шаблоном пользовательских инструкций, таблицей настроек и примерами промптов.</p>
+        <span class="text-xs font-bold uppercase tracking-wider text-cyanNeon">Step-by-Step Guide • December 2026</span>
+        <h1 class="text-2xl sm:text-4xl font-black text-iceWhite leading-tight">How to Set Up ChatGPT From Scratch for Your Needs</h1>
+        <p class="text-sm text-slate-300">Configure 4 core settings once so ChatGPT stops giving generic filler and responds in your preferred style every time.</p>
       </div>
-
-      <img src="chatgpt-cover.jpg" alt="Настройка ChatGPT с нуля — пошаговое руководство для новичков" width="1200" height="675" class="w-full rounded-2xl border border-cyanNeon/30">
-
-      <div class="space-y-7 text-sm sm:text-base text-slate-200 leading-relaxed">
-        
-<div class="rounded-2xl border border-cyanNeon/35 bg-space/75 p-5">
-  <strong class="text-cyanNeon block mb-1.5">Короткий ответ:</strong>
-  Чтобы ChatGPT сразу давал точные ответы без воды, откройте <strong>Настройки → Персонализация → Пользовательские инструкции (Custom Instructions)</strong>, пропишите 4 правила формата, проверьте раздел <strong>Память (Memory)</strong> и отключите передачу переписок на обучение в <strong>Data controls</strong>.
-</div>
-
-<section class="space-y-3">
-  <h2 class="text-xl font-black text-iceWhite">Где и что настраивается в ChatGPT: сводная таблица</h2>
-  <div class="overflow-x-auto rounded-2xl border border-slate-700/80">
-    <table class="w-full text-left text-xs sm:text-sm border-collapse">
-      <thead class="bg-space/90 text-cyanNeon">
-        <tr>
-          <th class="p-3 border-b border-slate-700">Раздел</th>
-          <th class="p-3 border-b border-slate-700">Где найти</th>
-          <th class="p-3 border-b border-slate-700">Для чего нужен</th>
-        </tr>
-      </thead>
-      <tbody class="divide-y divide-slate-800 bg-space/50">
-        <tr>
-          <td class="p-3 font-bold text-iceWhite">Custom Instructions</td>
-          <td class="p-3">Settings → Personalization</td>
-          <td class="p-3">Постоянные правила стиля, роли и формата (1 500–5 000 символов)</td>
-        </tr>
-        <tr>
-          <td class="p-3 font-bold text-iceWhite">Memory (Память)</td>
-          <td class="p-3">Personalization → Memory</td>
-          <td class="p-3">Сохранённые факты и контекст прошлых диалогов</td>
-        </tr>
-        <tr>
-          <td class="p-3 font-bold text-iceWhite">Projects (Проекты)</td>
-          <td class="p-3">Боковое меню → Projects</td>
-          <td class="p-3">Отдельные файлы и инструкции под конкретную тему</td>
-        </tr>
-        <tr>
-          <td class="p-3 font-bold text-iceWhite">Data Controls</td>
-          <td class="p-3">Settings → Data controls</td>
-          <td class="p-3">Отключение обучения моделей на ваших диалогах</td>
-        </tr>
-      </tbody>
-    </table>
-  </div>
-</section>
-
-<section class="space-y-3">
-  <h2 class="text-xl font-black text-iceWhite">Готовый шаблон Custom Instructions для новичка</h2>
-  <p>Скопируйте этот текст в поле пользовательских инструкций и подставьте свою сферу деятельности:</p>
-  <div id="ciTemplateBox" class="rounded-2xl border border-slate-700 bg-space/85 p-4 text-xs sm:text-sm text-slate-200 space-y-1.5 relative"><div class="flex justify-end"><button id="copyCiTemplate" type="button" onclick="var b=document.getElementById('ciTemplateBox');if(navigator.clipboard)navigator.clipboard.writeText(b.innerText.replace('Скопировать шаблон',' ').trim());this.textContent='Скопировано ✓';" class="px-3 py-1 rounded-lg border border-cyanNeon/40 text-[11px] font-bold text-cyanNeon hover:bg-cyanNeon/15 cursor-pointer">Скопировать шаблон</button></div>
-    <p>Я новичок в теме ИИ, работаю в сфере [ваша сфера / малый бизнес / учёба].</p>
-    <p>1. Отвечай простым и живым русским языком без канцелярита (термины объясняй в скобках).</p>
-    <p>2. Начинай ответ сразу с сути или готового решения, без длинных вступлений.</p>
-    <p>3. Используй короткие абзацы, списки и компактные таблицы для сравнений.</p>
-    <p>4. Если в моём запросе не хватает данных, сначала задай 1–2 коротких уточняющих вопроса.</p>
-  </div>
-</section>
-
-<section class="space-y-3">
-  <h2 class="text-xl font-black text-iceWhite">3 готовых примера промптов после настройки</h2>
-  <ul class="space-y-2.5 list-disc list-inside text-slate-300">
-    <li><strong class="text-iceWhite">Для работы:</strong> «Разбери 5 частых возражений клиентов в нише [ниша] и предложи короткие ответы в дружелюбном тоне».</li>
-    <li><strong class="text-iceWhite">Для учёбы:</strong> «Объясни тему [тема] простыми словами за 5 минут и составь 3 вопроса для самопроверки».</li>
-    <li><strong class="text-iceWhite">Для блога и сайта:</strong> «Предложи 5 заголовков под поисковый запрос [запрос] и структуру статьи из 4 шагов».</li>
-  </ul>
-</section>
-
-<section class="space-y-2">
-  <h2 class="text-xl font-black text-iceWhite">Защита приватности и Временный чат</h2>
-  <p>Чтобы новые переписки не попадали в обучение моделей, отключите в разделе <strong>Settings → Data controls</strong> переключатель <strong>Improve the model for everyone</strong>. А если нужно задать разовый личный вопрос без сохранения в истории и памяти, нажимайте кнопку <strong>Temporary Chat</strong> вверху нового окна.</p>
-</section>
-
-      </div>
-
-      <div class="rounded-2xl border border-magentaCyber/35 bg-space/75 p-5 space-y-3">
-        <h2 class="text-lg font-black text-iceWhite">Системное изучение нейросетей</h2>
-        <p class="text-xs sm:text-sm text-slate-300">Книга № 1 «Искусственный интеллект: от первых идей до новой эпохи» (серия «ИИ для всех», 219 стр., 19 глав, автор Алексей Богатырь).</p>
-        <div class="flex flex-wrap gap-3 pt-1">
-          <a href="https://vk.ru/market/product/iskusstvenny-intellekt-ot-pervykh-idey-do-novoy-epokhi-kniga-1-seria-ii-dlya-vsekh-243820089-14336115" target="_blank" rel="noopener noreferrer" class="neon-btn px-4 py-2.5 rounded-xl text-xs">Открыть Книгу № 1 (490 ₽)</a>
-          <a href="https://dzen.ru/a/ayIxkadPhiIeNu_J" target="_blank" rel="noopener noreferrer" class="px-4 py-2.5 rounded-xl border border-cyanNeon/40 text-xs font-bold text-iceWhite hover:bg-cyanNeon/15 transition">Читать в Дзене</a>
-          <a href="https://vk.ru/@neyro_kosmos-kak-nastroit-chatgpt-novichku-s-nulya-pod-svoi-nuzhdy-poshag" target="_blank" rel="noopener noreferrer" class="px-4 py-2.5 rounded-xl border border-cyanNeon/40 text-xs font-bold text-iceWhite hover:bg-cyanNeon/15 transition">Статья ВКонтакте</a>
-          <a href="index.html#feedback" class="px-4 py-2.5 rounded-xl border border-slate-600 text-xs font-bold text-iceWhite hover:border-cyanNeon/50 transition">Задать вопрос автору</a>
-          <button type="button" onclick="navigator.clipboard&&navigator.clipboard.writeText(location.href);this.textContent='Ссылка скопирована ✓';" class="px-4 py-2.5 rounded-xl border border-slate-600 text-xs font-bold text-slate-200 hover:border-cyanNeon/50 transition cursor-pointer">Поделиться гайдом</button>
+      <img src="../chatgpt-cover.jpg" alt="ChatGPT Setup Cover" class="w-full rounded-2xl border border-cyanNeon/30" />
+      <section class="space-y-2">
+        <h2 class="text-xl font-black text-iceWhite">1. Custom Instructions (Settings → Personalization)</h2>
+        <p class="text-sm text-slate-300 leading-relaxed">Open <strong>Settings → Personalization → Custom Instructions</strong> (on mobile: <strong>Settings → Customize ChatGPT</strong>) and toggle <strong>Enable customization</strong>. Free and Go plans allow up to 1,500 characters; Plus, Pro, and Business support up to 5,000 characters.</p>
+        <div class="rounded-2xl border border-slate-700 bg-space/85 p-4 text-xs sm:text-sm text-slate-200 space-y-1.5">
+          <p class="font-bold text-cyanNeon">Ready-to-copy beginner template:</p>
+          <p>"I am a beginner using AI for writing, learning, and everyday tasks. Reply clearly without fluff. Lead with the direct answer or solution, then give a short explanation. Explain technical terms in plain English. If my request lacks details, ask 2–3 brief clarifying questions first."</p>
         </div>
-      </div>
-
-      <div class="pt-2 border-t border-slate-700/70 flex flex-wrap items-center justify-between gap-3 text-xs">
-        <a href="index.html" class="font-bold text-cyanNeon hover:underline">← Вернуться на главную страницу хаба</a>
-        <a href="google-ai.html" class="font-bold text-magentaCyber hover:underline">Читайте также: Как объединить все сервисы Google с ИИ →</a>
+      </section>
+      <section class="space-y-2">
+        <h2 class="text-xl font-black text-iceWhite">2. Memory (Saved Memories & Reference Chat History)</h2>
+        <p class="text-sm text-slate-300 leading-relaxed">Under <strong>Settings → Personalization → Memory</strong>, you can manage both <strong>Saved Memories</strong> (explicit facts you can view or delete) and <strong>Reference Chat History</strong> (background context from past chats). You can also say "Remember that..." or "What do you remember about me?" directly in chat.</p>
+      </section>
+      <section class="space-y-2">
+        <h2 class="text-xl font-black text-iceWhite">3. Projects & Custom GPTs</h2>
+        <p class="text-sm text-slate-300 leading-relaxed">Use <strong>Projects</strong> as separate workspaces with their own files, chat history, and project-level instructions (which override your global instructions). Use <strong>Custom GPTs</strong> when you want an isolated assistant that does not pull from your global account memory.</p>
+      </section>
+      <section class="space-y-2">
+        <h2 class="text-xl font-black text-iceWhite">4. Temporary Chat & Data Privacy</h2>
+        <p class="text-sm text-slate-300 leading-relaxed">For sensitive drafts or one-off questions, start a <strong>Temporary Chat</strong> (doesn't appear in history, doesn't update memory, and isn't used for training). To opt out of model training across regular chats, open <strong>Settings → Data controls</strong> and turn off <strong>Improve the model for everyone</strong>.</p>
+      </section>
+      <div class="pt-4 border-t border-slate-700/70 flex flex-wrap justify-between gap-3 text-xs">
+        <a href="index.html" class="font-bold text-cyanNeon hover:underline">← Back to English Hub</a>
+        <a href="google-ai.html" class="font-bold text-magentaCyber hover:underline">Next: Connect Google Workspace + AI →</a>
       </div>
     </article>
   </main>
-  <section class="max-w-5xl mx-auto px-4 sm:px-6 pb-8">
-    <div class="glass-card rounded-3xl p-5 sm:p-6 flex flex-wrap items-center justify-between gap-4">
-      <div class="space-y-1">
-        <span class="text-[11px] font-bold uppercase tracking-wider text-cyanNeon">Читайте нас там, где удобно</span>
-        <p class="text-xs sm:text-sm text-slate-300">Новые гайды, разборы и анонсы книг выходят на всех площадках проекта.</p>
-      </div>
-      <div class="flex flex-wrap gap-2.5 text-xs font-bold">
-        <a href="https://vk.ru/neyro_kosmos" target="_blank" rel="noopener noreferrer" class="px-3.5 py-2 rounded-xl border border-cyanNeon/40 bg-space/80 hover:bg-cyanNeon/15 text-iceWhite transition">ВКонтакте</a>
-        <a href="https://dzen.ru/neyro_kosmos" target="_blank" rel="noopener noreferrer" class="px-3.5 py-2 rounded-xl border border-cyanNeon/40 bg-space/80 hover:bg-cyanNeon/15 text-iceWhite transition">Дзен</a>
-        <a href="https://t.me/neyro_kosmos" target="_blank" rel="noopener noreferrer" class="px-3.5 py-2 rounded-xl border border-cyanNeon/40 bg-space/80 hover:bg-cyanNeon/15 text-iceWhite transition">Telegram</a>
-        <a href="https://max.ru/channel_neyro_kosmos" target="_blank" rel="noopener noreferrer" class="px-3.5 py-2 rounded-xl border border-magentaCyber/40 bg-space/80 hover:bg-magentaCyber/15 text-iceWhite transition">MAX</a>
-      </div>
-    </div>
-  </section>
-  <footer class="border-t border-slate-800 bg-space/90 py-6">
+  <footer class="border-t border-slate-800 bg-space/90 py-6 mt-10">
     <div class="max-w-5xl mx-auto px-4 sm:px-6 flex flex-col sm:flex-row items-center justify-between gap-3 text-xs text-slate-400">
-      <span>© 2026 НЕЙРОСЕТИ | Сайты и проекты с ИИ для новичков • Алексей Богатырь</span>
+      <span>© 2026 NEYROSETI | AI Websites & Projects for Beginners • Alexey Bogatyr</span>
       <div class="flex flex-wrap items-center gap-4">
-        <a href="articles.html" class="hover:text-cyanNeon transition">Статьи</a>
-        <a href="books.html" class="hover:text-cyanNeon transition">Книги</a>
-        <a href="prompts.html" class="hover:text-cyanNeon transition">Промпты</a>
-        <a href="rss.xml" class="hover:text-cyanNeon transition">RSS</a>
-        <a href="index.html#feedback" class="text-cyanNeon hover:underline">Обратная связь</a>
+        <a href="https://vk.ru/neyro_kosmos" target="_blank" rel="noopener noreferrer" class="hover:text-cyanNeon transition">VK</a>
+        <a href="https://dzen.ru/neyro_kosmos" target="_blank" rel="noopener noreferrer" class="hover:text-cyanNeon transition">Dzen</a>
+        <a href="https://t.me/neyro_kosmos" target="_blank" rel="noopener noreferrer" class="hover:text-cyanNeon transition">Telegram</a>
+        <a href="https://max.ru/channel_neyro_kosmos" target="_blank" rel="noopener noreferrer" class="hover:text-cyanNeon transition">MAX</a>
+        <a href="../index.html" class="text-cyanNeon hover:underline">Русская версия</a>
       </div>
     </div>
   </footer>
-  <button id="backToTopBtn" type="button" aria-label="Наверх" class="fixed bottom-5 right-5 z-40 hidden w-11 h-11 rounded-full bg-space/90 border border-cyanNeon/50 text-cyanNeon hover:bg-cyanNeon hover:text-space font-black shadow-lg transition cursor-pointer">↑</button>
+  <button id="backToTopBtn" type="button" aria-label="Back to top" class="fixed bottom-5 right-5 z-40 hidden w-11 h-11 rounded-full bg-space/90 border border-cyanNeon/50 text-cyanNeon hover:bg-cyanNeon hover:text-space font-black shadow-lg transition cursor-pointer">↑</button>
   <script>
     (function () {
       var bar = document.getElementById('readProgress');
@@ -253,18 +138,6 @@
       if (topBtn) topBtn.addEventListener('click', function () { window.scrollTo({ top: 0, behavior: 'smooth' }); });
     })();
   </script>
-  <script>
-    (function () {
-      var fs = 100;
-      var mainEl = document.querySelector('main');
-      var minus = document.getElementById('fontMinus');
-      var plus = document.getElementById('fontPlus');
-      if (mainEl && minus && plus) {
-        minus.addEventListener('click', function () { fs = Math.max(85, fs - 10); mainEl.style.fontSize = fs + '%'; });
-        plus.addEventListener('click', function () { fs = Math.min(130, fs + 10); mainEl.style.fontSize = fs + '%'; });
-      }
-    })();
-  </script>
-<script src="notice.js" defer></script>
+<script src="../notice.js" defer></script>
 </body>
 </html>

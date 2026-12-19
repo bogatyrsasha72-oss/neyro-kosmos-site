@@ -21,23 +21,7 @@
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
-  <script src="https://cdn.tailwindcss.com/3.4.17"></script>
-  <script>
-    tailwind.config = {
-      theme: {
-        extend: {
-          fontFamily: { sans: ['Montserrat', 'system-ui', 'sans-serif'] },
-          colors: {
-            space: '#070B1E',
-            cyanNeon: '#00E5FF',
-            magentaCyber: '#D946EF',
-            blueElectric: '#3B82F6',
-            iceWhite: '#F8FAFC'
-          }
-        }
-      }
-    };
-  </script>
+  <link rel="stylesheet" href="../tailwind.css">
   <style>
     body {
       background:
@@ -152,5 +136,6 @@
       if (topBtn) topBtn.addEventListener('click', function () { window.scrollTo({ top: 0, behavior: 'smooth' }); });
     })();
   </script>
+<script src="../notice.js" defer></script>
 </body>
 </html>

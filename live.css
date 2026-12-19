@@ -1,0 +1,11 @@
+/* Живые кнопки */
+.neon-btn,.live-btn,a.glass-card{transition:transform .18s ease,box-shadow .2s ease,border-color .2s ease,opacity .2s ease}
+.neon-btn:hover,.live-btn:hover{transform:translateY(-2px) scale(1.02);box-shadow:0 0 28px rgba(0,229,255,.45)}
+.neon-btn:active,.live-btn:active{transform:translateY(0) scale(.98)}
+a.glass-card:hover{transform:translateY(-4px);border-color:rgba(0,229,255,.6);box-shadow:0 12px 34px rgba(0,229,255,.18)}
+.live-btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;padding:11px 18px;border-radius:14px;font-weight:800;font-size:13px;text-align:center;border:1px solid rgba(0,229,255,.45);background:rgba(7,11,30,.8);color:#F8FAFC}
+.live-btn.is-main{background:linear-gradient(90deg,#00E5FF,#3B82F6 55%,#D946EF);color:#070B1E;border-color:transparent}
+.live-btn.is-pulse{animation:livePulse 2.6s ease-in-out infinite}
+@keyframes livePulse{0%,100%{box-shadow:0 0 0 0 rgba(0,229,255,.45)}50%{box-shadow:0 0 0 9px rgba(0,229,255,0)}}
+.live-btn:focus-visible,.neon-btn:focus-visible,a.glass-card:focus-visible{outline:2px solid #00E5FF;outline-offset:3px}
+@media (prefers-reduced-motion:reduce){.live-btn.is-pulse{animation:none}.neon-btn,.live-btn,a.glass-card{transition:none}.neon-btn:hover,.live-btn:hover,a.glass-card:hover{transform:none}}

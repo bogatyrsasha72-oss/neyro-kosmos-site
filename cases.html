@@ -2,7 +2,7 @@
 <html lang="ru" class="scroll-smooth">
 <head>
   <title>Кейсы и реальные проекты на ИИ — НЕЙРОСЕТИ</title>
-  <meta name="description" content="Реальные проекты, созданные и развиваемые с помощью нейросетей: сайт-хаб на Netlify, серия из 4 книг, 4 медиаканала и тематические сообщества ВКонтакте.">
+  <meta name="description" content="Реальные проекты, созданные и развиваемые с помощью нейросетей: сайт-хаб на GitHub Pages, серия из 4 книг, 4 медиаканала и тематические сообщества ВКонтакте.">
   <link rel="canonical" href="https://bogatyrsasha72-oss.github.io/neyro-kosmos-site/cases.html">
   <meta property="og:title" content="Кейсы и реальные проекты на ИИ — НЕЙРОСЕТИ">
   <meta property="og:description" content="Живые примеры применения ИИ: сайты, книги, медиаканалы и нишевые сообщества.">
@@ -38,23 +38,7 @@
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
-  <script src="https://cdn.tailwindcss.com/3.4.17"></script>
-  <script>
-    tailwind.config = {
-      theme: {
-        extend: {
-          fontFamily: { sans: ['Montserrat', 'system-ui', 'sans-serif'] },
-          colors: {
-            space: '#070B1E',
-            cyanNeon: '#00E5FF',
-            magentaCyber: '#D946EF',
-            blueElectric: '#3B82F6',
-            iceWhite: '#F8FAFC'
-          }
-        }
-      }
-    };
-  </script>
+  <link rel="stylesheet" href="tailwind.css">
   <style>
     body {
       background:
@@ -120,7 +104,7 @@
       <div class="grid grid-cols-1 md:grid-cols-2 gap-4">
         <article class="rounded-2xl border border-cyanNeon/35 bg-space/75 p-5 space-y-2.5">
           <span class="text-[11px] font-bold text-cyanNeon uppercase">Веб-проект</span>
-          <h2 class="text-lg font-black text-iceWhite">Сайт-хаб «НЕЙРОСЕТИ» на Netlify</h2>
+          <h2 class="text-lg font-black text-iceWhite">Сайт-хаб «НЕЙРОСЕТИ» на GitHub Pages</h2>
           <p class="text-xs sm:text-sm text-slate-300 leading-relaxed">Многостраничный сайт с интерактивным конструктором промптов, картой нейросетей, словарём, формой обратной связи и полной SEO-подготовкой под Яндекс и Google.</p>
           <a href="prompts.html" class="inline-block text-xs font-bold text-cyanNeon hover:underline">Открыть конструктор промптов →</a>
         </article>
@@ -200,5 +184,6 @@
       if (topBtn) topBtn.addEventListener('click', function () { window.scrollTo({ top: 0, behavior: 'smooth' }); });
     })();
   </script>
+<script src="notice.js" defer></script>
 </body>
 </html>

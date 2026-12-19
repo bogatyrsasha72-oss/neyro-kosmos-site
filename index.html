@@ -158,27 +158,8 @@
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
-  <script src="https://cdn.tailwindcss.com/3.4.17"></script>
+  <link rel="stylesheet" href="tailwind.css">
   <script src="https://unpkg.com/lucide@0.460.0/dist/umd/lucide.min.js"></script>
-
-  <script>
-    tailwind.config = {
-      theme: {
-        extend: {
-          fontFamily: {
-            sans: ['Montserrat', 'system-ui', 'sans-serif'],
-          },
-          colors: {
-            space: '#070B1E',
-            cyanNeon: '#00E5FF',
-            magentaCyber: '#D946EF',
-            blueElectric: '#3B82F6',
-            iceWhite: '#F8FAFC',
-          }
-        }
-      }
-    };
-  </script>
 
   <style>
     body {
@@ -308,6 +289,7 @@
   <link rel="alternate" hreflang="en" href="https://bogatyrsasha72-oss.github.io/neyro-kosmos-site/en/">
   <link rel="alternate" hreflang="x-default" href="https://bogatyrsasha72-oss.github.io/neyro-kosmos-site/">
   <link rel="alternate" type="application/rss+xml" title="НЕЙРОСЕТИ RSS" href="https://bogatyrsasha72-oss.github.io/neyro-kosmos-site/rss.xml">
+<link rel="stylesheet" href="live.css">
 </head>
 <body class="cosmic-bg min-h-screen relative antialiased selection:bg-cyanNeon selection:text-space">
   <canvas id="neural3dCanvas" aria-hidden="true"></canvas>
@@ -330,6 +312,7 @@
         <a href="#platforms" class="hover:text-cyanNeon transition">Площадки</a>
         <a href="articles.html" class="hover:text-cyanNeon transition">Статьи</a>
         <a href="books.html" class="hover:text-cyanNeon transition">Книги</a>
+        <a href="audiobooks.html" class="hover:text-cyanNeon transition">Аудиокниги</a>
         <a href="#quickstart" class="hover:text-cyanNeon transition">Старт</a>
         <a href="prompts.html" class="hover:text-cyanNeon transition">Промпты</a>
         <a href="tools.html" class="hover:text-cyanNeon transition">Карта ИИ</a>
@@ -350,6 +333,7 @@
       <a href="#platforms" class="m-link px-3 py-2 rounded-xl bg-slate-900/80 border border-slate-700">Площадки</a>
       <a href="articles.html" class="m-link px-3 py-2 rounded-xl bg-slate-900/80 border border-cyanNeon/40 text-cyanNeon">Все статьи</a>
       <a href="books.html" class="m-link px-3 py-2 rounded-xl bg-slate-900/80 border border-slate-700">Все книги</a>
+        <a href="audiobooks.html" class="m-link px-3 py-2 rounded-xl bg-slate-900/80 border border-cyanNeon/40 text-cyanNeon">Аудиокниги</a>
       <a href="cases.html" class="m-link px-3 py-2 rounded-xl bg-slate-900/80 border border-slate-700">Кейсы на ИИ</a>
       <a href="chatgpt.html" class="m-link px-3 py-2 rounded-xl bg-slate-900/80 border border-slate-700">Гайд ChatGPT</a>
       <a href="google-ai.html" class="m-link px-3 py-2 rounded-xl bg-slate-900/80 border border-slate-700">Google + ИИ</a>
@@ -388,6 +372,7 @@
             <i data-lucide="book-open" class="w-4 h-4"></i>
             <span>Выбрать книгу</span>
           </a>
+          <a href="audiobooks.html" class="live-btn is-pulse">🎧 Аудиокниги</a>
           <button id="copyAllLinksBtn" type="button" class="inline-flex items-center gap-2 px-5 py-3 rounded-xl border border-cyanNeon/40 bg-space/70 hover:bg-cyanNeon/15 text-sm font-bold text-iceWhite transition">
             <i data-lucide="copy" class="w-4 h-4 text-cyanNeon"></i>
             <span>Скопировать ссылки на все площадки</span>
@@ -1424,5 +1409,6 @@
     })();
   </script>
 
+<script src="notice.js" defer></script>
 </body>
 </html>

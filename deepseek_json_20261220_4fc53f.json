@@ -1,0 +1,21 @@
+{
+  "ru": [
+    { "url": "/", "title": "Главная" },
+    { "url": "/articles/", "title": "Статьи" },
+    { "url": "/books/", "title": "Книги" },
+    { "url": "/audiobooks/", "title": "Аудиокниги" },
+    { "url": "/prompts/", "title": "Промпты" },
+    { "url": "/tools/", "title": "Карта ИИ" },
+    { "url": "/cases/", "title": "Кейсы" },
+    { "url": "/glossary/", "title": "Словарь" },
+    { "url": "/editor/", "title": "Конструктор промптов" }
+  ],
+  "en": [
+    { "url": "/en/", "title": "Home" },
+    { "url": "/en/books/", "title": "Books" },
+    { "url": "/en/cases/", "title": "Cases" },
+    { "url": "/en/prompts/", "title": "Prompts" },
+    { "url": "/en/tools/", "title": "AI Map" },
+    { "url": "/en/glossary/", "title": "Glossary" }
+  ]
+}

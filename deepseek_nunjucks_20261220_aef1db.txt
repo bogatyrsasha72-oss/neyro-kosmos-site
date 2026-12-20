@@ -1,0 +1,12 @@
+{# src/_includes/partials/yandex-ad.njk #}
+{% set adBlock = yandexAdBlock or 1 %}
+<div id="yandex_rtb_R-A-20703973-{{ adBlock }}"></div>
+<script>
+  window.yaContextCb = window.yaContextCb || [];
+  window.yaContextCb.push(function () {
+    Ya.Context.AdvManager.render({
+      blockId: "R-A-20703973-{{ adBlock }}",
+      renderTo: "yandex_rtb_R-A-20703973-{{ adBlock }}"
+    });
+  });
+</script>

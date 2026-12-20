@@ -272,30 +272,14 @@
     }
 
   </style>
-  <!-- Yandex.Metrika counter -->
-  <script type="text/javascript">
-    (function(m,e,t,r,i,k,a){
-        m[i]=m[i]||function(){(m[i].a=m[i].a||[]).push(arguments)};
-        m[i].l=1*new Date();
-        for (var j = 0; j < document.scripts.length; j++) {if (document.scripts[j].src === r) { return; }}
-        k=e.createElement(t),a=e.getElementsByTagName(t)[0],k.async=1,k.src=r,a.parentNode.insertBefore(k,a)
-    })(window, document, 'script', 'https://mc.yandex.ru/metrika/tag.js?id=115129971', 'ym');
-
-    ym(115129971, 'init', {ssr:true, webvisor:true, clickmap:true, accurateTrackBounce:true, trackLinks:true});
-  </script>
-  <noscript><div><img src="https://mc.yandex.ru/watch/115129971" style="position:absolute; left:-9999px;" alt="" /></div></noscript>
-  <!-- /Yandex.Metrika counter -->
   <link rel="alternate" hreflang="ru" href="https://bogatyrsasha72-oss.github.io/neyro-kosmos-site/">
   <link rel="alternate" hreflang="en" href="https://bogatyrsasha72-oss.github.io/neyro-kosmos-site/en/">
   <link rel="alternate" hreflang="x-default" href="https://bogatyrsasha72-oss.github.io/neyro-kosmos-site/">
   <link rel="alternate" type="application/rss+xml" title="НЕЙРОСЕТИ RSS" href="https://bogatyrsasha72-oss.github.io/neyro-kosmos-site/rss.xml">
-<link rel="stylesheet" href="live.css">
-<!-- Yandex Autoplacement 20703973 -->
-<script src="https://yandex.ru/ads/system/context.js" async></script>
-<script data-page-id="20703973" src="https://yandex.ru/ads/system/ap-loader.js" async></script>
+  <link rel="stylesheet" href="live.css">
+  <link rel="stylesheet" href="hologram.css">
 </head>
 <body class="cosmic-bg min-h-screen relative antialiased selection:bg-cyanNeon selection:text-space">
-  <canvas id="neural3dCanvas" aria-hidden="true"></canvas>
   <div class="fixed inset-0 stars-layer pointer-events-none opacity-60 z-0" aria-hidden="true"></div>
 
   <!-- Top Navigation -->
@@ -349,41 +333,55 @@
   </div>
 
   <main id="top" class="relative z-10 max-w-6xl mx-auto px-4 sm:px-6 pt-10 pb-20 space-y-16">
-    <!-- Hero Section -->
-    <section class="glass-card rounded-3xl p-6 sm:p-10 relative overflow-hidden">
-      <div class="absolute -right-24 -top-24 w-72 h-72 rounded-full bg-cyanNeon/15 blur-3xl pointer-events-none" aria-hidden="true"></div>
-      <div class="absolute -left-24 -bottom-24 w-72 h-72 rounded-full bg-magentaCyber/15 blur-3xl pointer-events-none" aria-hidden="true"></div>
-
-      <div class="relative grid grid-cols-1 lg:grid-cols-12 gap-7 items-center">
-        <div class="lg:col-span-7 space-y-5">
-        <div class="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full border border-cyanNeon/35 bg-cyanNeon/10 text-cyanNeon text-xs font-bold tracking-wide">
-          <i data-lucide="sparkles" class="w-3.5 h-3.5"></i>
-          <span>Официальный хаб проекта • Автор Алексей Богатырь</span>
+    <!-- Interactive holographic globe hero -->
+    <section class="hero-hologram glass-card rounded-3xl p-6 sm:p-10 relative overflow-hidden">
+      <div class="hero-grid">
+        <div class="hero-copy">
+          <div class="hero-kicker"><span class="hero-kicker-dot" aria-hidden="true"></span> Официальный хаб проекта · Алексей Богатырь</div>
+          <h1 class="hero-title"><span class="neon-gradient-text">НЕЙРОСЕТИ</span><small>Ваш маршрут по миру ИИ</small></h1>
+          <p class="hero-description">Сайты и проекты с ИИ для новичков. Исследуйте книги, аудиогайды, статьи, промпты и карту нейросетей — всё собрано в одной точке входа.</p>
+          <div class="hero-actions">
+            <a href="#books" class="neon-btn inline-flex items-center gap-2 text-sm font-extrabold"><i data-lucide="book-open" class="w-4 h-4"></i><span>Выбрать книгу</span></a>
+            <a href="tools.html" class="live-btn"><i data-lucide="orbit" class="w-4 h-4"></i><span>Карта ИИ</span></a>
+            <a href="audiobooks.html" class="live-btn">Аудиокниги</a>
+          </div>
+          <div class="hero-note">Вращайте сферу мышью или пальцем — узлы ведут к разделам проекта</div>
         </div>
 
-        <h1 class="text-3xl sm:text-5xl font-black leading-tight tracking-tight text-iceWhite">
-          <span class="neon-gradient-text">НЕЙРОСЕТИ</span><br>
-          Сайты и проекты с ИИ для новичков
-        </h1>
-
-        <p class="text-slate-300 text-sm sm:text-base leading-relaxed max-w-2xl">
-          Единая точка входа в экосистему проекта: практические книги без лишней воды, пошаговые гайды по настройке нейросетей и готовые сценарии для сайтов, блогов и повседневных задач.
-        </p>
-
-        <div class="flex flex-wrap items-center gap-3 pt-2">
-          <a href="#books" class="neon-btn inline-flex items-center gap-2 px-5 py-3 rounded-xl text-sm">
-            <i data-lucide="book-open" class="w-4 h-4"></i>
-            <span>Выбрать книгу</span>
-          </a>
-          <a href="audiobooks.html" class="live-btn is-pulse">🎧 Аудиокниги</a>
-          <button id="copyAllLinksBtn" type="button" class="inline-flex items-center gap-2 px-5 py-3 rounded-xl border border-cyanNeon/40 bg-space/70 hover:bg-cyanNeon/15 text-sm font-bold text-iceWhite transition">
-            <i data-lucide="copy" class="w-4 h-4 text-cyanNeon"></i>
-            <span>Скопировать ссылки на все площадки</span>
-          </button>
-        </div>
-        </div>
-        <div class="lg:col-span-5">
-          <img src="cover.jpg" alt="НЕЙРОСЕТИ | Сайты и проекты с ИИ для новичков — книги, гайды и каналы" width="1200" height="675" loading="eager" class="w-full rounded-2xl border border-cyanNeon/35 shadow-2xl shadow-cyanNeon/15">
+        <div class="globe-stage" aria-label="Интерактивная карта разделов сайта">
+          <div class="globe-shell" id="globeShell">
+            <div class="globe-aura" aria-hidden="true"></div>
+            <div class="orbit-line" aria-hidden="true"></div><div class="orbit-line orbit-line-two" aria-hidden="true"></div><div class="orbit-line orbit-line-three" aria-hidden="true"></div>
+            <div class="globe-fallback" aria-hidden="true"></div>
+            <canvas id="webglGlobe" class="webgl-globe" tabindex="0" role="button" aria-label="Кликайте по светящимся узлам или перетаскивайте глобус"></canvas>
+            <div class="poi-search"><label for="poiSearch">Найти точку интереса</label><input id="poiSearch" type="search" autocomplete="off" placeholder="Например, книги или карта ИИ" aria-autocomplete="list" aria-controls="poiSuggestions"><div id="poiSuggestions" role="listbox" hidden></div></div>
+            <div class="globe-filters" role="group" aria-label="Фильтр точек интереса">
+              <button type="button" class="globe-filter is-active" data-poi-filter="all" aria-pressed="true">Все</button>
+              <button type="button" class="globe-filter" data-poi-filter="books" aria-pressed="false">Книги</button>
+              <button type="button" class="globe-filter" data-poi-filter="articles" aria-pressed="false">Статьи</button>
+              <button type="button" class="globe-filter" data-poi-filter="tools" aria-pressed="false">Карта ИИ</button>
+              <button type="button" class="globe-filter" data-poi-filter="prompts" aria-pressed="false">Промпты</button>
+            </div>
+            <div class="globe-layers" role="group" aria-label="Режим визуализации глобуса">
+              <button type="button" class="globe-layer is-active" data-globe-layer="network" aria-pressed="true">Сеть</button>
+              <button type="button" class="globe-layer" data-globe-layer="nodes" aria-pressed="false">Узлы</button>
+              <button type="button" class="globe-layer" data-globe-layer="flows" aria-pressed="false">Потоки</button>
+            </div>
+            <a class="globe-tag globe-tag-books" href="books.html"><i aria-hidden="true"></i>Книги</a>
+            <a class="globe-tag globe-tag-tools" href="tools.html"><i aria-hidden="true"></i>Карта ИИ</a>
+            <a class="globe-tag globe-tag-articles" href="articles.html"><i aria-hidden="true"></i>Статьи</a>
+            <a class="globe-tag globe-tag-prompts" href="prompts.html"><i aria-hidden="true"></i>Промпты</a>
+            <div class="globe-status"><span>●</span> WEB NETWORK · ONLINE</div>
+            <output id="globeFps" class="globe-fps" aria-live="off" title="Фактическая частота отрисовки глобуса">FPS —</output>
+            <div class="globe-controls"><button type="button" class="globe-control" id="globeReset">Сбросить ракурс</button><button type="button" class="globe-control" id="globePause" aria-pressed="false">Приостановить вращение</button><button type="button" class="globe-control" id="globeSound" aria-pressed="false">Звук: выкл.</button></div>
+            <div class="globe-tooltip" id="globeTooltip" role="status" aria-live="polite" hidden>
+              <button type="button" class="globe-tooltip-close" id="globeTooltipClose" aria-label="Закрыть подсказку">×</button>
+              <span class="globe-tooltip-kicker" id="globeTooltipRegion">Узел сети</span>
+              <strong id="globeTooltipTitle"></strong>
+              <span id="globeTooltipText"></span>
+              <a id="globeTooltipLink" href="tools.html">Открыть раздел <span aria-hidden="true">→</span></a>
+            </div>
+          </div>
         </div>
       </div>
     </section>
@@ -1412,6 +1410,7 @@
     })();
   </script>
 
-<script src="notice.js" defer></script>
+  <script src="hologram.js" defer></script>
+  <script src="hologram-extras.js" defer></script>
 </body>
 </html>

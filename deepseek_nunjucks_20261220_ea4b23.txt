@@ -1,0 +1,26 @@
+---
+layout: layouts/base.njk
+title: "Ваш маршрут по миру ИИ"
+description: "Сайты и проекты с ИИ для новичков..."
+hologram: true
+permalink: "/"
+---
+
+<section class="hero">
+  <h1>НЕЙРОСЕТИ Ваш маршрут по миру ИИ</h1>
+  <p>Сайты и проекты с ИИ для новичков...</p>
+
+  {# Сохраните все ID, которые ждёт hologram.js #}
+  <div id="globeShell">
+    <canvas id="webglGlobe"></canvas>
+    <button id="globePause">Приостановить вращение</button>
+    <button id="globeReset">Сбросить ракурс</button>
+    <div id="globeTooltip">
+      <span id="globeTooltipRegion"></span>
+      <span id="globeTooltipTitle"></span>
+      <span id="globeTooltipText"></span>
+      <a id="globeTooltipLink">Открыть раздел →</a>
+    </div>
+    <span id="globeFps"></span>
+  </div>
+</section>

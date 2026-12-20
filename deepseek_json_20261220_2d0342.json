@@ -1,0 +1,13 @@
+{
+  "ru": [
+    { "url": "/", "title": "Главная" },
+    { "url": "/articles/", "title": "Статьи" },
+    { "url": "/books/", "title": "Книги" },
+    { "url": "/audiobooks/", "title": "Аудиокниги" },
+    { "url": "/prompts/", "title": "Промпты" },
+    { "url": "/tools/", "title": "Карта ИИ" },
+    { "url": "/cases/", "title": "Кейсы" },
+    { "url": "/glossary/", "title": "Словарь" },
+    { "url": "/editor/", "title": "Конструктор промптов" }
+  ]
+}

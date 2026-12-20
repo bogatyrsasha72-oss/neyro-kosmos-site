@@ -1,0 +1,11 @@
+{# yandex-ad.njk #}
+<div id="yandex_rtb_R-A-20703973-{{ yandexAdBlock or 1 }}"></div>
+<script>
+  window.yaContextCb = window.yaContextCb || [];
+  window.yaContextCb.push(function () {
+    Ya.Context.AdvManager.render({
+      blockId: "R-A-20703973-{{ yandexAdBlock or 1 }}",
+      renderTo: "yandex_rtb_R-A-20703973-{{ yandexAdBlock or 1 }}"
+    });
+  });
+</script>

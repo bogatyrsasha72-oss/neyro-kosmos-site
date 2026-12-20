@@ -221,3 +221,39 @@ test('WebGL script contains the render-loop visibility and reduced-motion safegu
   assert.match(source, /prefers-reduced-motion: reduce/);
   assert.match(source, /mobile \? 1000 \/ 30/);
 });
+
+test('mobile frame limiter issues about 30 WebGL draws per second under 60Hz callbacks', () => {
+  const env = createEnvironment({ mobile: true });
+  runScript(env, 'hologram.js');
+  let rafCallbacks = 0;
+  for (let frameNumber = 1; frameNumber <= 62; frameNumber += 1) {
+    if (env.runRaf(frameNumber * 1000 / 60)) rafCallbacks += 1;
+  }
+  assert.ok(rafCallbacks >= 60, `expected many simulated RAF callbacks, got ${rafCallbacks}`);
+  assert.ok(env.drawCalls >= 29 && env.drawCalls <= 31, `expected ~30 rendered frames, got ${env.drawCalls}`);
+  assert.ok(env.drawCalls <= rafCallbacks / 2, 'frame limiter should drop at least half the simulated callbacks');
+});
+
+test('FPS indicator reports the WebGL draw rate after its sampling window', () => {
+  const env = createEnvironment({ mobile: true });
+  runScript(env, 'hologram.js');
+  for (let frameNumber = 1; frameNumber <= 62; frameNumber += 1) env.runRaf(frameNumber * 1000 / 60);
+  assert.match(env.elements.globeFps.textContent, /^FPS \d+$/);
+  const displayedFps = Number(env.elements.globeFps.textContent.slice(4));
+  assert.ok(displayedFps >= 28 && displayedFps <= 31, `unexpected simulated mobile FPS: ${displayedFps}`);
+});
+
+test('render loop stops while the tab is hidden and resumes when visible', () => {
+  const env = createEnvironment({ mobile: true });
+  runScript(env, 'hologram.js');
+  env.document.hidden = true;
+  env.document.dispatch('visibilitychange');
+  assert.equal(env.raf.size, 0, 'hidden tab should cancel the queued animation frame');
+  assert.equal(env.runRaf(40), false);
+  assert.equal(env.drawCalls, 0, 'hidden tab should not draw');
+
+  env.document.hidden = false;
+  env.document.dispatch('visibilitychange');
+  assert.equal(env.runRaf(40), true, 'visible tab should queue and execute a frame');
+  assert.equal(env.drawCalls, 1);
+});

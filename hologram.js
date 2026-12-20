@@ -154,7 +154,7 @@
   function draw(now) {
     frame = 0;
     if (!pageVisible || !inViewport) return;
-    if (now - lastRenderedAt < frameInterval) { frame = requestAnimationFrame(draw); return; }
+    if (now - lastRenderedAt < frameInterval - 0.5) { frame = requestAnimationFrame(draw); return; }
     lastRenderedAt = now;
     const seconds = now * 0.001;
     if (resetAnimation) {

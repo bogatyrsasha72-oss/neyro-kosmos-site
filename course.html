@@ -1,0 +1,860 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Электронный курс-практикум «ИИ с нуля до своего проекта» — 10 уроков | НЕЙРОКОСМОС</title>
+  <meta name="description" content="Авторский электронный курс-практикум Алексея Богатыря «НЕЙРОКОСМОС: ИИ с нуля до своего проекта». 10 практических уроков в PDF, рабочая тетрадь A4, 30 готовых промптов, HTML-шаблон сайта-визитки и чек-лист запуска." />
+  <style>
+    :root {
+      --bg: #070b14;
+      --bg-soft: #0d1424;
+      --card: rgba(16, 24, 42, 0.78);
+      --border: rgba(103, 232, 249, 0.22);
+      --border-gold: rgba(251, 191, 36, 0.45);
+      --border-violet: rgba(167, 139, 250, 0.36);
+      --text: #eef2ff;
+      --muted: #a5b4cf;
+      --cyan: #38bdf8;
+      --violet: #a78bfa;
+      --gold: #fbbf24;
+      --radius: 18px;
+      --shadow: 0 20px 50px rgba(0, 0, 0, 0.45);
+    }
+
+    * { box-sizing: border-box; }
+    html { scroll-behavior: smooth; }
+
+    body {
+      margin: 0;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+      color: var(--text);
+      background:
+        radial-gradient(900px 500px at 15% -5%, rgba(56, 189, 248, 0.14), transparent 60%),
+        radial-gradient(800px 500px at 85% 5%, rgba(167, 139, 250, 0.14), transparent 60%),
+        linear-gradient(180deg, #060912 0%, #0a1020 55%, #070b14 100%);
+      line-height: 1.55;
+      min-height: 100vh;
+    }
+
+    a { color: inherit; text-decoration: none; }
+
+    .container {
+      max-width: 1120px;
+      margin: 0 auto;
+      padding: 0 20px;
+    }
+
+    header {
+      padding: 20px 0;
+      border-bottom: 1px solid rgba(255, 255, 255, 0.08);
+      backdrop-filter: blur(10px);
+      position: sticky;
+      top: 0;
+      z-index: 20;
+      background: rgba(6, 9, 18, 0.78);
+    }
+
+    .nav {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 16px;
+      flex-wrap: wrap;
+    }
+
+    .brand {
+      font-weight: 800;
+      letter-spacing: 0.08em;
+      font-size: 16px;
+      text-transform: uppercase;
+      color: var(--cyan);
+    }
+
+    .nav-links {
+      display: flex;
+      gap: 18px;
+      font-size: 14px;
+      color: var(--muted);
+      flex-wrap: wrap;
+    }
+
+    .nav-links a:hover,
+    .nav-links a.active { color: var(--text); }
+
+    .hero {
+      padding: 64px 0 42px;
+      text-align: center;
+    }
+
+    .eyebrow {
+      display: inline-block;
+      padding: 6px 14px;
+      border-radius: 999px;
+      border: 1px solid var(--border);
+      background: rgba(56, 189, 248, 0.08);
+      color: var(--cyan);
+      font-size: 13px;
+      font-weight: 600;
+      margin-bottom: 18px;
+    }
+
+    h1 {
+      margin: 0 auto 14px;
+      max-width: 820px;
+      font-size: clamp(30px, 5vw, 50px);
+      line-height: 1.14;
+      letter-spacing: -0.02em;
+    }
+
+    .subtitle {
+      margin: 0 auto 28px;
+      max-width: 700px;
+      color: var(--muted);
+      font-size: 17px;
+    }
+
+    .hero-actions {
+      display: flex;
+      justify-content: center;
+      gap: 12px;
+      flex-wrap: wrap;
+      margin-bottom: 34px;
+    }
+
+    .hero-stats {
+      display: grid;
+      grid-template-columns: repeat(4, 1fr);
+      gap: 14px;
+      max-width: 880px;
+      margin: 0 auto;
+    }
+
+    .stat {
+      background: rgba(16, 24, 42, 0.65);
+      border: 1px solid rgba(255, 255, 255, 0.08);
+      border-radius: 14px;
+      padding: 16px 12px;
+    }
+
+    .stat strong {
+      display: block;
+      font-size: 22px;
+      color: var(--cyan);
+      margin-bottom: 2px;
+    }
+
+    .stat span {
+      font-size: 13px;
+      color: var(--muted);
+    }
+
+    .btn {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 8px;
+      padding: 13px 22px;
+      border-radius: 12px;
+      font-weight: 700;
+      font-size: 15px;
+      transition: transform 0.15s ease, opacity 0.15s ease;
+    }
+
+    .btn:hover { transform: translateY(-1px); opacity: 0.94; }
+
+    .btn-primary {
+      background: linear-gradient(135deg, var(--gold), #f59e0b);
+      color: #111827;
+      box-shadow: 0 10px 26px rgba(245, 158, 11, 0.28);
+    }
+
+    .btn-secondary {
+      background: linear-gradient(135deg, rgba(56, 189, 248, 0.18), rgba(167, 139, 250, 0.18));
+      border: 1px solid var(--border);
+      color: var(--text);
+    }
+
+    .btn-ghost {
+      border: 1px solid rgba(255, 255, 255, 0.16);
+      color: var(--muted);
+      background: rgba(255, 255, 255, 0.03);
+    }
+
+    section { padding: 28px 0; }
+
+    .section-title {
+      font-size: clamp(24px, 3vw, 30px);
+      margin: 0 0 8px;
+    }
+
+    .section-lead {
+      color: var(--muted);
+      margin: 0 0 26px;
+      max-width: 720px;
+    }
+
+    .blocks {
+      display: grid;
+      gap: 28px;
+      margin-bottom: 24px;
+    }
+
+    .block-card {
+      background: rgba(11, 17, 32, 0.72);
+      border: 1px solid rgba(255, 255, 255, 0.08);
+      border-radius: 22px;
+      padding: 26px;
+      box-shadow: var(--shadow);
+    }
+
+    .block-header {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+      flex-wrap: wrap;
+      margin-bottom: 18px;
+      padding-bottom: 14px;
+      border-bottom: 1px solid rgba(255, 255, 255, 0.08);
+    }
+
+    .block-badge {
+      display: inline-block;
+      padding: 4px 12px;
+      border-radius: 999px;
+      background: rgba(56, 189, 248, 0.12);
+      border: 1px solid var(--border);
+      color: var(--cyan);
+      font-size: 12px;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 0.04em;
+    }
+
+    .block-header h3 {
+      margin: 6px 0 0;
+      font-size: 21px;
+    }
+
+    .lessons-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(290px, 1fr));
+      gap: 16px;
+    }
+
+    .lesson {
+      background: var(--card);
+      border: 1px solid rgba(103, 232, 249, 0.16);
+      border-radius: 16px;
+      padding: 20px;
+      display: flex;
+      flex-direction: column;
+      gap: 10px;
+    }
+
+    .lesson-top {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 8px;
+      font-size: 12px;
+      font-weight: 700;
+    }
+
+    .lesson-num { color: var(--gold); text-transform: uppercase; letter-spacing: 0.04em; }
+    .lesson-tag {
+      color: var(--muted);
+      padding: 2px 8px;
+      border-radius: 999px;
+      background: rgba(255, 255, 255, 0.06);
+    }
+
+    .lesson h4 {
+      margin: 0;
+      font-size: 17px;
+      line-height: 1.3;
+    }
+
+    .lesson p {
+      margin: 0;
+      font-size: 14px;
+      color: var(--muted);
+    }
+
+    .lesson-tools {
+      font-size: 12.5px;
+      color: var(--cyan);
+    }
+
+    .lesson-result {
+      margin-top: auto;
+      padding-top: 10px;
+      border-top: 1px solid rgba(255, 255, 255, 0.08);
+      font-size: 13.5px;
+      color: #dbeafe;
+    }
+
+    .lesson-result strong { color: var(--gold); }
+
+    .kit-grid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 18px;
+      margin-bottom: 18px;
+    }
+
+    .kit-card {
+      background:
+        linear-gradient(145deg, rgba(167, 139, 250, 0.1), rgba(56, 189, 248, 0.06)),
+        var(--card);
+      border: 1px solid var(--border-violet);
+      border-radius: var(--radius);
+      padding: 22px;
+    }
+
+    .kit-tag {
+      display: inline-block;
+      font-size: 11px;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 0.05em;
+      color: var(--violet);
+      margin-bottom: 10px;
+    }
+
+    .kit-card h3 {
+      margin: 0 0 8px;
+      font-size: 18px;
+    }
+
+    .kit-card p {
+      margin: 0;
+      font-size: 14px;
+      color: var(--muted);
+    }
+
+    .file-list {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+      gap: 12px;
+      margin-top: 18px;
+    }
+
+    .file-pill {
+      background: rgba(16, 24, 42, 0.65);
+      border: 1px solid rgba(255, 255, 255, 0.09);
+      border-radius: 12px;
+      padding: 12px 14px;
+      font-size: 13px;
+    }
+
+    .file-pill code {
+      display: block;
+      color: var(--cyan);
+      font-size: 12px;
+      margin-bottom: 4px;
+      word-break: break-all;
+    }
+
+    .file-pill span { color: var(--muted); }
+
+    .pricing-grid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 20px;
+      align-items: stretch;
+      margin-bottom: 24px;
+    }
+
+    .tier {
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 20px;
+      padding: 28px 24px;
+      display: flex;
+      flex-direction: column;
+      box-shadow: var(--shadow);
+    }
+
+    .tier.featured {
+      background:
+        linear-gradient(145deg, rgba(251, 191, 36, 0.12), rgba(56, 189, 248, 0.08)),
+        var(--card);
+      border: 1px solid var(--border-gold);
+      transform: translateY(-4px);
+    }
+
+    .tier-badge {
+      display: inline-block;
+      align-self: flex-start;
+      padding: 4px 11px;
+      border-radius: 999px;
+      font-size: 11.5px;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 0.04em;
+      margin-bottom: 12px;
+      background: rgba(56, 189, 248, 0.14);
+      color: var(--cyan);
+    }
+
+    .tier.featured .tier-badge {
+      background: rgba(251, 191, 36, 0.18);
+      color: var(--gold);
+    }
+
+    .tier h3 {
+      margin: 0 0 6px;
+      font-size: 22px;
+    }
+
+    .tier-desc {
+      margin: 0 0 18px;
+      color: var(--muted);
+      font-size: 14px;
+      min-height: 44px;
+    }
+
+    .tier-price {
+      font-size: 38px;
+      font-weight: 800;
+      color: var(--text);
+      line-height: 1.05;
+      margin-bottom: 4px;
+    }
+
+    .tier.featured .tier-price { color: var(--gold); }
+
+    .tier-note {
+      font-size: 13px;
+      color: var(--muted);
+      margin-bottom: 18px;
+    }
+
+    .check-list {
+      margin: 0 0 24px;
+      padding: 0;
+      list-style: none;
+      display: grid;
+      gap: 9px;
+      font-size: 14px;
+      flex: 1;
+    }
+
+    .check-list li::before {
+      content: "✓";
+      color: var(--cyan);
+      font-weight: 800;
+      margin-right: 8px;
+    }
+
+    .tier.featured .check-list li::before { color: var(--gold); }
+
+    .tier .btn { width: 100%; }
+
+    .legal-note {
+      margin: 8px 0 36px;
+      padding: 18px 22px;
+      border-radius: 16px;
+      background: rgba(16, 24, 42, 0.62);
+      border: 1px solid rgba(255, 255, 255, 0.1);
+      color: var(--muted);
+      font-size: 13.5px;
+    }
+
+    .faq {
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
+      gap: 16px;
+      margin-bottom: 48px;
+    }
+
+    .faq-item {
+      background: var(--card);
+      border: 1px solid rgba(255, 255, 255, 0.09);
+      border-radius: 16px;
+      padding: 20px;
+    }
+
+    .faq-item h4 {
+      margin: 0 0 8px;
+      font-size: 16px;
+    }
+
+    .faq-item p {
+      margin: 0;
+      color: var(--muted);
+      font-size: 14px;
+    }
+
+    footer {
+      border-top: 1px solid rgba(255, 255, 255, 0.08);
+      padding: 28px 0 40px;
+      color: var(--muted);
+      font-size: 13.5px;
+    }
+
+    .footer-grid {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 16px;
+      flex-wrap: wrap;
+    }
+
+    .footer-links {
+      display: flex;
+      gap: 18px;
+      flex-wrap: wrap;
+    }
+
+    .footer-links a:hover { color: var(--text); }
+
+    @media (max-width: 900px) {
+      .hero-stats { grid-template-columns: repeat(2, 1fr); }
+      .kit-grid, .pricing-grid, .faq { grid-template-columns: 1fr; }
+      .tier.featured { transform: none; }
+    }
+
+    @media (max-width: 560px) {
+      .block-card { padding: 18px; }
+      .hero { padding: 44px 0 28px; }
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <div class="container nav">
+      <a class="brand" href="https://neyro-kosmos.ru/">НЕЙРОКОСМОС</a>
+      <nav class="nav-links">
+        <a href="https://neyro-kosmos.ru/">Главная</a>
+        <a href="books.html">Книги</a>
+        <a class="active" href="course.html">Электронный курс</a>
+        <a href="#program">Программа</a>
+        <a href="#kit">Что внутри</a>
+        <a href="#pricing">Варианты</a>
+        <a href="#faq">Вопросы</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="container">
+    <section class="hero">
+      <div class="eyebrow">Авторский электронный курс-практикум · PDF + шаблоны</div>
+      <h1>ИИ с нуля до своего проекта за 10 практических уроков</h1>
+      <p class="subtitle">
+        Без воды, длинных видео и курсов за 70 000 ₽. Скачайте готовый электронный комплект: 10 пошаговых уроков с разборами, печатную рабочую тетрадь, 30 копируемых промптов, шаблон сайта-визитки и чек-лист запуска — проходите в удобном темпе с любого устройства.
+      </p>
+      <div class="hero-actions">
+        <a class="btn btn-primary" href="#pricing">Получить комплект</a>
+        <a class="btn btn-secondary" href="#program">Смотреть программу</a>
+      </div>
+      <div class="hero-stats">
+        <div class="stat">
+          <strong>10 уроков</strong>
+          <span>текстовый PDF с разборами и практикой</span>
+        </div>
+        <div class="stat">
+          <strong>30 промптов</strong>
+          <span>готовый файл для копирования в 1 клик</span>
+        </div>
+        <div class="stat">
+          <strong>5 файлов</strong>
+          <span>курс, тетрадь, промпты, шаблон, чек-лист</span>
+        </div>
+        <div class="stat">
+          <strong>1 проект</strong>
+          <span>готовый сайт, блог или оффер на выходе</span>
+        </div>
+      </div>
+    </section>
+
+    <section id="program">
+      <h2 class="section-title">Программа электронного курса</h2>
+      <p class="section-lead">
+        Каждый урок в PDF — это короткая теория без лишней воды, разбор примеров «плохо / хорошо», готовый шаблон для копирования и практическое задание с понятным результатом.
+      </p>
+
+      <div class="blocks">
+        <div class="block-card">
+          <div class="block-header">
+            <div>
+              <span class="block-badge">Блок 1 · Уроки 1–3</span>
+              <h3>База и скорость в повседневных задачах</h3>
+            </div>
+          </div>
+          <div class="lessons-grid">
+            <article class="lesson">
+              <div class="lesson-top">
+                <span class="lesson-num">Урок 1</span>
+                <span class="lesson-tag">PDF + практика</span>
+              </div>
+              <h4>Быстрый старт: какую нейросеть выбрать под задачу</h4>
+              <div class="lesson-tools">Инструменты: Gemini, GigaChat, YandexGPT, Kandinsky 6.0, Шедеврум</div>
+              <p>Разбираем, что работает в РФ без лишних настроек, где бесплатные лимиты и зачем не нужно 20 сервисов сразу. Выбираем основную связку и запускаем первый сценарий.</p>
+              <div class="lesson-result"><strong>Результат:</strong> готовая рабочая связка без лишних подписок.</div>
+            </article>
+
+            <article class="lesson">
+              <div class="lesson-top">
+                <span class="lesson-num">Урок 2</span>
+                <span class="lesson-tag">PDF + практика</span>
+              </div>
+              <h4>Формула сильного промпта без «воды»</h4>
+              <p>Переписываем 3 слабых запроса по схеме «Роль → Контекст → Формат → Ограничения → Проверка» и сравниваем результат «до/после».</p>
+              <div class="lesson-result"><strong>Результат:</strong> личная библиотека из 3–5 проверенных промптов.</div>
+            </article>
+
+            <article class="lesson">
+              <div class="lesson-top">
+                <span class="lesson-num">Урок 3</span>
+                <span class="lesson-tag">PDF + практика</span>
+              </div>
+              <h4>Личный ИИ-ассистент для рутины и документов</h4>
+              <p>Разбираем длинный текст, инструкцию или письмо; вытаскиваем главное, находим неточности, собираем план действий и спокойный ответ.</p>
+              <div class="lesson-result"><strong>Результат:</strong> сжатый конспект и понятный план на ближайшие дни.</div>
+            </article>
+          </div>
+        </div>
+
+        <div class="block-card">
+          <div class="block-header">
+            <div>
+              <span class="block-badge">Блок 2 · Уроки 4–6</span>
+              <h3>Контент и визуал без дизайнера</h3>
+            </div>
+          </div>
+          <div class="lessons-grid">
+            <article class="lesson">
+              <div class="lesson-top">
+                <span class="lesson-num">Урок 4</span>
+                <span class="lesson-tag">PDF + практика</span>
+              </div>
+              <h4>Контент-план на 30 дней и живые тексты</h4>
+              <p>Собираем рубрикатор, 12 публикаций по графику 3 раза в неделю (вт / чт / сб) и редактируем 2 готовых поста, чтобы они звучали живо и естественно.</p>
+              <div class="lesson-result"><strong>Результат:</strong> контент-план на месяц и 2 поста к выходу.</div>
+            </article>
+
+            <article class="lesson">
+              <div class="lesson-top">
+                <span class="lesson-num">Урок 5</span>
+                <span class="lesson-tag">PDF + практика</span>
+              </div>
+              <h4>Обложки и иллюстрации 16:9 / 1:1</h4>
+              <div class="lesson-tools">Инструменты: Kandinsky 6.0, Шедеврум, Gemini</div>
+              <p>Задаём единый визуальный стиль (3 цвета, свет, настроение) и генерируем 3 изображения: аватар 1:1, обложку для статьи и иллюстрацию к посту.</p>
+              <div class="lesson-result"><strong>Результат:</strong> единый узнаваемый визуал вашего проекта.</div>
+            </article>
+
+            <article class="lesson">
+              <div class="lesson-top">
+                <span class="lesson-num">Урок 6</span>
+                <span class="lesson-tag">PDF + практика</span>
+              </div>
+              <h4>Продающие карусели 4:5 из 4 слайдов</h4>
+              <p>Собираем серию из 4 связанных слайдов: зацепка («Листай ↓») → польза → детали → призыв («Подробнее в посте») под ВК, MAX и обзоры.</p>
+              <div class="lesson-result"><strong>Результат:</strong> готовая карусель 4:5 для публикации.</div>
+            </article>
+          </div>
+        </div>
+
+        <div class="block-card">
+          <div class="block-header">
+            <div>
+              <span class="block-badge">Блок 3 · Уроки 7–8</span>
+              <h3>Свой проект и публикация в сети</h3>
+            </div>
+          </div>
+          <div class="lessons-grid">
+            <article class="lesson">
+              <div class="lesson-top">
+                <span class="lesson-num">Урок 7</span>
+                <span class="lesson-tag">HTML-шаблон</span>
+              </div>
+              <h4>Одностраничный сайт-визитка с ИИ за вечер</h4>
+              <p>Открываем готовый шаблон из комплекта, меняем тексты и ссылки под свой проект, проверяем аккуратное отображение на телефоне.</p>
+              <div class="lesson-result"><strong>Результат:</strong> готовый сайт-визитка на вашем компьютере.</div>
+            </article>
+
+            <article class="lesson">
+              <div class="lesson-top">
+                <span class="lesson-num">Урок 8</span>
+                <span class="lesson-tag">PDF + практика</span>
+              </div>
+              <h4>Запуск в интернет и связка всех площадок</h4>
+              <p>Публикуем сайт на бесплатном хостинге и связываем единую схему без «мёртвых» ссылок: сайт ↔ ВК ↔ Telegram ↔ MAX ↔ Дзен.</p>
+              <div class="lesson-result"><strong>Результат:</strong> рабочий сайт в сети и понятный путь читателя.</div>
+            </article>
+          </div>
+        </div>
+
+        <div class="block-card">
+          <div class="block-header">
+            <div>
+              <span class="block-badge">Блок 4 · Уроки 9–10</span>
+              <h3>Первые деньги и план на 30 дней</h3>
+            </div>
+          </div>
+          <div class="lessons-grid">
+            <article class="lesson">
+              <div class="lesson-top">
+                <span class="lesson-num">Урок 9</span>
+                <span class="lesson-tag">PDF + практика</span>
+              </div>
+              <h4>Монетизация: 3 понятных пути для новичка</h4>
+              <p>Выбираем модель под свою нишу: партнёрские программы (VK AdBlogger, Ozon), свои электронные продукты (Boosty / ВК Маркет) или услуги на заказ.</p>
+              <div class="lesson-result"><strong>Результат:</strong> готовое предложение с ценой и ссылкой на оплату.</div>
+            </article>
+
+            <article class="lesson">
+              <div class="lesson-top">
+                <span class="lesson-num">Урок 10</span>
+                <span class="lesson-tag">Финал + чек-лист</span>
+              </div>
+              <h4>Финальный проект и план роста на 30 дней</h4>
+              <p>Проходим чек-лист запуска, объединяем результаты уроков 1–9 в один кейс, выпускаем анонс и отмечаем контрольные точки в рабочей тетради.</p>
+              <div class="lesson-result"><strong>Результат:</strong> запущенный проект с ИИ и спокойный план на месяц.</div>
+            </article>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="kit">
+      <h2 class="section-title">Что входит в электронный комплект</h2>
+      <p class="section-lead">Все файлы приходят одним удобным архивом ZIP — можно читать с телефона, компьютера или распечатать рабочую тетрадь на листе A4.</p>
+      <div class="kit-grid">
+        <div class="kit-card">
+          <span class="kit-tag">Основа · 9 стр. A4</span>
+          <h3>PDF-курс на 10 уроков</h3>
+          <p>Полное руководство с таблицами инструментов, разборами «плохо / хорошо», шаблонами запросов, практическими заданиями и разделом с 30 промптами.</p>
+        </div>
+        <div class="kit-card">
+          <span class="kit-tag">Практика · 3 стр. A4</span>
+          <h3>Рабочая тетрадь для заполнения</h3>
+          <p>Таблицы для вашей связки ИИ, контент-плана на 30 дней (вт / чт / сб), конструктор карусели 4:5, каркас сайта-визитки и трекер запуска.</p>
+        </div>
+        <div class="kit-card">
+          <span class="kit-tag">Бонус · Готовые файлы</span>
+          <h3>Промпты, HTML-шаблон и чек-лист</h3>
+          <p>Отдельный текстовый файл с 30 промптами для копирования, адаптивный одностраничник на HTML/CSS и контрольный список перед публикацией.</p>
+        </div>
+      </div>
+
+      <div class="file-list">
+        <div class="file-pill">
+          <code>01_Kurs_Neyrokosmos_10_Urokov.pdf</code>
+          <span>10 уроков, примеры, 30 промптов</span>
+        </div>
+        <div class="file-pill">
+          <code>02_Rabochaya_Tetrad_Neyrokosmos.pdf</code>
+          <span>Печатная тетрадь A4 (6 разделов)</span>
+        </div>
+        <div class="file-pill">
+          <code>03_30_Promptov_CopyPaste.txt</code>
+          <span>Копирование промптов в 1 клик</span>
+        </div>
+        <div class="file-pill">
+          <code>04_Shablon_Sayta_Vizitki.html</code>
+          <span>Адаптивный шаблон сайта-визитки</span>
+        </div>
+        <div class="file-pill">
+          <code>05_Check_List_Zapuska.md</code>
+          <span>Чек-лист проверок перед запуском</span>
+        </div>
+      </div>
+    </section>
+
+    <section id="pricing">
+      <h2 class="section-title">Варианты получения</h2>
+      <p class="section-lead">Разовая оплата без подписок и скрытых списаний. Все электронные файлы остаются у вас навсегда.</p>
+      <div class="pricing-grid">
+        <article class="tier">
+          <span class="tier-badge">Книги отдельно</span>
+          <h3>Трилогия PDF</h3>
+          <p class="tier-desc">Для тех, кто хочет сначала почитать книги серии «Живой интеллект» в своём темпе.</p>
+          <div class="tier-price">990 ₽</div>
+          <div class="tier-note">разовый платёж · доступ сразу на Boosty</div>
+          <ul class="check-list">
+            <li>Трилогия «Живой интеллект» (3 книги PDF)</li>
+            <li>Сборники промптов внутри книг</li>
+            <li>Постоянный доступ после оплаты</li>
+          </ul>
+          <a class="btn btn-secondary" href="https://boosty.to/neyro_kosmos/posts/c5aeb659-8ed9-4f88-9518-e0a5c151cf0d" target="_blank" rel="noopener">Получить книги на Boosty</a>
+        </article>
+
+        <article class="tier featured">
+          <span class="tier-badge">Оптимальный выбор</span>
+          <h3>Электронный курс</h3>
+          <p class="tier-desc">Полный цифровой комплект без видео: бери, копируй и сразу собирай свой проект.</p>
+          <div class="tier-price">1 490 ₽</div>
+          <div class="tier-note">разовый платёж · 5 файлов в архиве ZIP</div>
+          <ul class="check-list">
+            <li>PDF-курс: 10 практических уроков (9 стр. A4)</li>
+            <li>Печатная рабочая тетрадь (3 стр. A4)</li>
+            <li>30 готовых промптов в .TXT для копирования</li>
+            <li>Адаптивный шаблон сайта-визитки (.HTML)</li>
+            <li>Чек-лист проверок перед запуском (.MD)</li>
+          </ul>
+          <a class="btn btn-primary" href="https://vk.ru/neyro_kosmos" target="_blank" rel="noopener">Купить комплект</a>
+        </article>
+
+        <article class="tier">
+          <span class="tier-badge">С обратной связью</span>
+          <h3>Комплект + разбор</h3>
+          <p class="tier-desc">Все электронные материалы сразу плюс личный разбор вашего проекта от автора.</p>
+          <div class="tier-price">4 990 ₽</div>
+          <div class="tier-note">разовый платёж · индивидуальная работа</div>
+          <ul class="check-list">
+            <li>Весь электронный курс (5 файлов в ZIP)</li>
+            <li>Трилогия PDF «Живой интеллект» (3 книги)</li>
+            <li>Личный разбор вашей идеи, сайта и оффера</li>
+            <li>Ответы на вопросы в переписке 14 дней</li>
+          </ul>
+          <a class="btn btn-secondary" href="mailto:alekseybogatyr211200@gmail.com?subject=Комплект%20%2B%20разбор%20—%20НЕЙРОКОСМОС">Оставить заявку</a>
+        </article>
+      </div>
+
+      <div class="legal-note">
+        <strong>Формат оказания услуг:</strong> авторский информационно-практический электронный курс (комплект PDF-материалов, рабочей тетради, текстовых промптов и HTML-шаблона от самозанятого автора, плательщика НПД). Чек формируется официально в приложении «Мой налог». Дипломы и сертификаты государственного образца не выдаются — главный результат здесь ваш готовый проект.
+      </div>
+    </section>
+
+    <section id="faq">
+      <h2 class="section-title">Частые вопросы</h2>
+      <div class="faq">
+        <div class="faq-item">
+          <h4>Это видеокурс или электронные материалы?</h4>
+          <p>Полностью электронный формат без видео на десятки часов: PDF-руководство, рабочая тетрадь, копируемые промпты, готовый HTML-шаблон и чек-лист. Всё можно открывать на телефоне, ПК или распечатать.</p>
+        </div>
+        <div class="faq-item">
+          <h4>Нужен ли опыт программирования или мощный компьютер?</h4>
+          <p>Нет. Все практические работы рассчитаны на новичков и выполняются в обычном браузере — подойдёт любой ноутбук, домашний ПК или смартфон с интернетом.</p>
+        </div>
+        <div class="faq-item">
+          <h4>Как проходит покупка и выдача файлов?</h4>
+          <p>Нажмите «Купить комплект» и напишите слово «Курс» в сообщения сообщества ВК (или на почту). Оплата проходит разово через Boosty или ВК Маркет — сразу после оплаты вы получаете ссылку на архив со всеми 5 файлами.</p>
+        </div>
+        <div class="faq-item">
+          <h4>Есть ли дедлайны или ограничения по доступу?</h4>
+          <p>Никаких потоков и сгорающих сроков. Файлы скачиваются к вам на устройство и остаются навсегда — проходите уроки и возвращайтесь к промптам когда удобно.</p>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="container footer-grid">
+      <div>© 2026 НЕЙРОКОСМОС · Алексей Богатырь (самозанятый, плательщик НПД)</div>
+      <div class="footer-links">
+        <a href="books.html">Книги</a>
+        <a href="https://boosty.to/neyro_kosmos" target="_blank" rel="noopener">Boosty</a>
+        <a href="https://vk.ru/neyro_kosmos" target="_blank" rel="noopener">ВКонтакте</a>
+        <a href="https://t.me/neyro_kosmos" target="_blank" rel="noopener">Telegram</a>
+        <a href="mailto:alekseybogatyr211200@gmail.com">alekseybogatyr211200@gmail.com</a>
+      </div>
+    </div>
+  </footer>
+</body>
+</html>

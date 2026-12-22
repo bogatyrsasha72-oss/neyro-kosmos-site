@@ -461,20 +461,55 @@
       #globeShell .globe-tag-prompts { right: 4px !important; bottom: 175px !important; }
     }
 
-    /* Крупный полноэкранный блок электронного курса перед глобусом */
+    /* Крупный полноэкранный блок электронного курса во всю ширину перед глобусом */
     .nk-course-hero {
       position: relative;
+      z-index: 10;
       width: 100%;
-      border-radius: 26px;
-      padding: clamp(28px, 4.5vw, 56px);
+      min-height: calc(100vh - 68px);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      border-radius: 0;
+      border-left: none;
+      border-right: none;
+      border-top: none;
+      border-bottom: 1px solid rgba(0, 229, 255, 0.28);
+      padding: clamp(32px, 4.5vw, 68px) clamp(18px, 4vw, 56px) clamp(26px, 3vw, 44px);
       background:
-        radial-gradient(620px 360px at 8% 12%, rgba(0, 229, 255, 0.16), transparent 62%),
-        radial-gradient(560px 340px at 92% 88%, rgba(217, 70, 239, 0.16), transparent 62%),
-        radial-gradient(420px 260px at 55% 0%, rgba(251, 191, 36, 0.09), transparent 65%),
-        rgba(9, 15, 36, 0.88);
-      border: 1px solid rgba(0, 229, 255, 0.34);
-      box-shadow: 0 24px 70px rgba(0, 0, 0, 0.58), 0 0 42px rgba(0, 229, 255, 0.10);
+        radial-gradient(900px 480px at 10% 15%, rgba(0, 229, 255, 0.18), transparent 62%),
+        radial-gradient(860px 460px at 90% 85%, rgba(217, 70, 239, 0.18), transparent 62%),
+        radial-gradient(560px 300px at 52% 0%, rgba(251, 191, 36, 0.10), transparent 65%),
+        linear-gradient(180deg, rgba(7, 11, 30, 0.96) 0%, rgba(9, 15, 36, 0.94) 100%);
+      box-shadow: 0 24px 64px rgba(0, 0, 0, 0.52);
       overflow: hidden;
+    }
+    .nk-course-inner {
+      width: 100%;
+      max-width: 1420px;
+      margin: 0 auto;
+    }
+    .nk-course-scroll {
+      margin-top: clamp(22px, 3vw, 36px);
+      text-align: center;
+    }
+    .nk-course-scroll a {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      padding: 8px 18px;
+      border-radius: 999px;
+      border: 1px solid rgba(0, 229, 255, 0.28);
+      background: rgba(15, 23, 52, 0.65);
+      color: #93c5fd;
+      font-size: 12.5px;
+      font-weight: 700;
+      transition: border-color 0.16s ease, color 0.16s ease, transform 0.16s ease;
+    }
+    .nk-course-scroll a:hover {
+      border-color: rgba(0, 229, 255, 0.68);
+      color: #F8FAFC;
+      transform: translateY(2px);
     }
     .nk-course-grid {
       display: grid;
@@ -717,9 +752,9 @@
     </nav>
   </div>
 
-  <main id="top" class="relative z-10 max-w-6xl mx-auto px-4 sm:px-6 pt-10 pb-20 space-y-16">
-    <!-- Full-width Electronic Course Hero (before globe) -->
+  <!-- Full-width Electronic Course Hero (before globe) -->
     <section id="featuredCourse" class="nk-course-hero" aria-label="Электронный курс-практикум НЕЙРОКОСМОС">
+    <div class="nk-course-inner">
       <div class="nk-course-grid">
         <div>
           <div class="nk-course-badge">
@@ -791,10 +826,15 @@
           </div>
         </div>
       </div>
-    </section>
+      <div class="nk-course-scroll">
+        <a href="#globeSection">↓ Карта разделов и 3D-глобус ниже</a>
+      </div>
+    </div>
+  </section>
 
+  <main id="top" class="relative z-10 max-w-6xl mx-auto px-4 sm:px-6 pt-14 pb-20 space-y-16">
     <!-- Interactive holographic globe hero -->
-    <section class="hero-hologram glass-card rounded-3xl p-6 sm:p-10 relative overflow-hidden">
+    <section id="globeSection" class="hero-hologram glass-card rounded-3xl p-6 sm:p-10 relative overflow-hidden">
       <div class="hero-grid">
         <div class="hero-copy">
           <div class="hero-kicker"><span class="hero-kicker-dot" aria-hidden="true"></span> Официальный хаб проекта · Алексей Богатырь</div>

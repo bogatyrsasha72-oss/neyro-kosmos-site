@@ -1,10 +1,10 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
-  <url><loc>https://neyro-kosmos.ru/</loc><lastmod>2026-12-19</lastmod></url>
+  <url><loc>https://neyro-kosmos.ru/</loc><lastmod>2026-12-24/lastmod></url>
   <url><loc>https://neyro-kosmos.ru/en/</loc><lastmod>2026-12-17</lastmod></url>
-  <url><loc>https://neyro-kosmos.ru/articles.html</loc><lastmod>2026-12-17</lastmod></url>
+  <url><loc>https://neyro-kosmos.ru/articles.html</loc><lastmod>2026-12-24</lastmod></url>
   <url><loc>https://neyro-kosmos.ru/en/articles.html</loc><lastmod>2026-12-17</lastmod></url>
-  <url><loc>https://neyro-kosmos.ru/books.html</loc><lastmod>2026-12-19</lastmod></url>
+  <url><loc>https://neyro-kosmos.ru/books.html</loc><lastmod>2026-12-24</lastmod></url>
   <url><loc>https://neyro-kosmos.ru/en/books.html</loc><lastmod>2026-12-17</lastmod></url>
   <url><loc>https://neyro-kosmos.ru/cases.html</loc><lastmod>2026-12-19</lastmod></url>
   <url><loc>https://neyro-kosmos.ru/en/cases.html</loc><lastmod>2026-12-17</lastmod></url>
@@ -20,13 +20,14 @@
   <url><loc>https://neyro-kosmos.ru/en/glossary.html</loc><lastmod>2026-12-17</lastmod></url>
   <url><loc>https://neyro-kosmos.ru/ai-guide-2026.html</loc><lastmod>2026-12-17</lastmod></url>
   <url><loc>https://neyro-kosmos.ru/en/ai-guide-2026.html</loc><lastmod>2026-12-17</lastmod></url>
-  <url><loc>https://neyro-kosmos.ru/privacy.html</loc><lastmod>2026-12-19</lastmod></url>
-  <url><loc>https://neyro-kosmos.ru/audiobooks.html</loc><lastmod>2026-12-19</lastmod></url>
+  <url><loc>https://neyro-kosmos.ru/privacy.html</loc><lastmod>2026-12-24</lastmod></url>
+  <url><loc>https://neyro-kosmos.ru/audiobooks.html</loc><lastmod>2026-12-24</lastmod></url>
   <url>
     <loc>https://neyro-kosmos.ru/chatgpt-vs-gemini-vs-claude.html</loc>
     <lastmod>2026-12-20</lastmod>
   </url>
   <url>
     <loc>https://neyro-kosmos.ru/course.html</loc>
+    <lastmod>2026-12-24</lastmod>
   </url>
 </urlset>

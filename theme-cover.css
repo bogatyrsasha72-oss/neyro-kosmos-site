@@ -167,3 +167,66 @@ header nav a:focus-visible {
   outline: 3px solid #14573f;
   outline-offset: 4px;
 }
+/* Исправление шапки для RU/EN и мобильной ширины */
+header > div {
+  display: flex !important;
+  flex-wrap: wrap !important;
+  align-items: center !important;
+  gap: 12px !important;
+  box-sizing: border-box;
+  max-width: 100%;
+}
+header nav {
+  min-width: 0 !important;
+  flex: 1 1 auto !important;
+  flex-wrap: wrap !important;
+  align-items: center !important;
+  gap: 12px !important;
+}
+header > div > div.inline-flex,
+header nav > div.inline-flex {
+  position: static !important;
+  margin-left: auto !important;
+  margin-right: 0 !important;
+  flex-shrink: 0 !important;
+}
+/* Сброс стиля овальных кнопок для ссылки RU/EN внутри переключателя языка */
+header nav div.inline-flex a,
+header nav div.inline-flex a:hover,
+header nav div.inline-flex a:active {
+  padding: 4px 8px !important;
+  border-radius: 0 !important;
+  font-size: 11px !important;
+  font-weight: 800 !important;
+  letter-spacing: 0.04em !important;
+  background: transparent !important;
+  border: 0 !important;
+  box-shadow: none !important;
+  transform: none !important;
+  line-height: 1.2 !important;
+  white-space: nowrap !important;
+  color: #1E2B28 !important;
+}
+@media (max-width: 900px) {
+  header > div {
+    gap: 8px !important;
+    padding-left: 12px !important;
+    padding-right: 12px !important;
+  }
+  header nav {
+    gap: 8px !important;
+    flex-wrap: wrap !important;
+    justify-content: flex-start !important;
+  }
+  header nav > a {
+    padding: 8px 14px !important;
+    font-size: 14px !important;
+    box-shadow: 0 3px 0 #a3c7b3, 0 6px 12px rgba(31, 122, 90, 0.16) !important;
+  }
+  header > div > div.inline-flex,
+  header nav > div.inline-flex {
+    position: static !important;
+    margin-left: auto !important;
+    flex-shrink: 0 !important;
+  }
+}

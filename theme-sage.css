@@ -1,10 +1,10 @@
 /* Тема «шалфей»: светлая зелёная палитра. Подключается последней, поэтому переопределяет старые стили. */
 
 :root {
-  --holo-bg: #eef4f0;
+  --holo-bg: #e9f7f0;
   --holo-panel: rgba(255, 255, 255, 0.82);
   --holo-line: rgba(47, 125, 104, 0.18);
-  --holo-cyan: #2f7d68;
+  --holo-cyan: #1f8a65;
   --holo-violet: #6f9e88;
   --holo-amber: #b8862f;
   color-scheme: light;
@@ -20,14 +20,14 @@
 }
 
 /* Фон и базовый текст */
-html { background: #e6efe9 !important; }
+html { background: #e2f2e9 !important; }
 body,
 .cosmic-bg {
-  background-color: #e6efe9 !important;
+  background-color: #e2f2e9 !important;
   background-image:
     radial-gradient(ellipse at 82% 8%, rgba(255, 255, 255, 0.95), transparent 42%),
     radial-gradient(ellipse at 6% 38%, rgba(154, 196, 176, 0.38), transparent 48%),
-    linear-gradient(180deg, #eef4f0 0%, #dce9e1 60%, #d2e3d9 100%) !important;
+    linear-gradient(180deg, #e9f7f0 0%, #d2eddf 60%, #c2e4d2 100%) !important;
   color: #1d3b33 !important;
 }
 .stars-layer { display: none !important; }
@@ -38,7 +38,7 @@ body,
 .bg-slate-900,
 [class*="bg-slate-900/"] { background-color: #f4f8f5 !important; }
 .bg-cyanNeon,
-[class*="bg-cyanNeon/"] { background-color: #2f7d68 !important; }
+[class*="bg-cyanNeon/"] { background-color: #1f8a65 !important; }
 .bg-magentaCyber,
 [class*="bg-magentaCyber/"] { background-color: #6f9e88 !important; }
 .bg-blueElectric,
@@ -49,7 +49,7 @@ body,
 .text-space,
 [class*="text-space"] { color: #ffffff !important; }
 .text-cyanNeon,
-[class*="text-cyanNeon"] { color: #2f7d68 !important; }
+[class*="text-cyanNeon"] { color: #1f8a65 !important; }
 .text-magentaCyber,
 [class*="text-magentaCyber"] { color: #5f8c78 !important; }
 .text-blueElectric,
@@ -104,17 +104,17 @@ footer {
 .hero-kicker {
   border-color: rgba(47, 125, 104, 0.28);
   background: rgba(47, 125, 104, 0.09);
-  color: #2f7d68;
+  color: #1f8a65;
 }
-.hero-kicker-dot { background: #2f7d68; box-shadow: 0 0 10px rgba(47, 125, 104, 0.6); }
-.hero-title { color: #173a31; }
+.hero-kicker-dot { background: #1f8a65; box-shadow: 0 0 10px rgba(47, 125, 104, 0.6); }
+.hero-title { color: #0f3d2e; }
 .hero-title small { color: #3d5a50; }
 .hero-description,
 .hero-note { color: #4a6b61; }
-.hero-note:before { background: linear-gradient(90deg, #2f7d68, transparent); }
+.hero-note:before { background: linear-gradient(90deg, #1f8a65, transparent); }
 
 .neon-gradient-text {
-  background: linear-gradient(105deg, #1f5c4d 0%, #2f7d68 48%, #5fa08a 100%);
+  background: linear-gradient(105deg, #14573f 0%, #1f8a65 48%, #5fa08a 100%);
   -webkit-background-clip: text;
   background-clip: text;
 }
@@ -122,7 +122,7 @@ footer {
 /* Кнопки */
 .neon-btn,
 .live-btn.is-main {
-  background: linear-gradient(105deg, #2f7d68, #3f8d78) !important;
+  background: linear-gradient(105deg, #1f8a65, #2fa27a) !important;
   color: #ffffff !important;
   box-shadow: 0 10px 24px rgba(47, 125, 104, 0.26) !important;
 }
@@ -145,14 +145,14 @@ footer {
 }
 .globe-filter.is-active,
 .globe-layer.is-active {
-  background: #2f7d68 !important;
+  background: #1f8a65 !important;
   color: #ffffff !important;
 }
 .globe-status,
 .globe-tooltip > span:not(.globe-tooltip-kicker) { color: #4a6b61 !important; }
 .globe-tooltip strong,
 .globe-tooltip-kicker,
-.globe-tooltip a { color: #1f5c4d !important; }
+.globe-tooltip a { color: #14573f !important; }
 .globe-aura { background: radial-gradient(circle, rgba(47, 125, 104, 0.18), rgba(111, 158, 136, 0.08) 49%, transparent 72%) !important; }
 .globe-shell:before,
 .globe-shell:after { border-color: rgba(47, 125, 104, 0.2) !important; }
@@ -161,17 +161,17 @@ footer {
 /* Курс: баннер на странице хаба */
 .nk-course-hero {
   background: radial-gradient(900px 460px at 16% 0%, rgba(47, 125, 104, 0.12), transparent 62%),
-              linear-gradient(180deg, #eef4f0 0%, #dce9e1 100%) !important;
+              linear-gradient(180deg, #e9f7f0 0%, #d2eddf 100%) !important;
   border-bottom-color: rgba(47, 125, 104, 0.14) !important;
 }
-.nk-course-badge { color: #2f7d68 !important; background: rgba(47, 125, 104, 0.1) !important; border-color: rgba(47, 125, 104, 0.25) !important; }
-.nk-course-title { color: #173a31 !important; }
+.nk-course-badge { color: #1f8a65 !important; background: rgba(47, 125, 104, 0.1) !important; border-color: rgba(47, 125, 104, 0.25) !important; }
+.nk-course-title { color: #0f3d2e !important; }
 .nk-course-lead { color: #3d5a50 !important; }
 .nk-course-stat { background: rgba(255, 255, 255, 0.85) !important; border-color: rgba(47, 125, 104, 0.14) !important; }
-.nk-course-stat strong { color: #2f7d68 !important; }
+.nk-course-stat strong { color: #1f8a65 !important; }
 .nk-course-stat span { color: #4a6b61 !important; }
 .nk-course-btn-gold {
-  background: linear-gradient(135deg, #2f7d68, #3f8d78) !important;
+  background: linear-gradient(135deg, #1f8a65, #2fa27a) !important;
   color: #ffffff !important;
   box-shadow: 0 10px 26px rgba(47, 125, 104, 0.25) !important;
 }
@@ -181,12 +181,12 @@ footer {
   color: #1d3b33 !important;
 }
 .nk-course-scroll a { color: #4a6b61 !important; }
-.nk-course-scroll a:hover { color: #2f7d68 !important; }
+.nk-course-scroll a:hover { color: #1f8a65 !important; }
 
 /* Фокус для доступности на светлом фоне */
 a:focus-visible,
 button:focus-visible,
-summary:focus-visible { outline-color: #1f5c4d !important; }
+summary:focus-visible { outline-color: #14573f !important; }
 
 /* Вторичные кнопки (live-btn) и подписи слоёв глобуса: светлые, с зелёной рамкой */
 .live-btn {
@@ -197,8 +197,8 @@ summary:focus-visible { outline-color: #1f5c4d !important; }
 }
 .live-btn:hover {
   background: #ffffff !important;
-  border-color: #2f7d68 !important;
-  color: #1f5c4d !important;
+  border-color: #1f8a65 !important;
+  color: #14573f !important;
 }
 .globe-layer { color: #3d5a50 !important; }
-.globe-layer:hover { color: #1f5c4d !important; }
+.globe-layer:hover { color: #14573f !important; }

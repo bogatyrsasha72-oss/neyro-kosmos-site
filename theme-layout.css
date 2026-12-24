@@ -1,0 +1,104 @@
+/* Структура главной как в светлом макете: крупные серифные заголовки, отдельные светлые блоки, карточки с мягкой рамкой, зелёный блок для связи */
+
+#platforms, #books, #quickstart, #guide, #faq, #routeFinder { margin-top: 104px !important; }
+
+#platforms h2, #books h2, #quickstart h2, #guide h2, #faq h2, #routeFinder h2, #feedback h2 {
+  font-family: Literata, Georgia, serif !important;
+  font-size: clamp(32px, 4vw, 46px) !important;
+  font-weight: 700 !important;
+  line-height: 1.15 !important;
+  letter-spacing: -0.01em !important;
+  color: #0f3d2e !important;
+}
+
+/* Разделы без стеклянной карточки: белые светлые полосы с рамкой */
+#quickstart, #faq, #routeFinder {
+  background: #ffffff !important;
+  border: 1px solid #d5e9dd !important;
+  border-radius: 24px !important;
+  box-shadow: 0 12px 32px rgba(47, 125, 104, 0.07) !important;
+  padding: 48px !important;
+}
+
+/* Карточки площадок, книг и вопросов */
+#platforms a,
+#books article,
+#books .glass-card,
+#faq details {
+  background: #ffffff !important;
+  border: 1px solid #d5e9dd !important;
+  border-radius: 18px !important;
+  box-shadow: 0 10px 26px rgba(47, 125, 104, 0.08) !important;
+}
+#platforms a:hover,
+#books article:hover { border-color: rgba(47, 125, 104, 0.45) !important; }
+
+/* Форма связи: зелёная панель как в макете */
+#feedback {
+  background: #2F6F5E !important;
+  border-radius: 24px !important;
+  padding: 56px !important;
+  box-shadow: 0 20px 44px rgba(47, 125, 104, 0.22) !important;
+}
+#feedback h2,
+#feedback p,
+#feedback label,
+#feedback span,
+#feedback .text-iceWhite,
+#feedback .text-slate-400 { color: #ffffff !important; }
+#feedback input,
+#feedback textarea,
+#feedback select {
+  background: #ffffff !important;
+  color: #1E2B28 !important;
+  border-color: rgba(255, 255, 255, 0.6) !important;
+}
+
+@media (max-width: 768px) {
+  #quickstart, #faq, #routeFinder, #feedback { padding: 26px !important; }
+}
+
+/* Светлые панели внутри зелёного блока связи: текст тёмный, кнопки-акценты остаются белыми на зелёном */
+#feedback label,
+#feedback [class*="bg-space"] h3,
+#feedback [class*="bg-space"] p,
+#feedback [class*="bg-space"] span { color: #1E2B28 !important; }
+#feedback [class*="bg-space"] h3 { color: #0f3d2e !important; }
+#feedback a { color: #1E2B28 !important; }
+#feedback a[class*="bg-cyanNeon"],
+#feedback a[class*="bg-magentaCyber"],
+#feedback a[class*="bg-blueElectric"],
+#feedback button[class*="bg-cyanNeon"] { color: #ffffff !important; }
+#feedback a[style*="background"] { color: #ffffff !important; }
+
+/* Крупнее текст: базовый размер корня 18px, все rem-классы Tailwind растут пропорционально */
+html { font-size: 18px; }
+#platforms p, #books p, #quickstart p, #faq p, #routeFinder p, #feedback p { font-size: 1.05rem !important; }
+
+/* Иллюстрация-полка в герое */
+.shelf-art { width: 100%; max-width: 540px; margin: 0 auto; }
+.shelf-svg { width: 100%; height: auto; display: block; filter: drop-shadow(0 26px 40px rgba(20, 87, 63, 0.22)); }
+
+/* Ряд из восьми блоков под героем */
+.shelf-row {
+  max-width: 1160px; margin: 56px auto 0; padding: 0 16px;
+  display: grid; grid-template-columns: repeat(4, 1fr); gap: 16px;
+}
+.shelf-tile {
+  display: flex; flex-direction: column; gap: 6px; padding: 22px 20px;
+  background: #ffffff; border: 1px solid #d5e9dd; border-radius: 20px;
+  text-decoration: none; color: #0f3d2e;
+  box-shadow: 0 12px 28px rgba(31, 138, 101, 0.10);
+  transition: transform .15s ease, box-shadow .15s ease, border-color .15s ease;
+}
+.shelf-tile:hover { transform: translateY(-3px); border-color: #1f8a65; box-shadow: 0 18px 34px rgba(31, 138, 101, 0.18); }
+.shelf-tile i { width: 30px; height: 30px; color: #1f8a65; margin-bottom: 6px; }
+.shelf-tile strong { font-size: 1.3rem; font-weight: 800; }
+.shelf-tile span { font-size: 1.02rem; color: #3f6a58; }
+@media (max-width: 900px) { .shelf-row { grid-template-columns: repeat(2, 1fr); } }
+@media (max-width: 520px) { .shelf-row { grid-template-columns: 1fr; } }
+
+/* Раздел с глобусом */
+.shelf-map { max-width: 1160px; margin: 104px auto 0; padding: 0 16px; }
+.shelf-map h2 { font-family: Literata, Georgia, serif; font-size: clamp(32px, 4vw, 46px); font-weight: 700; color: #0f3d2e; margin: 0 0 8px; }
+.shelf-map > p { margin: 0 0 24px; color: #3f6a58; font-size: 1.1rem; }

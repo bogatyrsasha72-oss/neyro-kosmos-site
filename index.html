@@ -600,11 +600,32 @@
   (window, document, 'script', 'https://mc.yandex.ru/metrika/tag.js?id=115129971', 'ym');
   ym(115129971, 'init', {ssr:true, webvisor:true, clickmap:true, accurateTrackBounce:true, trackLinks:true});
 </script>
-<noscript><div><img src="https://mc.yandex.ru/watch/115129971" style="position:absolute; left:-9999px;" alt="" /></div></noscript>
+<noscript><div><img loading="lazy" decoding="async" src="https://mc.yandex.ru/watch/115129971" style="position:absolute; left:-9999px;" alt="" /></div></noscript>
 <!-- /Yandex.Metrika counter -->
 <!-- Yandex Autoplacement 20703973 -->
 <script src="https://yandex.ru/ads/system/context.js" async></script>
 <script data-page-id="20703973" src="https://yandex.ru/ads/system/ap-loader.js" async></script>
+
+    <style id="nk-mobile-globe-fix">
+      @media (max-width: 768px) {
+        .hero-grid { grid-template-columns: minmax(0, 1fr) !important; }
+        .hero-grid > * { min-width: 0 !important; }
+        .globe-stage { min-height: 0 !important; margin: 0 !important; width: 100% !important; display: block !important; }
+        #globeShell.globe-shell { min-height: 0 !important; height: 500px !important; width: 100% !important; max-width: 420px !important; margin: 0 auto !important; padding: 0 !important; aspect-ratio: auto !important; }
+        #globeShell .webgl-globe { inset: auto !important; top: 124px !important; left: 50% !important; right: auto !important; bottom: auto !important; transform: translateX(-50%) !important; width: 260px !important; height: 260px !important; }
+        #globeShell .globe-filters { top: 4px !important; width: 96% !important; }
+        #globeShell .poi-search { top: 58px !important; width: min(92%, 340px) !important; }
+        #globeShell .globe-tag-books { top: 150px !important; left: 0 !important; }
+        #globeShell .globe-tag-tools { top: 196px !important; right: 0 !important; }
+        #globeShell .globe-tag-articles { top: auto !important; bottom: 218px !important; left: 0 !important; }
+        #globeShell .globe-tag-prompts { top: auto !important; bottom: 176px !important; right: 0 !important; }
+        #globeShell .globe-layers { bottom: 112px !important; }
+        #globeShell .globe-controls { bottom: 34px !important; width: 96% !important; }
+        #globeShell .globe-status, #globeShell .globe-fps { bottom: 8px !important; }
+      }
+    </style>
+
+    <link rel="stylesheet" href="theme-sage.css">
 </head>
 <body class="cosmic-bg min-h-screen relative antialiased selection:bg-cyanNeon selection:text-space">
   <div class="fixed inset-0 stars-layer pointer-events-none opacity-60 z-0" aria-hidden="true"></div>

@@ -627,6 +627,7 @@
 
     <link rel="stylesheet" href="theme-sage.css">
     <link rel="stylesheet" href="theme-layout.css">
+    <link rel="stylesheet" href="theme-cover.css">
 </head>
 <body class="cosmic-bg min-h-screen relative antialiased selection:bg-cyanNeon selection:text-space">
   <div class="fixed inset-0 stars-layer pointer-events-none opacity-60 z-0" aria-hidden="true"></div>
@@ -688,63 +689,23 @@
 
   <main id="top" class="relative z-10 max-w-6xl mx-auto px-4 sm:px-6 pt-14 pb-20 space-y-16">
     <!-- Interactive holographic globe hero -->
-    <section id="globeSection" class="hero-hologram glass-card rounded-3xl p-6 sm:p-10 relative overflow-hidden">
-      <div class="hero-grid">
-        <div class="hero-copy">
-          <div class="hero-kicker"><span class="hero-kicker-dot" aria-hidden="true"></span> Официальный хаб проекта · Алексей Богатырь</div>
-          <h2 class="hero-title"><span class="neon-gradient-text">НЕЙРОСЕТИ</span><small>Ваш маршрут по миру ИИ</small></h2>
-          <p class="hero-description">Сайты и проекты с ИИ для новичков. Исследуйте книги, аудиогайды, статьи, промпты и карту нейросетей — всё собрано в одной точке входа.</p>
-          <div class="hero-actions">
-            <a href="#books" class="neon-btn inline-flex items-center justify-center gap-2 text-sm font-extrabold"><i data-lucide="book-open" class="w-4 h-4"></i><span>Выбрать книгу</span></a>
-            <a href="course.html" class="live-btn inline-flex items-center justify-center gap-2"><i data-lucide="graduation-cap" class="w-4 h-4"></i><span>Курс</span></a>
-            <a href="tools.html" class="live-btn inline-flex items-center justify-center gap-2"><i data-lucide="orbit" class="w-4 h-4"></i><span>Карта ИИ</span></a>
-            <a href="audiobooks.html" class="live-btn inline-flex items-center justify-center gap-2"><i data-lucide="headphones" class="w-4 h-4"></i><span>Аудиокниги</span></a>
-          </div>
-          <div class="hero-note">Вращайте сферу мышью или пальцем — узлы ведут к разделам проекта</div>
-        </div>
-
-        <div class="shelf-art" aria-hidden="true">
-<svg viewBox="0 40 520 340" class="shelf-svg" focusable="false">
-<defs>
-<linearGradient id="shBg" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#e4f6ec"/><stop offset="1" stop-color="#8fcaa9"/></linearGradient>
-<linearGradient id="shMt" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffffff"/><stop offset="1" stop-color="#b7d8c6"/></linearGradient>
-<linearGradient id="shTree" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#43c48f"/><stop offset="1" stop-color="#17684a"/></linearGradient>
-<linearGradient id="shShelf" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffffff"/><stop offset="1" stop-color="#d2ebdd"/></linearGradient>
-</defs>
-<rect width="520" height="520" rx="30" fill="url(#shBg)"/>
-<rect x="128" y="62" width="276" height="176" rx="18" fill="#ffffff" opacity=".96"/>
-<rect x="150" y="90" width="130" height="14" rx="7" fill="#17684a" opacity=".55"/>
-<rect x="150" y="118" width="210" height="9" rx="4.5" fill="#9bbcab"/>
-<rect x="150" y="136" width="180" height="9" rx="4.5" fill="#9bbcab"/>
-<rect x="150" y="176" width="110" height="34" rx="17" fill="#1f8a65"/>
-<path d="M22 332 L118 178 L172 262 L232 150 L306 332 Z" fill="url(#shMt)"/>
-<path d="M226 332 L330 206 L404 332 Z" fill="url(#shMt)" opacity=".92"/>
-<g fill="url(#shTree)">
-<polygon points="40,332 62,262 84,332"/>
-<polygon points="58,332 84,240 110,332"/>
-<polygon points="96,332 120,270 144,332"/>
-<polygon points="132,332 158,246 184,332"/>
-<polygon points="170,332 192,276 214,332"/>
-<polygon points="206,332 230,258 254,332"/>
-<polygon points="330,332 350,268 370,332"/>
-<polygon points="360,332 384,244 408,332"/>
-<polygon points="398,332 420,276 442,332"/>
-</g>
-<rect x="250" y="296" width="74" height="36" rx="10" fill="#ffffff"/>
-<circle cx="264" cy="334" r="7" fill="#17684a"/>
-<circle cx="308" cy="334" r="7" fill="#17684a"/>
-<path d="M332 332 A38 38 0 0 1 408 332 Z" fill="#ffffff"/>
-<path d="M356 332 A14 14 0 0 1 384 332 Z" fill="#17684a" opacity=".7"/>
-<circle cx="452" cy="206" r="34" fill="#ffffff"/>
-<circle cx="442" cy="290" r="22" fill="#ffffff"/>
-<rect x="412" y="250" width="38" height="82" rx="7" fill="url(#shShelf)"/>
-<rect x="458" y="160" width="32" height="172" rx="7" fill="#f4faf6"/>
-<rect x="28" y="332" width="464" height="30" rx="15" fill="url(#shShelf)"/>
-<rect x="28" y="354" width="464" height="11" rx="5.5" fill="#6fae92" opacity=".45"/>
-</svg>
+    <section id="globeSection" class="cover-hero" aria-label="Главная">
+<div class="cover-copy">
+<p class="cover-eyebrow">Книги, курс и гайды для новичков</p>
+<h1 class="cover-title">Нейросети без страха: читайте, слушайте и запускайте свой проект</h1>
+<p class="cover-lead">Книги и аудиокниги, пошаговый курс и понятные гайды по ИИ. Всё, чтобы начать без программирования.</p>
+<div class="cover-actions">
+<a href="#books" class="cover-btn-primary">Выбрать книгу</a>
+<a href="#featuredCourse" class="cover-btn-ghost">Курс</a>
 </div>
-      </div>
-    </section>
+</div>
+<div class="cover-stack" aria-hidden="true">
+<span class="cover-disc"></span>
+<img src="cover.jpg" alt="" class="cover-img cover-img-1" loading="eager" width="1200" height="675">
+<img src="chatgpt-cover.jpg" alt="" class="cover-img cover-img-2" loading="lazy" width="1200" height="675">
+<img src="google-ai-cover.jpg" alt="" class="cover-img cover-img-3" loading="lazy" width="1200" height="675">
+</div>
+</section>
 
 <section id="featuredCourse" class="nk-course-hero" aria-label="Электронный курс-практикум НЕЙРОКОСМОС">
     <div class="nk-course-inner">
@@ -793,45 +754,7 @@
 <a href="glossary.html" class="shelf-tile"><i data-lucide="book-marked"></i><strong>Словарь</strong><span>Термины простыми словами</span></a>
 </section>
 
-<section id="map" class="shelf-map" aria-labelledby="mapTitle">
-<h2 id="mapTitle">Карта разделов</h2>
-<p>Вращайте сферу и выбирайте раздел: каждый узел ведёт на свою страницу.</p>
-<div class="globe-stage" aria-label="Интерактивная карта разделов сайта">
-          <div class="globe-shell" id="globeShell">
-            <div class="globe-aura" aria-hidden="true"></div>
-            <div class="orbit-line" aria-hidden="true"></div><div class="orbit-line orbit-line-two" aria-hidden="true"></div><div class="orbit-line orbit-line-three" aria-hidden="true"></div>
-            <div class="globe-fallback" aria-hidden="true"></div>
-            <canvas id="webglGlobe" class="webgl-globe" tabindex="0" role="button" aria-label="Кликайте по светящимся узлам или перетаскивайте глобус"></canvas>
-            <div class="poi-search"><label for="poiSearch">Найти точку интереса</label><input id="poiSearch" type="search" autocomplete="off" placeholder="Например, книги или карта ИИ" aria-autocomplete="list" aria-controls="poiSuggestions"><div id="poiSuggestions" role="listbox" hidden></div></div>
-            <div class="globe-filters" role="group" aria-label="Фильтр точек интереса">
-              <button type="button" class="globe-filter is-active" data-poi-filter="all" aria-pressed="true">Все</button>
-              <button type="button" class="globe-filter" data-poi-filter="books" aria-pressed="false">Книги</button>
-              <button type="button" class="globe-filter" data-poi-filter="articles" aria-pressed="false">Статьи</button>
-              <button type="button" class="globe-filter" data-poi-filter="tools" aria-pressed="false">Карта ИИ</button>
-              <button type="button" class="globe-filter" data-poi-filter="prompts" aria-pressed="false">Промпты</button>
-            </div>
-            <div class="globe-layers" role="group" aria-label="Режим визуализации глобуса">
-              <button type="button" class="globe-layer is-active" data-globe-layer="network" aria-pressed="true">Сеть</button>
-              <button type="button" class="globe-layer" data-globe-layer="nodes" aria-pressed="false">Узлы</button>
-              <button type="button" class="globe-layer" data-globe-layer="flows" aria-pressed="false">Потоки</button>
-            </div>
-            <a class="globe-tag globe-tag-books" href="books.html"><i aria-hidden="true"></i>Книги</a>
-            <a class="globe-tag globe-tag-tools" href="tools.html"><i aria-hidden="true"></i>Карта ИИ</a>
-            <a class="globe-tag globe-tag-articles" href="articles.html"><i aria-hidden="true"></i>Статьи</a>
-            <a class="globe-tag globe-tag-prompts" href="prompts.html"><i aria-hidden="true"></i>Промпты</a>
-            <div class="globe-status"><span>●</span> WEB NETWORK · ONLINE</div>
-            <output id="globeFps" class="globe-fps" aria-live="off" title="Фактическая частота отрисовки глобуса">FPS —</output>
-            <div class="globe-controls"><button type="button" class="globe-control" id="globeReset">Сбросить ракурс</button><button type="button" class="globe-control" id="globePause" aria-pressed="false">Приостановить вращение</button><button type="button" class="globe-control" id="globeSound" aria-pressed="false">Звук: выкл.</button></div>
-            <div class="globe-tooltip" id="globeTooltip" role="status" aria-live="polite" hidden>
-              <button type="button" class="globe-tooltip-close" id="globeTooltipClose" aria-label="Закрыть подсказку">×</button>
-              <span class="globe-tooltip-kicker" id="globeTooltipRegion">Узел сети</span>
-              <strong id="globeTooltipTitle"></strong>
-              <span id="globeTooltipText"></span>
-              <a id="globeTooltipLink" href="tools.html">Открыть раздел <span aria-hidden="true">→</span></a>
-            </div>
-          </div>
-        </div>
-</section>
+
 
 <section id="platforms" class="space-y-6">
       <div class="flex flex-col sm:flex-row sm:items-end justify-between gap-2">
@@ -1877,8 +1800,5 @@
       requestAnimationFrame(frame);
     })();
   </script>
-
-  <script src="hologram.js" defer></script>
-  <script src="hologram-extras.js" defer></script>
 </body>
 </html>

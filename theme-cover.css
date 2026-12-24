@@ -1,0 +1,133 @@
+/* Основная тема: тёплый фон, крупные обложки в герое, пилюльные кнопки, белые карточки с мягкой тенью, крупный шрифт */
+
+html { font-size: 18px; }
+body, .cosmic-bg {
+  background: #F5F9F6 !important;
+  background-image: none !important;
+  color: #1E2B28 !important;
+  font-size: 21px;
+}
+.stars-layer { display: none !important; }
+
+header {
+  background: rgba(255, 255, 255, 0.95) !important;
+  border-bottom: 1px solid #E1E8E4 !important;
+  box-shadow: none !important;
+}
+nav a, header a { font-weight: 700; }
+
+h1, h2, h3 { font-family: Literata, Georgia, serif; color: #1E2B28 !important; letter-spacing: -0.01em; }
+h2 { font-weight: 700; }
+
+/* Герой: заголовок слева, обложки справа */
+.cover-hero {
+  max-width: 1200px !important;
+  margin: 0 auto !important;
+  padding: 40px 36px 96px !important;
+  display: grid !important;
+  grid-template-columns: 1fr 1fr !important;
+  gap: 48px !important;
+  align-items: center !important;
+  background: none !important;
+  border: 0 !important;
+  box-shadow: none !important;
+  border-radius: 0 !important;
+  backdrop-filter: none !important;
+}
+.cover-eyebrow { margin: 0 0 18px; font-size: 24px; font-weight: 700; color: #2F6F5E; }
+.cover-title { font-size: 64px !important; line-height: 1.1 !important; font-weight: 700 !important; margin: 0 0 24px !important; }
+.cover-lead { margin: 0 0 36px; font-size: 24px; color: #4B5D58; max-width: 26em; }
+.cover-actions { display: flex; gap: 16px; flex-wrap: wrap; }
+.cover-btn-primary {
+  display: inline-block; background: #2F6F5E; color: #fff; padding: 20px 38px; border-radius: 999px;
+  font-weight: 700; font-size: 23px; text-decoration: none; box-shadow: 0 14px 28px rgba(47, 111, 94, 0.25);
+}
+.cover-btn-ghost {
+  display: inline-block; background: #fff; color: #1E2B28; border: 2px solid #1E2B28; padding: 18px 34px;
+  border-radius: 999px; font-weight: 700; font-size: 23px; text-decoration: none;
+}
+.cover-stack { position: relative; height: 540px; }
+.cover-disc {
+  position: absolute; left: 50%; top: 50%; width: 470px; height: 470px; transform: translate(-50%, -50%);
+  border-radius: 50%; background: #DDEFE6;
+}
+.cover-img {
+  position: absolute; object-fit: cover; border-radius: 6px; box-shadow: 0 26px 44px rgba(30, 43, 40, 0.22);
+}
+.cover-img-1 { left: 0; top: 90px; width: 360px; height: 202px; transform: rotate(-4deg); }
+.cover-img-2 { right: 0; top: 10px; width: 320px; height: 180px; transform: rotate(5deg); }
+.cover-img-3 { left: 30%; bottom: 0; width: 280px; height: 158px; transform: rotate(-2deg); }
+
+/* Разделы */
+section[id] { scroll-margin-top: 6rem; }
+#platforms, #books, #quickstart, #guide, #faq, #routeFinder, #shelfRow { margin-top: 96px !important; }
+
+#platforms a, #books article, #books .glass-card, #faq details, .shelf-tile {
+  background: #ffffff !important;
+  border: 1px solid #E1E8E4 !important;
+  border-radius: 20px !important;
+  box-shadow: 0 12px 30px rgba(30, 43, 40, 0.08) !important;
+}
+#books article img, #books article > div { border-radius: 6px; }
+
+#quickstart, #faq, #routeFinder {
+  background: #ffffff !important;
+  border: 0 !important;
+  border-radius: 28px !important;
+  box-shadow: 0 12px 30px rgba(30, 43, 40, 0.08) !important;
+  padding: 56px !important;
+}
+
+/* Курс: тёмная панель, как в макете */
+#featuredCourse {
+  max-width: 1200px !important;
+  margin: 0 auto !important;
+  border-radius: 28px !important;
+  padding: 80px 56px !important;
+  min-height: auto !important;
+  background: #1E2B28 !important;
+  color: #ffffff !important;
+  border: 0 !important;
+}
+#featuredCourse .nk-course-title, #featuredCourse h1 { color: #ffffff !important; font-size: 52px !important; }
+#featuredCourse .nk-course-lead { color: #E4EEE9 !important; font-size: 22px !important; }
+#featuredCourse .nk-course-badge { color: #CFE0D7 !important; background: rgba(255, 255, 255, 0.08) !important; border-color: rgba(255, 255, 255, 0.2) !important; }
+#featuredCourse .nk-course-btn-gold {
+  background: #ffffff !important; color: #1E2B28 !important; border-radius: 999px !important;
+  font-size: 21px !important; padding: 18px 34px !important; box-shadow: none !important;
+}
+#featuredCourse .nk-course-btn-outline {
+  background: transparent !important; color: #ffffff !important; border: 2px solid rgba(255, 255, 255, 0.5) !important;
+  border-radius: 999px !important; font-size: 21px !important; padding: 16px 30px !important;
+}
+#featuredCourse .nk-course-stat { background: rgba(255, 255, 255, 0.08) !important; border: 0 !important; border-radius: 18px !important; }
+#featuredCourse .nk-course-stat strong { color: #ffffff !important; font-size: 28px !important; }
+#featuredCourse .nk-course-stat span { color: #CFE0D7 !important; font-size: 17px !important; }
+#featuredCourse .nk-course-scroll a { color: #CFE0D7 !important; }
+
+/* Крупные кнопки и подписи */
+.neon-btn, .live-btn { border-radius: 999px !important; font-size: 19px !important; }
+.live-btn { background: #fff !important; color: #1E2B28 !important; border: 2px solid #1E2B28 !important; }
+
+/* Блок связи — зелёная панель */
+#feedback { border-radius: 28px !important; }
+
+footer { background: #ffffff !important; border-top: 1px solid #E1E8E4 !important; }
+
+@media (max-width: 900px) {
+  .cover-hero { grid-template-columns: 1fr !important; gap: 24px !important; padding: 24px 20px 72px !important; }
+  .cover-title { font-size: 44px !important; }
+  .cover-stack { height: 420px; }
+  .cover-disc { width: 340px; height: 340px; }
+  .cover-img-1 { width: 230px; height: 129px; left: 0; top: 60px; }
+  .cover-img-2 { width: 200px; height: 113px; right: 0; top: 0; }
+  .cover-img-3 { width: 190px; height: 107px; left: 36%; bottom: 0; }
+  #featuredCourse { padding: 48px 24px !important; }
+  #featuredCourse .nk-course-title { font-size: 36px !important; }
+  #quickstart, #faq, #routeFinder { padding: 28px !important; }
+}
+
+/* Ряд ссылок внизу не должен выходить за экран телефона */
+@media (max-width: 900px) {
+  .flex.items-center.gap-4, .flex.flex-wrap.gap-4 { flex-wrap: wrap !important; }
+}

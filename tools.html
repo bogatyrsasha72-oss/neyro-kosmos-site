@@ -38,7 +38,23 @@
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="tailwind.css">
+  <script src="https://cdn.tailwindcss.com/3.4.17"></script>
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          fontFamily: { sans: ['Montserrat', 'system-ui', 'sans-serif'] },
+          colors: {
+            space: '#070B1E',
+            cyanNeon: '#00E5FF',
+            magentaCyber: '#D946EF',
+            blueElectric: '#3B82F6',
+            iceWhite: '#F8FAFC'
+          }
+        }
+      }
+    };
+  </script>
   <style>
     body {
       background:
@@ -69,14 +85,11 @@
     })(window, document, 'script', 'https://mc.yandex.ru/metrika/tag.js?id=115129971', 'ym');
     ym(115129971, 'init', {ssr:true, webvisor:true, clickmap:true, accurateTrackBounce:true, trackLinks:true});
   </script>
-  <noscript><div><img loading="lazy" decoding="async" src="https://mc.yandex.ru/watch/115129971" style="position:absolute; left:-9999px;" alt="" /></div></noscript>
+  <noscript><div><img src="https://mc.yandex.ru/watch/115129971" style="position:absolute; left:-9999px;" alt="" /></div></noscript>
   <!-- /Yandex.Metrika counter -->
   <link rel="alternate" hreflang="ru" href="https://neyro-kosmos.ru/tools.html">
   <link rel="alternate" hreflang="en" href="https://neyro-kosmos.ru/en/tools.html">
   <link rel="alternate" hreflang="x-default" href="https://neyro-kosmos.ru/tools.html">
-
-    <link rel="stylesheet" href="theme-sage.css">
-    <link rel="stylesheet" href="theme-cover.css">
 </head>
 <body class="min-h-screen antialiased">
   <div id="readProgress" class="fixed top-0 left-0 h-1 bg-gradient-to-r from-cyanNeon via-blueElectric to-magentaCyber z-50 transition-all duration-150" style="width:0%"></div>
@@ -109,7 +122,6 @@
         <button type="button" data-cat="universal" class="t-filter px-3 py-1.5 rounded-lg border border-slate-700 text-slate-300 hover:border-cyanNeon cursor-pointer">Универсальные</button>
         <button type="button" data-cat="search" class="t-filter px-3 py-1.5 rounded-lg border border-slate-700 text-slate-300 hover:border-cyanNeon cursor-pointer">Поиск и факты</button>
         <button type="button" data-cat="code" class="t-filter px-3 py-1.5 rounded-lg border border-slate-700 text-slate-300 hover:border-cyanNeon cursor-pointer">Тексты и код</button>
-        <button type="button" data-cat="local" class="t-filter px-3 py-1.5 rounded-lg border border-slate-700 text-slate-300 hover:border-cyanNeon cursor-pointer">Локальный ИИ</button>
       </div>
 
       <div class="grid grid-cols-1 md:grid-cols-2 gap-4">
@@ -161,15 +173,6 @@
             <span class="text-[11px] font-bold px-2.5 py-1 rounded-full bg-magentaCyber/15 text-magentaCyber">Внутри ИИ</span>
           </div>
           <p class="text-xs sm:text-sm text-slate-300 leading-relaxed">Для обложек постов и статей новичку достаточно встроенной генерации в ChatGPT или Gemini — они уже умеют писать без ошибок по-русски.</p>
-        </article>
-
-        <article data-cat="local" class="tool-card rounded-2xl border border-cyanNeon/35 bg-space/75 p-5 space-y-2.5">
-          <div class="flex items-center justify-between gap-2">
-            <h2 class="text-lg font-black text-iceWhite">OpenJarvis (локальный ИИ)</h2>
-            <span class="text-[11px] font-bold px-2.5 py-1 rounded-full bg-cyanNeon/15 text-cyanNeon">Open Source</span>
-          </div>
-          <p class="text-xs sm:text-sm text-slate-300 leading-relaxed">Персональный ИИ-ассистент на вашем ПК (через Ollama и др.): 8 встроенных агентов, локальная память по документам и приватность без облака.</p>
-          <a href="https://github.com/open-jarvis/OpenJarvis" target="_blank" rel="noopener noreferrer" class="inline-block text-xs font-bold text-cyanNeon hover:underline">Открыть на GitHub ↗</a>
         </article>
       </div>
 
@@ -237,6 +240,5 @@
       if (topBtn) topBtn.addEventListener('click', function () { window.scrollTo({ top: 0, behavior: 'smooth' }); });
     })();
   </script>
-<script src="notice.js" defer></script>
 </body>
 </html>

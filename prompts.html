@@ -39,7 +39,23 @@
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="tailwind.css">
+  <script src="https://cdn.tailwindcss.com/3.4.17"></script>
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          fontFamily: { sans: ['Montserrat', 'system-ui', 'sans-serif'] },
+          colors: {
+            space: '#070B1E',
+            cyanNeon: '#00E5FF',
+            magentaCyber: '#D946EF',
+            blueElectric: '#3B82F6',
+            iceWhite: '#F8FAFC'
+          }
+        }
+      }
+    };
+  </script>
   <style>
     body {
       background:
@@ -70,14 +86,11 @@
     })(window, document, 'script', 'https://mc.yandex.ru/metrika/tag.js?id=115129971', 'ym');
     ym(115129971, 'init', {ssr:true, webvisor:true, clickmap:true, accurateTrackBounce:true, trackLinks:true});
   </script>
-  <noscript><div><img loading="lazy" decoding="async" src="https://mc.yandex.ru/watch/115129971" style="position:absolute; left:-9999px;" alt="" /></div></noscript>
+  <noscript><div><img src="https://mc.yandex.ru/watch/115129971" style="position:absolute; left:-9999px;" alt="" /></div></noscript>
   <!-- /Yandex.Metrika counter -->
   <link rel="alternate" hreflang="ru" href="https://neyro-kosmos.ru/prompts.html">
   <link rel="alternate" hreflang="en" href="https://neyro-kosmos.ru/en/prompts.html">
   <link rel="alternate" hreflang="x-default" href="https://neyro-kosmos.ru/prompts.html">
-
-    <link rel="stylesheet" href="theme-sage.css">
-    <link rel="stylesheet" href="theme-cover.css">
 </head>
 <body class="min-h-screen antialiased">
   <div id="readProgress" class="fixed top-0 left-0 h-1 bg-gradient-to-r from-cyanNeon via-blueElectric to-magentaCyber z-50 transition-all duration-150" style="width:0%"></div>
@@ -340,6 +353,5 @@
       if (topBtn) topBtn.addEventListener('click', function () { window.scrollTo({ top: 0, behavior: 'smooth' }); });
     })();
   </script>
-<script src="notice.js" defer></script>
 </body>
 </html>

@@ -12,7 +12,6 @@
   <meta property="og:url" content="https://neyro-kosmos.ru/articles.html">
   <meta property="og:locale" content="ru_RU">
   <meta property="og:image" content="https://neyro-kosmos.ru/cover.jpg">
-  <script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"CollectionPage","name":"Статьи и публикации по нейросетям — НЕЙРОСЕТИ","description":"Все статьи и пошаговые разборы проекта НЕЙРОСЕТИ: настройка ChatGPT, Google + ИИ, обзоры сервисов, промпты и запуск проектов.","url":"https://neyro-kosmos.ru/articles.html","publisher":{"@type":"Organization","name":"НЕЙРОСЕТИ","url":"https://neyro-kosmos.ru/"}},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Главная","item":"https://neyro-kosmos.ru/"},{"@type":"ListItem","position":2,"name":"Статьи и публикации","item":"https://neyro-kosmos.ru/articles.html"}]}]}</script>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <meta name="robots" content="index, follow">
@@ -20,7 +19,23 @@
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="tailwind.css">
+  <script src="https://cdn.tailwindcss.com/3.4.17"></script>
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          fontFamily: { sans: ['Montserrat', 'system-ui', 'sans-serif'] },
+          colors: {
+            space: '#070B1E',
+            cyanNeon: '#00E5FF',
+            magentaCyber: '#D946EF',
+            blueElectric: '#3B82F6',
+            iceWhite: '#F8FAFC'
+          }
+        }
+      }
+    };
+  </script>
   <style>
     body {
       background:
@@ -51,15 +66,9 @@
     })(window, document, 'script', 'https://mc.yandex.ru/metrika/tag.js?id=115129971', 'ym');
     ym(115129971, 'init', {ssr:true, webvisor:true, clickmap:true, accurateTrackBounce:true, trackLinks:true});
   </script>
-  <noscript><div><img loading="lazy" decoding="async" src="https://mc.yandex.ru/watch/115129971" style="position:absolute; left:-9999px;" alt="" /></div></noscript>
+  <noscript><div><img src="https://mc.yandex.ru/watch/115129971" style="position:absolute; left:-9999px;" alt="" /></div></noscript>
   <!-- /Yandex.Metrika counter -->
   <link rel="alternate" type="application/rss+xml" title="НЕЙРОСЕТИ RSS" href="https://neyro-kosmos.ru/rss.xml">
-<!-- Yandex Autoplacement 20703973 -->
-<script src="https://yandex.ru/ads/system/context.js" async></script>
-<script data-page-id="20703973" src="https://yandex.ru/ads/system/ap-loader.js" async></script>
-
-    <link rel="stylesheet" href="theme-sage.css">
-    <link rel="stylesheet" href="theme-cover.css">
 </head>
 <body class="min-h-screen antialiased">
   <div id="readProgress" class="fixed top-0 left-0 h-1 bg-gradient-to-r from-cyanNeon via-blueElectric to-magentaCyber z-50 transition-all duration-150" style="width:0%"></div>
@@ -87,6 +96,7 @@
           <h1 class="text-2xl sm:text-4xl font-black text-iceWhite">Статьи и публикации</h1>
           <p class="text-sm text-slate-300">Пошаговые разборы с иллюстрациями, примерами промптов и практическими схемами.</p>
         </div>
+        <a href="editor.html" class="px-4 py-2.5 rounded-xl border border-magentaCyber/50 bg-magentaCyber/10 hover:bg-magentaCyber/20 text-xs font-bold text-iceWhite transition">+ Добавить статью (Редактор)</a>
       </div>
 
       <div class="flex flex-col sm:flex-row gap-3 items-stretch sm:items-center justify-between">
@@ -100,30 +110,8 @@
       </div>
 
       <div id="artGrid" class="grid grid-cols-1 md:grid-cols-2 gap-5">
-      <a href="chatgpt-vs-gemini-vs-claude.html" class="article-card">
-        <img loading="lazy" decoding="async" src="chatgpt-vs-gemini-vs-claude.jpg" alt="ChatGPT vs Gemini vs Claude">
-        <div class="article-card-body">
-          <h3>ChatGPT vs Gemini vs Claude: что выбрать в 2026 году</h3>
-          <p>Практическое сравнение трёх главных нейросетей: сильные стороны, слабые места и готовый выбор под ваши задачи.</p>
-          <span class="read-more">Читать статью →</span>
-        </div>
-      </a>
-        <article data-cat="tools" class="art-card rounded-2xl border border-cyanNeon/35 bg-space/75 overflow-hidden flex flex-col">
-          <img loading="lazy" decoding="async" src="ai-guide-2026-cover.jpg" alt="Гид по лучшим ИИ-чатам и сервисам под разные задачи" class="w-full h-44 object-cover border-b border-slate-800" />
-          <div class="p-5 space-y-3 flex-1 flex flex-col justify-between">
-            <div class="space-y-2">
-              <div class="flex items-center justify-between text-[11px] font-bold text-cyanNeon"><span>СЕРВИСЫ</span><span>17 дек 2026</span></div>
-              <h2 class="text-lg font-black text-iceWhite leading-snug">Гид по лучшим ИИ-чатам и сервисам под разные задачи</h2>
-              <p class="text-xs text-slate-300 leading-relaxed">ChatGPT, Claude, Gemini, Perplexity, DeepSeek и российские сервисы без VPN: что выбрать новичку.</p>
-            </div>
-            <div class="flex flex-wrap gap-3 pt-2 text-xs font-bold">
-              <a href="ai-guide-2026.html" class="text-cyanNeon hover:underline">Читать на сайте →</a>
-              <a href="tools.html" class="text-slate-400 hover:text-iceWhite">Карта ИИ ↗</a>
-            </div>
-          </div>
-        </article>
         <article data-cat="setup" class="art-card rounded-2xl border border-cyanNeon/35 bg-space/75 overflow-hidden flex flex-col">
-          <img loading="lazy" decoding="async" src="chatgpt-cover.jpg" alt="Как настроить ChatGPT новичку с нуля" class="w-full h-44 object-cover border-b border-slate-800" />
+          <img src="chatgpt-cover.jpg" alt="Как настроить ChatGPT новичку с нуля" class="w-full h-44 object-cover border-b border-slate-800" />
           <div class="p-5 space-y-3 flex-1 flex flex-col justify-between">
             <div class="space-y-2">
               <div class="flex items-center justify-between text-[11px] font-bold text-cyanNeon"><span>НАСТРОЙКА ИИ</span><span>16 дек 2026</span></div>
@@ -138,7 +126,7 @@
         </article>
 
         <article data-cat="setup" class="art-card rounded-2xl border border-magentaCyber/35 bg-space/75 overflow-hidden flex flex-col">
-          <img loading="lazy" decoding="async" src="google-ai-cover.jpg" alt="Как объединить сервисы Google с ИИ" class="w-full h-44 object-cover border-b border-slate-800" />
+          <img src="google-ai-cover.jpg" alt="Как объединить сервисы Google с ИИ" class="w-full h-44 object-cover border-b border-slate-800" />
           <div class="p-5 space-y-3 flex-1 flex flex-col justify-between">
             <div class="space-y-2">
               <div class="flex items-center justify-between text-[11px] font-bold text-magentaCyber"><span>НАСТРОЙКА ИИ</span><span>15 дек 2026</span></div>
@@ -153,7 +141,7 @@
         </article>
 
         <article data-cat="tools" class="art-card rounded-2xl border border-slate-700/80 bg-space/75 overflow-hidden flex flex-col">
-          <img loading="lazy" decoding="async" src="cover.jpg" alt="Карта нейросетей 2026" class="w-full h-44 object-cover border-b border-slate-800" />
+          <img src="cover.jpg" alt="Карта нейросетей 2026" class="w-full h-44 object-cover border-b border-slate-800" />
           <div class="p-5 space-y-3 flex-1 flex flex-col justify-between">
             <div class="space-y-2">
               <div class="flex items-center justify-between text-[11px] font-bold text-cyanNeon"><span>СЕРВИСЫ</span><span>16 дек 2026</span></div>
@@ -165,7 +153,7 @@
         </article>
 
         <article data-cat="projects" class="art-card rounded-2xl border border-slate-700/80 bg-space/75 overflow-hidden flex flex-col">
-          <img loading="lazy" decoding="async" src="cover.jpg" alt="Кейсы и проекты на ИИ" class="w-full h-44 object-cover border-b border-slate-800" />
+          <img src="cover.jpg" alt="Кейсы и проекты на ИИ" class="w-full h-44 object-cover border-b border-slate-800" />
           <div class="p-5 space-y-3 flex-1 flex flex-col justify-between">
             <div class="space-y-2">
               <div class="flex items-center justify-between text-[11px] font-bold text-magentaCyber"><span>ПРОЕКТЫ</span><span>16 дек 2026</span></div>
@@ -260,6 +248,5 @@
       }
     })();
   </script>
-<script src="notice.js" defer></script>
 </body>
 </html>

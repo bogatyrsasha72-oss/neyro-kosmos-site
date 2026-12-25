@@ -1,460 +1,691 @@
 <!DOCTYPE html>
-<html lang="ru" class="scroll-smooth">
+<html lang="ru">
 <head>
-  <title>Книги по искусственному интеллекту для новичков — НЕЙРОСЕТИ</title>
-  <meta name="description" content="Полная витрина книг проекта НЕЙРОСЕТИ (автор Алексей Богатырь): Книга № 1 «Искусственный интеллект: от первых идей до новой эпохи» (990 ₽) и трилогия «Живой интеллект».">
-  <link rel="canonical" href="https://neyro-kosmos.ru/books.html">
-  <meta property="og:title" content="Книги по ИИ для новичков — НЕЙРОСЕТИ">
-  <meta property="og:description" content="Практические книги без воды: от первых шагов в нейросетях до создания сайтов и медиапроектов.">
-  <meta property="og:type" content="website">
-  <meta property="og:url" content="https://neyro-kosmos.ru/books.html">
-  <meta property="og:locale" content="ru_RU">
-  <meta property="og:image" content="https://neyro-kosmos.ru/cover.jpg">
-  <script type="application/ld+json">
-  {
-    "@context": "https://schema.org",
-    "@graph": [
-      {
-        "@type": "Book",
-        "name": "Искусственный интеллект: от первых идей до новой эпохи",
-        "author": { "@type": "Person", "name": "Алексей Богатырь" },
-        "numberOfPages": 219,
-        "inLanguage": "ru",
-        "url": "https://vk.ru/market/product/iskusstvenny-intellekt-ot-pervykh-idey-do-novoy-epokhi-kniga-1-seria-ii-dlya-vsekh-243820089-14336115", "offers": {"@type":"Offer","price":"990","priceCurrency":"RUB"}
-      },
-      {
-        "@type": "BreadcrumbList",
-        "itemListElement": [
-          { "@type": "ListItem", "position": 1, "name": "Главная", "item": "https://neyro-kosmos.ru/" },
-          { "@type": "ListItem", "position": 2, "name": "Книги проекта", "item": "https://neyro-kosmos.ru/books.html" }
-        ]
-      }
-    ]
-  }
-  </script>
-  <script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"Book","name":"Анатомия искусственного интеллекта","author":{"@type":"Person","name":"Алексей Богатырь"},"numberOfPages":47,"inLanguage":"ru","offers":{"@type":"Offer","price":"490","priceCurrency":"RUB"}},{"@type":"Book","name":"Визуал, звук и движение","author":{"@type":"Person","name":"Алексей Богатырь"},"numberOfPages":31,"inLanguage":"ru","offers":{"@type":"Offer","price":"490","priceCurrency":"RUB"}},{"@type":"Book","name":"Проекты на ИИ от А до Я","author":{"@type":"Person","name":"Алексей Богатырь"},"numberOfPages":27,"inLanguage":"ru","offers":{"@type":"Offer","price":"490","priceCurrency":"RUB"}},{"@type":"Book","name":"Искусственный интеллект: практический справочник. Том 1","author":{"@type":"Person","name":"Алексей Богатырь"},"numberOfPages":44,"inLanguage":"ru","offers":{"@type":"Offer","price":"490","priceCurrency":"RUB"}},{"@type":"Book","name":"Искусственный интеллект: практический справочник. Том 2","author":{"@type":"Person","name":"Алексей Богатырь"},"numberOfPages":35,"inLanguage":"ru","offers":{"@type":"Offer","price":"490","priceCurrency":"RUB"}},{"@type":"Book","name":"Бизнес на маркетплейсах с искусственным интеллектом","author":{"@type":"Person","name":"Алексей Богатырь"},"numberOfPages":50,"inLanguage":"ru","offers":{"@type":"Offer","price":"690","priceCurrency":"RUB"}},{"@type":"Book","name":"500 000 ₽ за 14 дней с искусственным интеллектом","author":{"@type":"Person","name":"Алексей Богатырь"},"numberOfPages":20,"inLanguage":"ru","offers":{"@type":"Offer","price":"499","priceCurrency":"RUB"}},{"@type":"Book","name":"Большой справочник по ИИ для разработчиков","author":{"@type":"Person","name":"Алексей Богатырь"},"numberOfPages":77,"inLanguage":"ru","offers":{"@type":"Offer","price":"990","priceCurrency":"RUB","url":"https://boosty.to/neyro_kosmos/posts/bb0334b2-7f7e-4fe6-a85f-70cd10d6db30"}},{"@type":"Book","name":"Второй пилот для сайта","author":{"@type":"Person","name":"Алексей Богатырь"},"inLanguage":"ru","offers":{"@type":"Offer","price":"0","priceCurrency":"RUB"}}]}</script>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <meta name="robots" content="index, follow">
-  <link rel="icon" type="image/svg+xml" href="favicon.svg">
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="tailwind.css">
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Книги об ИИ — Трилогия «Живой интеллект» | НЕЙРОКОСМОС</title>
+  <meta name="description" content="Электронные книги Алексея Богатыря об искусственном интеллекте в форматах PDF и EPUB. Трилогия «Живой интеллект»: 490 ₽ за книгу или 990 ₽ за полный сборник." />
   <style>
+    :root {
+      --bg: #070b14;
+      --bg-soft: #0d1424;
+      --card: rgba(16, 24, 42, 0.78);
+      --border: rgba(103, 232, 249, 0.22);
+      --border-gold: rgba(251, 191, 36, 0.45);
+      --text: #eef2ff;
+      --muted: #a5b4cf;
+      --cyan: #38bdf8;
+      --violet: #a78bfa;
+      --gold: #fbbf24;
+      --radius: 18px;
+      --shadow: 0 20px 50px rgba(0, 0, 0, 0.45);
+    }
+
+    * { box-sizing: border-box; }
+
     body {
+      margin: 0;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+      color: var(--text);
       background:
-        radial-gradient(circle at 15% 15%, rgba(0, 229, 255, 0.14) 0%, transparent 42%),
-        radial-gradient(circle at 85% 20%, rgba(217, 70, 239, 0.14) 0%, transparent 40%),
-        #070B1E;
-      color: #F8FAFC;
-      font-family: 'Montserrat', system-ui, sans-serif;
+        radial-gradient(900px 500px at 15% -5%, rgba(56, 189, 248, 0.14), transparent 60%),
+        radial-gradient(800px 500px at 85% 5%, rgba(167, 139, 250, 0.14), transparent 60%),
+        linear-gradient(180deg, #060912 0%, #0a1020 55%, #070b14 100%);
+      line-height: 1.55;
+      min-height: 100vh;
     }
-    .glass-card {
-      background: rgba(15, 23, 52, 0.65);
-      backdrop-filter: blur(14px);
-      border: 1px solid rgba(0, 229, 255, 0.22);
+
+    a { color: inherit; text-decoration: none; }
+
+    .container {
+      max-width: 1120px;
+      margin: 0 auto;
+      padding: 0 20px;
     }
-    .neon-btn {
-      background: linear-gradient(90deg, #00E5FF 0%, #3B82F6 55%, #D946EF 100%);
-      color: #070B1E;
+
+    header {
+      padding: 20px 0;
+      border-bottom: 1px solid rgba(255, 255, 255, 0.08);
+      backdrop-filter: blur(10px);
+    }
+
+    .nav {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 16px;
+      flex-wrap: wrap;
+    }
+
+    .brand {
       font-weight: 800;
+      letter-spacing: 0.08em;
+      font-size: 16px;
+      text-transform: uppercase;
+      color: var(--cyan);
     }
-  
-    /* === 3D Enhancements === */
-    .glass-card {
-      transform-style: preserve-3d;
-      will-change: transform;
-      position: relative;
+
+    .nav-links {
+      display: flex;
+      gap: 18px;
+      font-size: 14px;
+      color: var(--muted);
     }
-    .glass-card::after {
-      content: "";
-      position: absolute;
-      inset: 0;
-      border-radius: inherit;
-      pointer-events: none;
-      background: radial-gradient(360px circle at var(--mx, 50%) var(--my, 50%), rgba(0, 229, 255, 0.14), transparent 55%);
-      opacity: 0;
-      transition: opacity 0.25s ease;
+
+    .nav-links a:hover { color: var(--text); }
+
+    .hero {
+      padding: 64px 0 36px;
+      text-align: center;
     }
-    .glass-card:hover::after {
-      opacity: 1;
+
+    .eyebrow {
+      display: inline-block;
+      padding: 6px 14px;
+      border-radius: 999px;
+      border: 1px solid var(--border);
+      background: rgba(56, 189, 248, 0.08);
+      color: var(--cyan);
+      font-size: 13px;
+      font-weight: 600;
+      margin-bottom: 18px;
     }
-    .hero-cover-3d {
-      transform: perspective(1100px) rotateY(-6deg) rotateX(2deg);
-      transition: transform 0.35s ease, box-shadow 0.35s ease;
-      box-shadow: 18px 24px 48px rgba(0, 0, 0, 0.65), 0 0 32px rgba(0, 229, 255, 0.22);
+
+    h1 {
+      margin: 0 auto 14px;
+      max-width: 780px;
+      font-size: clamp(30px, 5vw, 48px);
+      line-height: 1.15;
+      letter-spacing: -0.02em;
     }
-    .hero-cover-3d:hover {
-      transform: perspective(1100px) rotateY(0deg) rotateX(0deg) scale(1.02);
-      box-shadow: 0 24px 55px rgba(0, 229, 255, 0.28), 0 0 36px rgba(217, 70, 239, 0.22);
+
+    .subtitle {
+      margin: 0 auto 28px;
+      max-width: 650px;
+      color: var(--muted);
+      font-size: 17px;
     }
-    .book-card {
-      border-left: 6px solid rgba(0, 229, 255, 0.65) !important;
-      box-shadow: -8px 12px 28px rgba(0, 0, 0, 0.55), inset 4px 0 14px rgba(0, 229, 255, 0.14) !important;
-      transition: transform 0.28s ease, box-shadow 0.28s ease, border-color 0.28s ease;
+
+    .hero-actions {
+      display: flex;
+      justify-content: center;
+      gap: 12px;
+      flex-wrap: wrap;
     }
-    .book-card[data-series="living-ai"] {
-      border-left-color: rgba(217, 70, 239, 0.72) !important;
-      box-shadow: -8px 12px 28px rgba(0, 0, 0, 0.55), inset 4px 0 14px rgba(217, 70, 239, 0.16) !important;
+
+    .btn {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 8px;
+      padding: 13px 22px;
+      border-radius: 12px;
+      font-weight: 700;
+      font-size: 15px;
+      transition: transform 0.15s ease, opacity 0.15s ease;
     }
-    .book-card:hover {
-      transform: perspective(900px) rotateY(-4deg) translateY(-6px) !important;
-      box-shadow: -14px 20px 38px rgba(0, 0, 0, 0.65), 0 0 28px rgba(0, 229, 255, 0.22) !important;
+
+    .btn:hover { transform: translateY(-1px); opacity: 0.94; }
+
+    .btn-primary {
+      background: linear-gradient(135deg, var(--gold), #f59e0b);
+      color: #111827;
+      box-shadow: 0 10px 26px rgba(245, 158, 11, 0.28);
     }
-    #neural3dCanvas {
-      position: fixed;
-      inset: 0;
+
+    .btn-secondary {
+      background: linear-gradient(135deg, rgba(56, 189, 248, 0.18), rgba(167, 139, 250, 0.18));
+      border: 1px solid var(--border);
+      color: var(--text);
+    }
+
+    .btn-ghost {
+      border: 1px solid rgba(255, 255, 255, 0.16);
+      color: var(--muted);
+      background: rgba(255, 255, 255, 0.03);
+    }
+
+    .bundle {
+      margin: 26px auto 44px;
+      padding: 30px;
+      border-radius: 22px;
+      background:
+        linear-gradient(135deg, rgba(251, 191, 36, 0.1), rgba(167, 139, 250, 0.12)),
+        var(--card);
+      border: 1px solid var(--border-gold);
+      box-shadow: var(--shadow);
+      display: grid;
+      grid-template-columns: 1.4fr 1fr;
+      gap: 28px;
+      align-items: center;
+    }
+
+    .badge-gold {
+      display: inline-block;
+      padding: 5px 12px;
+      border-radius: 999px;
+      background: rgba(251, 191, 36, 0.16);
+      color: var(--gold);
+      font-size: 12px;
+      font-weight: 700;
+      letter-spacing: 0.03em;
+      text-transform: uppercase;
+      margin-bottom: 12px;
+    }
+
+    .bundle h2 {
+      margin: 0 0 10px;
+      font-size: clamp(22px, 3vw, 30px);
+    }
+
+    .bundle p {
+      margin: 0 0 16px;
+      color: var(--muted);
+    }
+
+    .check-list {
+      margin: 0;
+      padding: 0;
+      list-style: none;
+      display: grid;
+      gap: 8px;
+      font-size: 14px;
+    }
+
+    .check-list li::before {
+      content: "✓";
+      color: var(--gold);
+      font-weight: 800;
+      margin-right: 8px;
+    }
+
+    .price-panel {
+      background: rgba(7, 11, 20, 0.65);
+      border: 1px solid rgba(251, 191, 36, 0.25);
+      border-radius: 16px;
+      padding: 24px;
+      text-align: center;
+    }
+
+    .old-price {
+      font-size: 16px;
+      color: var(--muted);
+      text-decoration: line-through;
+      margin-bottom: 4px;
+    }
+
+    .price-big {
+      font-size: 42px;
+      font-weight: 800;
+      color: var(--gold);
+      line-height: 1.05;
+      margin-bottom: 6px;
+    }
+
+    .price-note {
+      font-size: 13px;
+      color: var(--muted);
+      margin-bottom: 18px;
+    }
+
+    .section-title {
+      font-size: 26px;
+      margin: 0 0 8px;
+    }
+
+    .section-lead {
+      color: var(--muted);
+      margin: 0 0 24px;
+    }
+
+    .grid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 20px;
+      margin-bottom: 48px;
+    }
+
+    .card {
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      padding: 24px;
+      display: flex;
+      flex-direction: column;
+      gap: 12px;
+      box-shadow: var(--shadow);
+    }
+
+    .book-tag {
+      font-size: 12px;
+      font-weight: 700;
+      color: var(--cyan);
+      text-transform: uppercase;
+      letter-spacing: 0.06em;
+    }
+
+    .card h3 {
+      margin: 0;
+      font-size: 20px;
+      line-height: 1.3;
+    }
+
+    .meta {
+      font-size: 13px;
+      color: var(--muted);
+    }
+
+    .card p {
+      margin: 0;
+      color: #d6e0f5;
+      font-size: 14.5px;
+      flex-grow: 1;
+    }
+
+    .card-footer {
+      padding-top: 14px;
+      border-top: 1px solid rgba(255, 255, 255, 0.08);
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+    }
+
+    .price {
+      font-size: 24px;
+      font-weight: 800;
+      color: var(--text);
+    }
+
+    .donut-box {
+      margin: 0 auto 48px;
+      padding: 26px 28px;
+      border-radius: var(--radius);
+      background: linear-gradient(135deg, rgba(56, 189, 248, 0.09), rgba(167, 139, 250, 0.1));
+      border: 1px solid rgba(167, 139, 250, 0.3);
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 20px;
+      flex-wrap: wrap;
+    }
+
+    .donut-box h3 {
+      margin: 0 0 6px;
+      font-size: 20px;
+    }
+
+    .donut-box p {
+      margin: 0;
+      color: var(--muted);
+      max-width: 660px;
+      font-size: 14.5px;
+    }
+
+    .faq {
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
+      gap: 16px;
+      margin-bottom: 52px;
+    }
+
+    .faq-item {
+      background: rgba(13, 20, 36, 0.72);
+      border: 1px solid rgba(255, 255, 255, 0.08);
+      border-radius: 14px;
+      padding: 18px 20px;
+    }
+
+    .faq-item h4 {
+      margin: 0 0 6px;
+      font-size: 15px;
+      color: var(--cyan);
+    }
+
+    .faq-item p {
+      margin: 0;
+      font-size: 14px;
+      color: var(--muted);
+    }
+
+    footer {
+      border-top: 1px solid rgba(255, 255, 255, 0.08);
+      padding: 28px 0 40px;
+      color: var(--muted);
+      font-size: 13px;
+    }
+
+    .footer-grid {
+      display: flex;
+      justify-content: space-between;
+      gap: 16px;
+      flex-wrap: wrap;
+    }
+
+    .footer-links {
+      display: flex;
+      gap: 16px;
+      flex-wrap: wrap;
+    }
+
+    .footer-links a:hover { color: var(--text); }
+
+    @media (max-width: 900px) {
+      .bundle { grid-template-columns: 1fr; }
+      .grid { grid-template-columns: 1fr; }
+      .faq { grid-template-columns: 1fr; }
+    }
+
+    /* Fiction series additions */
+    .scifi-cover {
       width: 100%;
-      height: 100%;
-      pointer-events: none;
-      z-index: 1;
-      opacity: 0.75;
+      aspect-ratio: 148 / 210;
+      object-fit: cover;
+      border-radius: 12px;
+      border: 1px solid rgba(212, 175, 55, 0.35);
+      margin-bottom: 14px;
+      background: #070D1E;
+      display: block;
     }
-
+    .scifi-bundle-cover {
+      width: 100%;
+      max-width: 260px;
+      aspect-ratio: 1 / 1;
+      object-fit: cover;
+      border-radius: 14px;
+      border: 1px solid rgba(212, 175, 55, 0.45);
+      margin: 0 auto 14px auto;
+      display: block;
+    }
+    .scifi-actions {
+      display: flex;
+      gap: 8px;
+      flex-wrap: wrap;
+      margin-top: 10px;
+    }
+    .scifi-actions .btn {
+      flex: 1 1 110px;
+      text-align: center;
+      padding: 9px 12px;
+      font-size: 13px;
+    }
+    .scifi-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(230px, 1fr));
+      gap: 20px;
+      margin-top: 24px;
+    }
   </style>
-  <!-- Yandex.Metrika counter -->
-  <script type="text/javascript">
-    (function(m,e,t,r,i,k,a){
-        m[i]=m[i]||function(){(m[i].a=m[i].a||[]).push(arguments)};
-        m[i].l=1*new Date();
-        for (var j = 0; j < document.scripts.length; j++) {if (document.scripts[j].src === r) { return; }}
-        k=e.createElement(t),a=e.getElementsByTagName(t)[0],k.async=1,k.src=r,a.parentNode.insertBefore(k,a)
-    })(window, document, 'script', 'https://mc.yandex.ru/metrika/tag.js?id=115129971', 'ym');
-    ym(115129971, 'init', {ssr:true, webvisor:true, clickmap:true, accurateTrackBounce:true, trackLinks:true});
-  </script>
-  <noscript><div><img loading="lazy" decoding="async" src="https://mc.yandex.ru/watch/115129971" style="position:absolute; left:-9999px;" alt="" /></div></noscript>
-  <!-- /Yandex.Metrika counter -->
-  <link rel="alternate" hreflang="ru" href="https://neyro-kosmos.ru/books.html">
-  <link rel="alternate" hreflang="en" href="https://neyro-kosmos.ru/en/books.html">
-  <link rel="alternate" hreflang="x-default" href="https://neyro-kosmos.ru/books.html">
-<link rel="stylesheet" href="live.css">
-<!-- Yandex Autoplacement 20703973 -->
-<script src="https://yandex.ru/ads/system/context.js" async></script>
-<script data-page-id="20703973" src="https://yandex.ru/ads/system/ap-loader.js" async></script>
-
-    <link rel="stylesheet" href="theme-sage.css">
-    <link rel="stylesheet" href="theme-cover.css">
 </head>
-<body class="min-h-screen antialiased">
-  <canvas id="neural3dCanvas" aria-hidden="true"></canvas>
-  <div id="readProgress" class="fixed top-0 left-0 h-1 bg-gradient-to-r from-cyanNeon via-blueElectric to-magentaCyber z-50 transition-all duration-150" style="width:0%"></div>
-  <header class="sticky top-0 z-40 border-b border-cyanNeon/20 bg-space/85 backdrop-blur-md">
-    <div class="max-w-5xl mx-auto px-4 sm:px-6 py-3.5 flex flex-wrap items-center justify-between gap-3">
-      <a href="index.html" class="text-sm font-black text-iceWhite hover:text-cyanNeon transition">← НЕЙРОСЕТИ | Главная</a>
-      <nav class="flex flex-wrap items-center gap-3 sm:gap-4 text-xs font-bold text-slate-300">
-        <a href="articles.html" class="hover:text-cyanNeon transition">Статьи</a>
-        <a href="books.html" class="hover:text-cyanNeon transition">Книги</a>
-        <a href="cases.html" class="hover:text-cyanNeon transition">Кейсы</a>
-        <a href="prompts.html" class="hover:text-cyanNeon transition">Промпты</a>
-        <a href="tools.html" class="hover:text-cyanNeon transition">Карта ИИ</a>
-        <a href="glossary.html" class="hover:text-cyanNeon transition">Словарь</a>
-        <a href="index.html#feedback" class="text-cyanNeon hover:underline">Обратная связь</a>
-        <div class="inline-flex items-center rounded-lg border border-cyanNeon/40 bg-space/80 overflow-hidden text-[11px] font-extrabold"><span class="px-2 py-1 bg-cyanNeon text-space">RU</span><a href="en/books.html" class="px-2 py-1 text-slate-300 hover:text-cyanNeon transition">EN</a></div>
+<body>
+  <header>
+    <div class="container nav">
+      <a class="brand" href="https://neyro-kosmos.ru/">НЕЙРОКОСМОС</a>
+      <nav class="nav-links">
+        <a href="https://neyro-kosmos.ru/">Главная</a>
+        <a href="#catalog">Книги</a>
+        <a href="#bundle">Сборник</a>
+        <a href="#faq">Частые вопросы</a>
+        <a href="https://vk.ru/neyro_kosmos" target="_blank" rel="noopener">ВКонтакте</a>
       </nav>
     </div>
   </header>
-  <main class="max-w-5xl mx-auto px-4 sm:px-6 py-8 sm:py-12 space-y-8">
-    <div class="flex flex-wrap items-center justify-between gap-2 pb-4 text-xs text-slate-400"><nav aria-label="Хлебные крошки"><a href="index.html" class="hover:text-cyanNeon">Главная</a> <span class="text-slate-600">/</span> <span class="text-slate-200">Книги проекта</span></nav></div>
-    <section class="glass-card rounded-3xl p-6 sm:p-8 space-y-6">
-      <div class="space-y-2">
-        <span class="text-xs font-bold uppercase tracking-wider text-cyanNeon">Издания проекта • Автор Алексей Богатырь</span>
-        <h1 class="text-2xl sm:text-4xl font-black text-iceWhite">Книги по нейросетям и проектам с ИИ</h1>
-        <p class="text-sm text-slate-300">Все 4 книги доступны в электронном виде на <strong>Литрес</strong>, по подписке в <strong>MyBook</strong> и в официальном <strong>Магазине ВКонтакте</strong>.</p>
+
+  <main class="container">
+    <section class="hero">
+      <span class="eyebrow">Трилогия «Живой интеллект» · PDF + EPUB</span>
+      <h1>Электронные книги об искусственном интеллекте — без воды и сразу в работу</h1>
+      <p class="subtitle">
+        Три практических руководства Алексея Богатыря: от устройства нейросетей и промптов до генерации визуала, звука, видео и запуска своих проектов с ИИ.
+      </p>
+      <div class="hero-actions">
+        <a class="btn btn-primary" href="#bundle">Забрать все 3 книги за 990 ₽</a>
+        <a class="btn btn-secondary" href="#catalog">Выбрать одну книгу — 490 ₽</a>
       </div>
+    </section>
 
-      <article class="rounded-2xl border border-cyanNeon/45 bg-space/80 p-6 space-y-4">
-        <div class="flex flex-wrap items-center justify-between gap-2">
-          <span class="text-xs font-extrabold uppercase tracking-wider text-cyanNeon">Серия «ИИ для всех» • Хит старта</span>
-          <span class="text-sm font-black px-3 py-1 rounded-full bg-cyanNeon/15 text-cyanNeon">990 ₽</span>
-        </div>
-        <h2 class="text-xl sm:text-2xl font-black text-iceWhite">Книга № 1. Искусственный интеллект: от первых идей до новой эпохи</h2>
-        <p class="text-xs sm:text-sm text-slate-300 leading-relaxed">219 страниц, 19 глав, 20 сравнительных таблиц. Объясняет простым языком, как устроен современный ИИ, как писать сильные промпты, проверять факты и применять нейросети в работе, учёбе и быту.</p>
-        <div class="flex flex-wrap gap-3 pt-1">
-          <a href="https://vk.ru/market/product/iskusstvenny-intellekt-ot-pervykh-idey-do-novoy-epokhi-kniga-1-seria-ii-dlya-vsekh-243820089-14336115" target="_blank" rel="noopener noreferrer" class="neon-btn px-5 py-2.5 rounded-xl text-xs">Купить в ВК (990 ₽)</a>
-          <a href="https://www.litres.ru/75253464/" target="_blank" rel="noopener noreferrer" class="px-4 py-2.5 rounded-xl border border-cyanNeon/40 text-xs font-bold text-iceWhite hover:bg-cyanNeon/15 transition">Читать на Литрес</a>
-          <a href="https://mybook.ru/b/5d2e97c3-6177-43a4-ae60-d9692a77d2f8" target="_blank" rel="noopener noreferrer" class="px-4 py-2.5 rounded-xl border border-magentaCyber/40 text-xs font-bold text-iceWhite hover:bg-magentaCyber/15 transition">Открыть в MyBook</a>
-        </div>
-      </article>
-
-      <div class="space-y-4">
-        <div class="flex flex-wrap items-center justify-between gap-2">
-          <h2 class="text-xl sm:text-2xl font-black text-iceWhite">Трилогия «Живой интеллект»</h2>
-          <span class="text-xs font-extrabold px-3 py-1 rounded-full bg-magentaCyber/20 text-magentaCyber">Комплект 3 в 1 в ВК и на Boosty — 990 ₽</span>
-        </div>
-
-        <div class="grid grid-cols-1 md:grid-cols-3 gap-4">
-          <article class="rounded-2xl border border-slate-700/80 bg-space/75 p-5 flex flex-col justify-between gap-4">
-            <div class="space-y-2">
-              <span class="text-[11px] font-bold text-cyanNeon uppercase">Книга 1 • 47 стр. • 490 ₽</span>
-              <h3 class="font-extrabold text-sm text-iceWhite">Анатомия искусственного интеллекта</h3>
-              <p class="text-xs text-slate-300 leading-relaxed">От первых алгоритмов до битвы современных нейросетей и мастерства работы с текстом и промптами.</p>
-            </div>
-            <div class="flex flex-wrap gap-2 text-[11px] font-bold">
-              <a href="https://boosty.to/neyro_kosmos/posts/70e773f9-7fa9-4d12-be98-7c535563aef9" target="_blank" rel="noopener noreferrer" class="px-3 py-1.5 rounded-lg bg-cyanNeon/20 border border-cyanNeon/50 text-iceWhite hover:bg-cyanNeon/30">Купить на Boosty</a><a href="https://www.litres.ru/75252759/" target="_blank" rel="noopener noreferrer" class="px-3 py-1.5 rounded-lg border border-cyanNeon/40 text-iceWhite hover:bg-cyanNeon/15">Литрес</a>
-              <a href="https://mybook.ru/b/5f1fd98a-4039-4ffc-98c5-b5a076af3c54" target="_blank" rel="noopener noreferrer" class="px-3 py-1.5 rounded-lg border border-magentaCyber/40 text-iceWhite hover:bg-magentaCyber/15">MyBook</a>
-              <a href="https://vk.ru/market-243820089?screen=group" target="_blank" rel="noopener noreferrer" class="px-3 py-1.5 rounded-lg border border-slate-700 text-slate-300 hover:border-cyanNeon">ВК</a>
-            </div>
-          </article>
-
-          <article class="rounded-2xl border border-slate-700/80 bg-space/75 p-5 flex flex-col justify-between gap-4">
-            <div class="space-y-2">
-              <span class="text-[11px] font-bold text-magentaCyber uppercase">Книга 2 • 31 стр. • 490 ₽</span>
-              <h3 class="font-extrabold text-sm text-iceWhite">Визуал, звук и движение</h3>
-              <p class="text-xs text-slate-300 leading-relaxed">Полное руководство по мультимедийному ИИ: графика, музыка, голос и видео для блогов и проектов.</p>
-            </div>
-            <div class="flex flex-wrap gap-2 text-[11px] font-bold">
-              <a href="https://boosty.to/neyro_kosmos/posts/d5b5b920-6432-4eac-997f-42cbe7458102" target="_blank" rel="noopener noreferrer" class="px-3 py-1.5 rounded-lg bg-cyanNeon/20 border border-cyanNeon/50 text-iceWhite hover:bg-cyanNeon/30">Купить на Boosty</a><a href="https://www.litres.ru/75253429/" target="_blank" rel="noopener noreferrer" class="px-3 py-1.5 rounded-lg border border-cyanNeon/40 text-iceWhite hover:bg-cyanNeon/15">Литрес</a>
-              <a href="https://mybook.ru/b/20965e00-b850-419e-9c02-7aee29b7360f" target="_blank" rel="noopener noreferrer" class="px-3 py-1.5 rounded-lg border border-magentaCyber/40 text-iceWhite hover:bg-magentaCyber/15">MyBook</a>
-              <a href="https://vk.ru/market-243820089?screen=group" target="_blank" rel="noopener noreferrer" class="px-3 py-1.5 rounded-lg border border-slate-700 text-slate-300 hover:border-cyanNeon">ВК</a>
-            </div>
-          </article>
-
-          <article class="rounded-2xl border border-slate-700/80 bg-space/75 p-5 flex flex-col justify-between gap-4">
-            <div class="space-y-2">
-              <span class="text-[11px] font-bold text-cyanNeon uppercase">Книга 3 • 27 стр. • 490 ₽</span>
-              <h3 class="font-extrabold text-sm text-iceWhite">Проекты на ИИ от А до Я</h3>
-              <p class="text-xs text-slate-300 leading-relaxed">Сайты и медиасообщества с нуля: как собрать контент-систему и запустить свой проект с помощью ИИ.</p>
-            </div>
-            <div class="flex flex-wrap gap-2 text-[11px] font-bold">
-              <a href="https://boosty.to/neyro_kosmos/posts/2e149304-d6d2-4421-ae47-59d472a973ab" target="_blank" rel="noopener noreferrer" class="px-3 py-1.5 rounded-lg bg-cyanNeon/20 border border-cyanNeon/50 text-iceWhite hover:bg-cyanNeon/30">Купить на Boosty</a><a href="https://www.litres.ru/75253449/" target="_blank" rel="noopener noreferrer" class="px-3 py-1.5 rounded-lg border border-cyanNeon/40 text-iceWhite hover:bg-cyanNeon/15">Литрес</a>
-              <a href="https://mybook.ru/b/f5aa3bf6-1b61-41e0-acd2-7c7ae7514ed0" target="_blank" rel="noopener noreferrer" class="px-3 py-1.5 rounded-lg border border-magentaCyber/40 text-iceWhite hover:bg-magentaCyber/15">MyBook</a>
-              <a href="https://vk.ru/market-243820089?screen=group" target="_blank" rel="noopener noreferrer" class="px-3 py-1.5 rounded-lg border border-slate-700 text-slate-300 hover:border-cyanNeon">ВК</a>
-            </div>
-          </article>
-        </div>
-
-        <div class="flex flex-wrap gap-3 pt-1">
-          <a href="https://boosty.to/neyro_kosmos/posts/c5aeb659-8ed9-4f88-9518-e0a5c151cf0d" target="_blank" rel="noopener noreferrer" class="neon-btn px-5 py-2.5 rounded-xl text-xs">Купить трилогию на Boosty (990 ₽)</a><a href="https://vk.ru/market-243820089?screen=group" target="_blank" rel="noopener noreferrer" class="px-4 py-2.5 rounded-xl border border-cyanNeon/40 text-xs font-bold text-iceWhite hover:bg-cyanNeon/15 transition">Открыть все книги в Маркете ВК</a>
-          <a href="cases.html" class="px-4 py-2.5 rounded-xl border border-slate-600 text-xs font-bold text-iceWhite hover:border-cyanNeon transition">Посмотреть реальные кейсы →</a>
+    <section id="bundle" class="bundle">
+      <div>
+        <span class="badge-gold">Выгода 33% · Полная трилогия</span>
+        <h2>Сборник «Живой интеллект» — все 3 книги одним комплектом</h2>
+        <p>
+          105 страниц структурированной практики, иллюстрации и бонусные наборы промптов. Файлы открываются на телефоне, планшете, компьютере и читалке.
+        </p>
+        <ul class="check-list">
+          <li>Книга 1: «Анатомия искусственного интеллекта» (47 стр.)</li>
+          <li>Книга 2: «Визуал, звук и движение» (31 стр.)</li>
+          <li>Книга 3: «Проекты на ИИ от А до Я» (27 стр.)</li>
+          <li>Моментальная выдача PDF и EPUB сразу после оплаты</li>
+        </ul>
+      </div>
+      <div class="price-panel">
+        <div class="old-price">1 470 ₽ по отдельности</div>
+        <div class="price-big">990 ₽</div>
+        <div class="price-note">Разовая оплата · Доступ навсегда</div>
+        <a class="btn btn-primary" style="width:100%;" href="https://boosty.to/neyro_kosmos/posts/c5aeb659-8ed9-4f88-9518-e0a5c151cf0d" target="_blank" rel="noopener">
+          Купить сборник на Boosty
+        </a>
+        <div style="margin-top:10px; font-size:12px; color:var(--muted);">
+          Оплата картой РФ / СБП · Файл приходит сразу в посте
         </div>
       </div>
     </section>
 
-    <section class="glass-card rounded-3xl p-6 sm:p-8 space-y-5">
-      <div class="space-y-2">
-        <span class="inline-block px-3 py-1 rounded-full border border-cyanNeon/40 bg-cyanNeon/10 text-[11px] font-extrabold text-cyanNeon">Новинки и справочники • 2026</span>
-        <h2 class="text-xl sm:text-2xl font-black text-iceWhite">Практические руководства, бизнес-книги и аудио</h2>
-        <p class="text-sm text-slate-300 leading-relaxed">Новые книги проекта — часть уже на модерации Литрес, часть готовится к выходу.</p>
+    <section id="catalog">
+      <h2 class="section-title">Книги по отдельности</h2>
+      <p class="section-lead">Каждая книга самодостаточна — можно начать с той задачи, которая нужна прямо сейчас.</p>
+
+      <div class="grid">
+        <article class="card">
+          <div class="book-tag">Книга 1 · 47 стр. PDF</div>
+          <h3>Анатомия искусственного интеллекта</h3>
+          <div class="meta">От первых алгоритмов до битвы нейросетей и мастерства текста</div>
+          <p>
+            Как устроены современные языковые модели простым языком, почему они ошибаются и как формулировать промпты, чтобы получать точные ответы для работы, обучения и контента.
+          </p>
+          <div class="card-footer">
+            <span class="price">490 ₽</span>
+            <a class="btn btn-secondary" href="https://boosty.to/neyro_kosmos/posts/70e773f9-7fa9-4d12-be98-7c535563aef9" target="_blank" rel="noopener">Купить</a>
+          </div>
+        </article>
+
+        <article class="card">
+          <div class="book-tag">Книга 2 · 31 стр. PDF</div>
+          <h3>Визуал, звук и движение</h3>
+          <div class="meta">Полное руководство по мультимедийному ИИ</div>
+          <p>
+            Практический разбор генерации изображений, обложек, музыки, озвучки и видео с помощью нейросетей. Понятные сценарии, примеры запросов и разбор типовых ошибок новичков.
+          </p>
+          <div class="card-footer">
+            <span class="price">490 ₽</span>
+            <a class="btn btn-secondary" href="https://boosty.to/neyro_kosmos/posts/d5b5b920-6432-4eac-997f-42cbe7458102" target="_blank" rel="noopener">Купить</a>
+          </div>
+        </article>
+
+        <article class="card">
+          <div class="book-tag">Книга 3 · 27 стр. PDF</div>
+          <h3>Проекты на ИИ от А до Я</h3>
+          <div class="meta">Сайты и медиасообщества с нуля</div>
+          <p>
+            Пошаговый маршрут, как собрать свой сайт, контент-план и сеть каналов с помощью ИИ: от идеи и визуального стиля до автоматизации публикаций и первых продаж.
+          </p>
+          <div class="card-footer">
+            <span class="price">490 ₽</span>
+            <a class="btn btn-secondary" href="https://boosty.to/neyro_kosmos/posts/2e149304-d6d2-4421-ae47-59d472a973ab" target="_blank" rel="noopener">Купить</a>
+          </div>
+        </article>
+      </div>
+    </section>
+
+
+    <section id="neyrokosmos-fiction" style="margin-top:64px;">
+      <span class="eyebrow">Художественная фантастика · A5 · PDF, EPUB, DOCX, DOC</span>
+      <h2 class="section-title" style="margin-top:10px;">Вселенная «НЕЙРОКОСМОС»</h2>
+      <p class="section-lead">
+        Коллекционное издание в единых тёмно-синих и золотых обложках. Вычитанный текст, точное оглавление и четыре формата в каждой книге.
+      </p>
+
+      <div class="bundle" style="margin-top:24px;">
+        <div>
+          <span class="badge-gold">Выгода 180 ₽ · Полная трилогия 3 в 1</span>
+          <h2>Полная трилогия «НЕЙРОКОСМОС» — книги 1, 2 и 3</h2>
+          <p>
+            171 страница формата A5 в одном комплекте: от первого контакта с дыханием вселенной до третьей двери. Разовая оплата без подписок — файлы остаются у вас навсегда.
+          </p>
+          <ul class="check-list">
+            <li>Книга 1: «НЕЙРОКОСМОС» (60 стр. A5)</li>
+            <li>Книга 2: «Вторая дверь» (64 стр. A5)</li>
+            <li>Книга 3: «Третья дверь» — финал трилогии (47 стр. A5)</li>
+            <li>4 формата для всех устройств: PDF, EPUB, DOCX и DOC</li>
+          </ul>
+        </div>
+        <div class="price-panel">
+          <img class="scifi-bundle-cover" src="neyrokosmos_trilogiya_3v1_cover.jpg" alt="Полная трилогия НЕЙРОКОСМОС 3 в 1" loading="lazy" />
+          <div class="old-price">1 170 ₽ по отдельности</div>
+          <div class="price-big">990 ₽</div>
+          <div class="price-note">Разовая оплата · Доступ навсегда</div>
+          <a class="btn btn-primary" style="width:100%;" href="https://boosty.to/neyro_kosmos/posts/40f9cad7-b36f-49ad-ac7a-9baf4a6615a6" target="_blank" rel="noopener">
+            Купить на Boosty
+          </a>
+          <a class="btn btn-secondary" style="width:100%; margin-top:8px;" href="https://vk.ru/market/product/polnaya-trilogia-nejrokosmos-3-knigi-v-1-a5-4-formata-243820089-14360771" target="_blank" rel="noopener">
+            Купить ВКонтакте
+          </a>
+        </div>
       </div>
 
-      <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-4">
-        <article class="rounded-2xl border border-slate-700/80 bg-space/75 p-5 flex flex-col justify-between gap-4">
-          <div class="space-y-2">
-            <span class="text-[11px] font-bold text-cyanNeon">Том 1 • 44 стр. • 12+ • 490 ₽</span>
-            <h3 class="font-extrabold text-sm text-iceWhite">Искусственный интеллект: практический справочник. Том 1</h3>
-            <p class="text-xs text-slate-300 leading-relaxed">База, промпты, контент, дизайн и сайты-хабы. 10 глав в двух треках: «Старт» и «Профи».</p>
+      <div class="scifi-grid">
+        <article class="card">
+          <img class="scifi-cover" src="neyrokosmos_nachalo_cover.jpg" alt="НЕЙРОКОСМОС. Начало" loading="lazy" />
+          <div class="book-tag">0 · Роман-приквел · 33 стр. A5</div>
+          <h3>НЕЙРОКОСМОС. Начало</h3>
+          <div class="meta">Девятьсот миллионов лет до 2051 года</div>
+          <p>
+            История того, как строилась Библиотека снов и почему инженер Штиль стёр все имена — включая своё — чтобы сторожить вечность до прихода людей.
+          </p>
+          <div class="card-footer" style="display:block;">
+            <span class="price">390 ₽</span>
+            <div class="scifi-actions">
+              <a class="btn btn-primary" href="https://boosty.to/neyro_kosmos/posts/298660e5-0086-42a0-9f63-00e2cfff2483" target="_blank" rel="noopener">Boosty</a>
+              <a class="btn btn-secondary" href="https://vk.ru/market/product/nejrokosmos-nachalo-roman-prikvel-a5-4-formata-243820089-14361393" target="_blank" rel="noopener">ВК</a>
+            </div>
           </div>
-          <span class="inline-flex w-fit px-3 py-1.5 rounded-lg border border-cyanNeon/40 text-[11px] font-bold text-cyanNeon">На модерации Литрес</span>
         </article>
 
-        <article class="rounded-2xl border border-slate-700/80 bg-space/75 p-5 flex flex-col justify-between gap-4">
-          <div class="space-y-2">
-            <span class="text-[11px] font-bold text-cyanNeon">Том 2 • 35 стр. • 12+ • 490 ₽</span>
-            <h3 class="font-extrabold text-sm text-iceWhite">Искусственный интеллект: практический справочник. Том 2</h3>
-            <p class="text-xs text-slate-300 leading-relaxed">Автоматизация n8n, ИИ-агенты, локальные модели, RAG, безопасность и подготовка книг (главы 11–18).</p>
+        <article class="card">
+          <img class="scifi-cover" src="neyrokosmos_kniga1_cover.jpg" alt="НЕЙРОКОСМОС — книга 1" loading="lazy" />
+          <div class="book-tag">1 · Книга первая · 60 стр. A5</div>
+          <h3>НЕЙРОКОСМОС</h3>
+          <div class="meta">Начало трилогии</div>
+          <p>
+            Первый научно-фантастический роман серии. Коллекционное оформление A5, вычитанный текст и 4 удобных формата для чтения на любом экране.
+          </p>
+          <div class="card-footer" style="display:block;">
+            <span class="price">390 ₽</span>
+            <div class="scifi-actions">
+              <a class="btn btn-primary" href="https://boosty.to/neyro_kosmos/posts/93fef488-3bc9-4e2a-b3d9-077e5ad9271a" target="_blank" rel="noopener">Boosty</a>
+              <a class="btn btn-secondary" href="https://vk.ru/market/product/nejrokosmos-kniga-1-roman-a5-4-formata-243820089-14360728" target="_blank" rel="noopener">ВК</a>
+            </div>
           </div>
-          <span class="inline-flex w-fit px-3 py-1.5 rounded-lg border border-cyanNeon/40 text-[11px] font-bold text-cyanNeon">На модерации Литрес</span>
         </article>
 
-        <article class="rounded-2xl border border-slate-700/80 bg-space/75 p-5 flex flex-col justify-between gap-4">
-          <div class="space-y-2">
-            <span class="text-[11px] font-bold text-magentaCyber">Бизнес • 50 стр. • 12+ • 690 ₽</span>
-            <h3 class="font-extrabold text-sm text-iceWhite">Бизнес на маркетплейсах с искусственным интеллектом</h3>
-            <p class="text-xs text-slate-300 leading-relaxed">Ниши, карточки, ТЗ на инфографику, ответы на отзывы, юнит-экономика, реклама и масштабирование.</p>
+        <article class="card">
+          <img class="scifi-cover" src="neyrokosmos_kniga2_cover.jpg" alt="НЕЙРОКОСМОС. Вторая дверь" loading="lazy" />
+          <div class="book-tag">2 · Книга вторая · 64 стр. A5</div>
+          <h3>Вторая дверь</h3>
+          <div class="meta">Продолжение трилогии · 2051 год</div>
+          <p>
+            Вторая глава истории: события 2051 года, раскрывающие устройство двери и цену вопроса, который человечество задало тишине.
+          </p>
+          <div class="card-footer" style="display:block;">
+            <span class="price">390 ₽</span>
+            <div class="scifi-actions">
+              <a class="btn btn-primary" href="https://boosty.to/neyro_kosmos/posts/d2b3e945-e371-41a7-8a2b-55fb857dd528" target="_blank" rel="noopener">Boosty</a>
+              <a class="btn btn-secondary" href="https://vk.ru/market/product/nejrokosmos-vtoraya-dver-kniga-2-roman-a5-4-formata-243820089-14360729" target="_blank" rel="noopener">ВК</a>
+            </div>
           </div>
-          <span class="inline-flex w-fit px-3 py-1.5 rounded-lg border border-magentaCyber/40 text-[11px] font-bold text-magentaCyber">На модерации Литрес</span>
         </article>
 
-        <article class="rounded-2xl border border-slate-700/80 bg-space/75 p-5 flex flex-col justify-between gap-4">
-          <div class="space-y-2">
-            <span class="text-[11px] font-bold text-magentaCyber">Спринт • 20 стр. • 12+ • 499 ₽</span>
-            <h3 class="font-extrabold text-sm text-iceWhite">500 000 ₽ за 14 дней с искусственным интеллектом</h3>
-            <p class="text-xs text-slate-300 leading-relaxed">Честная математика чеков, таблицы планирования и скрипты продаж системных ИИ-услуг для малого бизнеса.</p>
+        <article class="card">
+          <img class="scifi-cover" src="neyrokosmos_kniga3_cover.jpg" alt="НЕЙРОКОСМОС. Третья дверь" loading="lazy" />
+          <div class="book-tag">3 · Книга третья · 47 стр. A5</div>
+          <h3>Третья дверь</h3>
+          <div class="meta">Финал трилогии</div>
+          <p>
+            Завершение основной трилогии «НЕЙРОКОСМОС». Единое оформление A5, PDF, EPUB, DOCX и DOC в комплекте.
+          </p>
+          <div class="card-footer" style="display:block;">
+            <span class="price">390 ₽</span>
+            <div class="scifi-actions">
+              <a class="btn btn-primary" href="https://boosty.to/neyro_kosmos/posts/04923926-fe19-4a81-ab24-e2bd0d2fd28d" target="_blank" rel="noopener">Boosty</a>
+              <a class="btn btn-secondary" href="https://vk.ru/market/product/nejrokosmos-tretya-dver-kniga-3-final-trilogii-a5-4-formata-243820089-14360730" target="_blank" rel="noopener">ВК</a>
+            </div>
           </div>
-          <span class="inline-flex w-fit px-3 py-1.5 rounded-lg border border-magentaCyber/40 text-[11px] font-bold text-magentaCyber">На модерации Литрес</span>
         </article>
 
-        <article class="rounded-2xl border border-cyanNeon/40 bg-space/75 p-5 flex flex-col justify-between gap-4">
-          <div class="space-y-2">
-            <span class="text-[11px] font-bold text-cyanNeon">Флагман • 77 стр. • 12+ • 990 ₽</span>
-            <h3 class="font-extrabold text-sm text-iceWhite">Большой справочник по ИИ для разработчиков</h3>
-            <p class="text-xs text-slate-300 leading-relaxed">Python, FastAPI, PostgreSQL/pgvector, TypeScript (Zod), локальная Ollama, n8n и Docker Compose.</p>
+        <article class="card">
+          <img class="scifi-cover" src="neyrokosmos_spinoff_tihiy_gorod_cover.jpg" alt="НЕЙРОКОСМОС. Тихий город" loading="lazy" />
+          <div class="book-tag">Спин-офф · Повесть · 45 стр. A5</div>
+          <h3>Тихий город</h3>
+          <div class="meta">Самостоятельная история во вселенной</div>
+          <p>
+            Отдельная повесть во вселенной «НЕЙРОКОСМОС». Читается независимо от основной трилогии. 4 формата в комплекте.
+          </p>
+          <div class="card-footer" style="display:block;">
+            <span class="price">390 ₽</span>
+            <div class="scifi-actions">
+              <a class="btn btn-primary" href="https://boosty.to/neyro_kosmos/posts/1e0aa264-b680-4111-a237-b374500e6041" target="_blank" rel="noopener">Boosty</a>
+              <a class="btn btn-secondary" href="https://vk.ru/market/product/nejrokosmos-tikhiy-gorod-spin-off-povest-a5-4-formata-243820089-14360732" target="_blank" rel="noopener">ВК</a>
+            </div>
           </div>
-          <a href="https://boosty.to/neyro_kosmos/posts/bb0334b2-7f7e-4fe6-a85f-70cd10d6db30" target="_blank" rel="noopener noreferrer" class="inline-flex w-fit px-3 py-1.5 rounded-lg bg-cyanNeon/20 border border-cyanNeon/50 text-[11px] font-bold text-iceWhite hover:bg-cyanNeon/30 transition">Купить на Boosty</a>
         </article>
+      </div>
+    </section>
 
-        <article class="rounded-2xl border border-slate-700/80 bg-space/75 p-5 flex flex-col justify-between gap-4">
-          <div class="space-y-2">
-            <span class="text-[11px] font-bold text-cyanNeon">Рассказ + Аудио • 0+ • Бесплатно</span>
-            <h3 class="font-extrabold text-sm text-iceWhite">Второй пилот для сайта</h3>
-            <p class="text-xs text-slate-300 leading-relaxed">Ночная история о создании первого сайта с нейросетью. Доступен текстовый и готовый аудиовариант (6 мин 41 сек).</p>
-          </div>
-          <span class="inline-flex w-fit px-3 py-1.5 rounded-lg border border-magentaCyber/40 text-[11px] font-bold text-magentaCyber">Скоро на Литрес</span>
-        </article>
+    <section class="donut-box">
+      <div>
+        <h3>Предпочитаете подписку внутри ВКонтакте?</h3>
+        <p>
+          В сообществе «НЕЙРОСЕТИ | Сайты и проекты с ИИ для новичков» работает VK Донат — можно оформить доступ к закрытым материалам, обновлениям и библиотеке прямо в ВК.
+        </p>
+      </div>
+      <a class="btn btn-ghost" href="https://vk.ru/neyro_kosmos" target="_blank" rel="noopener">
+        Перейти в VK Донат →
+      </a>
+    </section>
+
+    <section id="faq">
+      <h2 class="section-title">Частые вопросы</h2>
+      <div class="faq">
+        <div class="faq-item">
+          <h4>Как я получу книгу после оплаты?</h4>
+          <p>Кнопка оплаты ведёт на отдельный закрытый пост на Boosty. Сразу после разовой оплаты откроются ссылки на скачивание PDF и EPUB.</p>
+        </div>
+        <div class="faq-item">
+          <h4>Нужно ли оформлять подписку?</h4>
+          <p>Нет. Покупка книги или сборника на Boosty — это разовый платёж. Повторных списаний не будет, файлы остаются у вас навсегда.</p>
+        </div>
+        <div class="faq-item">
+          <h4>В каких форматах приходят файлы?</h4>
+          <p>Основной формат — красиво свёрстанный PDF для компьютера, планшета и печати (при необходимости добавим DOCX/EPUB в тот же пост).</p>
+        </div>
+        <div class="faq-item">
+          <h4>Куда писать, если возникнет вопрос?</h4>
+          <p>Напишите на почту alekseybogatyr211200@gmail.com или в сообщения сообщества ВКонтакте vk.ru/neyro_kosmos.</p>
+        </div>
       </div>
     </section>
   </main>
-  <section class="max-w-5xl mx-auto px-4 sm:px-6 pb-8">
-    <div class="glass-card rounded-3xl p-5 sm:p-6 flex flex-wrap items-center justify-between gap-4">
-      <div class="space-y-1">
-        <span class="text-[11px] font-bold uppercase tracking-wider text-cyanNeon">Читайте нас там, где удобно</span>
-        <p class="text-xs sm:text-sm text-slate-300">Новые гайды, разборы и анонсы книг выходят на всех площадках проекта.</p>
-      </div>
-      <div class="flex flex-wrap gap-2.5 text-xs font-bold">
-        <a href="https://vk.ru/neyro_kosmos" target="_blank" rel="noopener noreferrer" class="px-3.5 py-2 rounded-xl border border-cyanNeon/40 bg-space/80 hover:bg-cyanNeon/15 text-iceWhite transition">ВКонтакте</a>
-        <a href="https://dzen.ru/neyro_kosmos" target="_blank" rel="noopener noreferrer" class="px-3.5 py-2 rounded-xl border border-cyanNeon/40 bg-space/80 hover:bg-cyanNeon/15 text-iceWhite transition">Дзен</a>
-        <a href="https://t.me/neyro_kosmos" target="_blank" rel="noopener noreferrer" class="px-3.5 py-2 rounded-xl border border-cyanNeon/40 bg-space/80 hover:bg-cyanNeon/15 text-iceWhite transition">Telegram</a>
-        <a href="https://max.ru/channel_neyro_kosmos" target="_blank" rel="noopener noreferrer" class="px-3.5 py-2 rounded-xl border border-magentaCyber/40 bg-space/80 hover:bg-magentaCyber/15 text-iceWhite transition">MAX</a>
-      </div>
-    </div>
-  </section>
-  <footer class="border-t border-slate-800 bg-space/90 py-6">
-    <div class="max-w-5xl mx-auto px-4 sm:px-6 flex flex-col sm:flex-row items-center justify-between gap-3 text-xs text-slate-400">
-      <span>© 2026 НЕЙРОСЕТИ | Сайты и проекты с ИИ для новичков • Алексей Богатырь</span>
-      <div class="flex flex-wrap items-center gap-4">
-        <a href="articles.html" class="hover:text-cyanNeon transition">Статьи</a>
-        <a href="books.html" class="hover:text-cyanNeon transition">Книги</a>
-        <a href="prompts.html" class="hover:text-cyanNeon transition">Промпты</a>
-        <a href="rss.xml" class="hover:text-cyanNeon transition">RSS</a>
-        <a href="index.html#feedback" class="text-cyanNeon hover:underline">Обратная связь</a>
+
+  <footer>
+    <div class="container footer-grid">
+      <div>© 2026 НЕЙРОКОСМОС · Алексей Богатырь (самозанятый, плательщик НПД)</div>
+      <div class="footer-links">
+        <a href="mailto:alekseybogatyr211200@gmail.com">alekseybogatyr211200@gmail.com</a>
+        <a href="https://vk.ru/neyro_kosmos" target="_blank" rel="noopener">ВКонтакте</a>
+        <a href="https://t.me/neyro_kosmos" target="_blank" rel="noopener">Telegram</a>
+        <a href="https://dzen.ru/neyro_kosmos" target="_blank" rel="noopener">Дзен</a>
       </div>
     </div>
   </footer>
-  <button id="backToTopBtn" type="button" aria-label="Наверх" class="fixed bottom-5 right-5 z-40 hidden w-11 h-11 rounded-full bg-space/90 border border-cyanNeon/50 text-cyanNeon hover:bg-cyanNeon hover:text-space font-black shadow-lg transition cursor-pointer">↑</button>
-  <script>
-    (function () {
-      var bar = document.getElementById('readProgress');
-      var topBtn = document.getElementById('backToTopBtn');
-      window.addEventListener('scroll', function () {
-        var h = document.documentElement;
-        var st = h.scrollTop || document.body.scrollTop;
-        var sh = h.scrollHeight - h.clientHeight;
-        if (bar && sh > 0) bar.style.width = Math.min(100, (st / sh) * 100) + '%';
-        if (topBtn) {
-          if (st > 320) topBtn.classList.remove('hidden');
-          else topBtn.classList.add('hidden');
-        }
-      });
-      if (topBtn) topBtn.addEventListener('click', function () { window.scrollTo({ top: 0, behavior: 'smooth' }); });
-    })();
-  </script>
-
-  <script>
-    (function () {
-      if (window.matchMedia('(pointer: fine)').matches) {
-        document.querySelectorAll('.glass-card').forEach(function (card) {
-          if (card.querySelector('form') || card.offsetHeight > 520) return;
-          card.addEventListener('mousemove', function (e) {
-            var r = card.getBoundingClientRect();
-            var x = e.clientX - r.left;
-            var y = e.clientY - r.top;
-            card.style.setProperty('--mx', x + 'px');
-            card.style.setProperty('--my', y + 'px');
-            var rx = ((y / r.height) - 0.5) * -7;
-            var ry = ((x / r.width) - 0.5) * 7;
-            card.style.transform = 'perspective(1000px) rotateX(' + rx.toFixed(2) + 'deg) rotateY(' + ry.toFixed(2) + 'deg) translateY(-4px)';
-          });
-          card.addEventListener('mouseleave', function () {
-            card.style.transform = '';
-          });
-        });
-      }
-
-      var canvas = document.getElementById('neural3dCanvas');
-      if (!canvas || !canvas.getContext) return;
-      var ctx = canvas.getContext('2d');
-      var w, h, dpr;
-      var mouseX = 0, mouseY = 0;
-
-      function resize() {
-        dpr = Math.min(window.devicePixelRatio || 1, 2);
-        w = window.innerWidth;
-        h = window.innerHeight;
-        canvas.width = w * dpr;
-        canvas.height = h * dpr;
-        ctx.setTransform(dpr, 0, 0, dpr, 0, 0);
-      }
-      resize();
-      window.addEventListener('resize', resize);
-      window.addEventListener('mousemove', function (e) {
-        mouseX = (e.clientX / w - 0.5) * 0.6;
-        mouseY = (e.clientY / h - 0.5) * 0.6;
-      });
-
-      var nodes = [];
-      var count = 48;
-      for (var i = 0; i < count; i++) {
-        var phi = Math.acos(1 - 2 * (i + 0.5) / count);
-        var theta = Math.PI * (1 + Math.sqrt(5)) * i;
-        nodes.push({
-          x: Math.cos(theta) * Math.sin(phi),
-          y: Math.sin(theta) * Math.sin(phi),
-          z: Math.cos(phi),
-          c: i % 2 === 0 ? '0, 229, 255' : '217, 70, 239'
-        });
-      }
-
-      var angleY = 0, angleX = 0.2;
-      function frame() {
-        ctx.clearRect(0, 0, w, h);
-        angleY += 0.0022 + mouseX * 0.008;
-        angleX += (mouseY * 0.4 - angleX) * 0.02;
-
-        var cx = w * 0.78;
-        var cy = h * 0.34;
-        var radius = Math.min(w, h) * 0.28;
-        if (w < 768) { cx = w * 0.5; cy = h * 0.25; radius = w * 0.36; }
-
-        var cosY = Math.cos(angleY), sinY = Math.sin(angleY);
-        var cosX = Math.cos(angleX), sinX = Math.sin(angleX);
-
-        var proj = nodes.map(function (n) {
-          var x1 = n.x * cosY - n.z * sinY;
-          var z1 = n.z * cosY + n.x * sinY;
-          var y2 = n.y * cosX - z1 * sinX;
-          var z2 = z1 * cosX + n.y * sinX;
-          var scale = 2.4 / (2.4 - z2);
-          return {
-            px: cx + x1 * radius * scale,
-            py: cy + y2 * radius * scale,
-            z: z2,
-            scale: scale,
-            c: n.c
-          };
-        });
-
-        for (var i = 0; i < proj.length; i++) {
-          for (var j = i + 1; j < proj.length; j++) {
-            var dx = proj[i].px - proj[j].px;
-            var dy = proj[i].py - proj[j].py;
-            var dist = Math.sqrt(dx * dx + dy * dy);
-            if (dist < radius * 0.62) {
-              var alpha = (1 - dist / (radius * 0.62)) * 0.22;
-              ctx.strokeStyle = 'rgba(0, 229, 255, ' + alpha.toFixed(3) + ')';
-              ctx.lineWidth = 1;
-              ctx.beginPath();
-              ctx.moveTo(proj[i].px, proj[i].py);
-              ctx.lineTo(proj[j].px, proj[j].py);
-              ctx.stroke();
-            }
-          }
-        }
-
-        proj.forEach(function (p) {
-          var a = Math.max(0.15, (p.z + 1.2) / 2.2) * 0.75;
-          ctx.fillStyle = 'rgba(' + p.c + ', ' + a.toFixed(3) + ')';
-          ctx.beginPath();
-          ctx.arc(p.px, p.py, 2.2 * p.scale, 0, Math.PI * 2);
-          ctx.fill();
-        });
-
-        requestAnimationFrame(frame);
-      }
-      requestAnimationFrame(frame);
-    })();
-  </script>
-
-<script src="notice.js" defer></script>
 </body>
 </html>

@@ -1,0 +1,48 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="robots" content="noindex,nofollow">
+  <title>Загрузка материалов — НЕЙРОКОСМОС</title>
+</head>
+<body style="font-family:system-ui,-apple-system,sans-serif;background:#0b1220;color:#e2e8f0;display:flex;align-items:center;justify-content:center;min-height:100vh;margin:0;padding:24px;text-align:center;">
+  <div style="max-width:460px;">
+    <h1 id="title" style="font-size:20px;margin:0 0 12px;">Открываем материалы вашей покупки…</h1>
+    <p id="desc" style="font-size:14px;color:#94a3b8;margin:0 0 20px;">Секунду, перенаправляем на файлы книги.</p>
+    <a id="btn" href="#" style="display:none;background:#38bdf8;color:#0b1220;font-weight:600;text-decoration:none;padding:12px 22px;border-radius:10px;">Открыть материалы</a>
+  </div>
+  <script>
+    (async function () {
+      const params = new URLSearchParams(window.location.search);
+      const raw = (params.get('s') || window.location.hash.replace(/^#/, '') || '').trim().toLowerCase();
+      const slug = raw.replace(/[^a-z0-9-]/g, '');
+      const titleEl = document.getElementById('title');
+      const descEl = document.getElementById('desc');
+      const btnEl = document.getElementById('btn');
+      if (!slug) {
+        titleEl.textContent = 'Ссылка неполная';
+        descEl.textContent = 'Проверьте адрес из заказа или напишите в чат заказа на Яндекс Маркете.';
+        return;
+      }
+      try {
+        const res = await fetch('./redirects.json', { cache: 'no-store' });
+        const map = await res.json();
+        const target = map[slug];
+        if (!target || !/^https:\/\//i.test(target)) {
+          titleEl.textContent = 'Материал не найден';
+          descEl.textContent = 'Проверьте ссылку из заказа или напишите в чат заказа на Яндекс Маркете.';
+          return;
+        }
+        btnEl.href = target;
+        btnEl.style.display = 'inline-block';
+        descEl.textContent = 'Если переход не произошёл автоматически, нажмите кнопку ниже:';
+        window.location.replace(target);
+      } catch (e) {
+        titleEl.textContent = 'Не удалось открыть ссылку';
+        descEl.textContent = 'Обновите страницу или напишите в чат заказа на Яндекс Маркете.';
+      }
+    })();
+  </script>
+</body>
+</html>

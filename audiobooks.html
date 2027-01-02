@@ -1,107 +1,722 @@
 <!DOCTYPE html>
-<html lang="ru" class="scroll-smooth">
+<html lang="ru">
 <head>
-<meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Аудиокниги об искусственном интеллекте — НЕЙРОСЕТИ</title>
-<meta name="description" content="Аудиокниги Алексея Богатыря об искусственном интеллекте для новичков: слушайте на Литрес или выбирайте издания в магазине книг ВКонтакте.">
-<meta name="robots" content="index, follow">
-<link rel="canonical" href="https://neyro-kosmos.ru/audiobooks.html">
-<meta property="og:title" content="Аудиокниги об искусственном интеллекте — НЕЙРОСЕТИ">
-<meta property="og:description" content="Книги Алексея Богатыря об ИИ: Литрес и магазин книг ВКонтакте.">
-<meta property="og:type" content="website">
-<meta property="og:url" content="https://neyro-kosmos.ru/audiobooks.html">
-<meta property="og:locale" content="ru_RU">
-<meta property="og:image" content="https://neyro-kosmos.ru/cover.jpg">
-<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"ItemList","itemListElement":[{"@type":"ListItem","position":1,"item":{"@type":"Audiobook","name":"Искусственный интеллект: от первых идей до новой эпохи","author":{"@type":"Person","name":"Алексей Богатырь"}}},{"@type":"ListItem","position":2,"item":{"@type":"Audiobook","name":"Анатомия искусственного интеллекта","author":{"@type":"Person","name":"Алексей Богатырь"}}},{"@type":"ListItem","position":3,"item":{"@type":"Audiobook","name":"Визуал, звук и движение","author":{"@type":"Person","name":"Алексей Богатырь"}}},{"@type":"ListItem","position":4,"item":{"@type":"Audiobook","name":"Проекты на ИИ от А до Я","author":{"@type":"Person","name":"Алексей Богатырь"}}}]},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Главная","item":"https://neyro-kosmos.ru/"},{"@type":"ListItem","position":2,"name":"Аудиокниги проекта","item":"https://neyro-kosmos.ru/audiobooks.html"}]}]}</script>
-<link rel="icon" type="image/svg+xml" href="favicon.svg">
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700;800;900&amp;display=swap" rel="stylesheet">
-<link rel="stylesheet" href="tailwind.css">
-<link rel="stylesheet" href="live.css">
-<style>body{background:radial-gradient(circle at 15% 15%,rgba(0,229,255,.14) 0%,transparent 42%),radial-gradient(circle at 85% 20%,rgba(217,70,239,.14) 0%,transparent 40%),#070B1E;color:#F8FAFC;font-family:'Montserrat',system-ui,sans-serif}.glass-card{background:rgba(15,23,52,.65);backdrop-filter:blur(14px);border:1px solid rgba(0,229,255,.22)}</style>
-<!-- Yandex.Metrika counter -->
-  <script type="text/javascript">
-    (function(m,e,t,r,i,k,a){
-        m[i]=m[i]||function(){(m[i].a=m[i].a||[]).push(arguments)};
-        m[i].l=1*new Date();
-        for (var j = 0; j < document.scripts.length; j++) {if (document.scripts[j].src === r) { return; }}
-        k=e.createElement(t),a=e.getElementsByTagName(t)[0],k.async=1,k.src=r,a.parentNode.insertBefore(k,a)
-    })(window, document, 'script', 'https://mc.yandex.ru/metrika/tag.js?id=115129971', 'ym');
-    ym(115129971, 'init', {ssr:true, webvisor:true, clickmap:true, accurateTrackBounce:true, trackLinks:true});
-  </script>
-  <noscript><div><img loading="lazy" decoding="async" src="https://mc.yandex.ru/watch/115129971" style="position:absolute; left:-9999px;" alt="" /></div></noscript>
-  <!-- /Yandex.Metrika counter -->
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Аудиокниги MP3 — Кира Воронова и «Ночной» | НЕЙРОКОСМОС</title>
+  <meta name="description" content="Электронные книги Алексея Богатыря об искусственном интеллекте в форматах PDF и EPUB. Трилогия «Живой интеллект»: 490 ₽ за книгу или 990 ₽ за полный сборник." />
+  <meta name="robots" content="index, follow" />
+  <link rel="canonical" href="https://neyro-kosmos.ru/audiobooks.html" />
+  <meta property="og:title" content="Книги проекта НЕЙРОКОСМОС — электронные издания без подписки" />
+  <meta property="og:description" content="Книги Алексея Богатыря и Киры Вороновой: ИИ, научная фантастика, петербургский детектив и трилогии в форматах PDF и EPUB." />
+  <meta property="og:type" content="website" />
+  <meta property="og:url" content="https://neyro-kosmos.ru/audiobooks.html" />
+  <meta property="og:locale" content="ru_RU" />
+  <meta property="og:image" content="https://neyro-kosmos.ru/cover.jpg" />
+  <style>
+    :root {
+      --bg: #070b14;
+      --bg-soft: #0d1424;
+      --card: rgba(16, 24, 42, 0.78);
+      --border: rgba(103, 232, 249, 0.22);
+      --border-gold: rgba(251, 191, 36, 0.45);
+      --text: #eef2ff;
+      --muted: #a5b4cf;
+      --cyan: #38bdf8;
+      --violet: #a78bfa;
+      --gold: #fbbf24;
+      --radius: 18px;
+      --shadow: 0 20px 50px rgba(0, 0, 0, 0.45);
+    }
 
-    <link rel="stylesheet" href="theme-sage.css">
-    <link rel="stylesheet" href="theme-cover.css">
-</head>
-<body class="min-h-screen antialiased">
-<header class="border-b border-cyan-400/20 bg-[#070B1E]/90 px-4 py-3.5">
-  <div class="max-w-5xl mx-auto flex flex-wrap justify-between items-center gap-3 text-xs font-bold">
-    <a href="index.html" class="hover:text-cyanNeon transition">← НЕЙРОСЕТИ | Главная</a>
-    <div class="flex items-center gap-4"><a href="books.html" class="hover:text-cyanNeon transition">Книги</a><a href="articles.html" class="hover:text-cyanNeon transition">Статьи</a><a href="prompts.html" class="hover:text-cyanNeon transition">Промпты</a></div>
-  </div>
-</header>
-<main class="max-w-5xl mx-auto px-4 py-10 space-y-8">
-  <section class="space-y-3">
-    <span class="inline-block px-3 py-1 rounded-full border border-cyanNeon/40 text-[11px] font-bold text-cyanNeon">🎧 Слушайте в дороге</span>
-    <h1 class="text-3xl sm:text-4xl font-black">Аудиокниги проекта</h1>
-    <p class="text-slate-300 max-w-2xl">Книги Алексея Богатыря об искусственном интеллекте для новичков. Откройте нужную на Литрес или выберите издание в магазине книг ВКонтакте.</p>
-    <div class="flex flex-wrap gap-3 pt-2">
-      <a href="https://vk.ru/market-243820089?screen=group" target="_blank" rel="noopener noreferrer" class="live-btn is-main is-pulse">📚 Весь магазин книг ВК</a>
-      <a href="books.html" class="live-btn">Каталог всех книг</a>
+    * { box-sizing: border-box; }
+
+    body {
+      margin: 0;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+      color: var(--text);
+      background:
+        radial-gradient(900px 500px at 15% -5%, rgba(56, 189, 248, 0.14), transparent 60%),
+        radial-gradient(800px 500px at 85% 5%, rgba(167, 139, 250, 0.14), transparent 60%),
+        linear-gradient(180deg, #060912 0%, #0a1020 55%, #070b14 100%);
+      line-height: 1.55;
+      min-height: 100vh;
+    }
+
+    a { color: inherit; text-decoration: none; }
+
+    .container {
+      max-width: 1120px;
+      margin: 0 auto;
+      padding: 0 20px;
+    }
+
+    header {
+      padding: 20px 0;
+      border-bottom: 1px solid rgba(255, 255, 255, 0.08);
+      backdrop-filter: blur(10px);
+    }
+
+    .nav {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 16px;
+      flex-wrap: wrap;
+    }
+
+    .brand {
+      font-weight: 800;
+      letter-spacing: 0.08em;
+      font-size: 16px;
+      text-transform: uppercase;
+      color: var(--cyan);
+    }
+
+    .nav-links {
+      display: flex;
+      gap: 18px;
+      font-size: 14px;
+      color: var(--muted);
+    }
+
+    .nav-links a:hover { color: var(--text); }
+
+    .hero {
+      padding: 64px 0 36px;
+      text-align: center;
+    }
+
+    .eyebrow {
+      display: inline-block;
+      padding: 6px 14px;
+      border-radius: 999px;
+      border: 1px solid var(--border);
+      background: rgba(56, 189, 248, 0.08);
+      color: var(--cyan);
+      font-size: 13px;
+      font-weight: 600;
+      margin-bottom: 18px;
+    }
+
+    h1 {
+      margin: 0 auto 14px;
+      max-width: 780px;
+      font-size: clamp(30px, 5vw, 48px);
+      line-height: 1.15;
+      letter-spacing: -0.02em;
+    }
+
+    .subtitle {
+      margin: 0 auto 28px;
+      max-width: 650px;
+      color: var(--muted);
+      font-size: 17px;
+    }
+
+    .hero-actions {
+      display: flex;
+      justify-content: center;
+      gap: 12px;
+      flex-wrap: wrap;
+    }
+
+    .btn {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 8px;
+      padding: 13px 22px;
+      border-radius: 12px;
+      font-weight: 700;
+      font-size: 15px;
+      transition: transform 0.15s ease, opacity 0.15s ease;
+    }
+
+    .btn:hover { transform: translateY(-1px); opacity: 0.94; }
+
+    .btn-primary {
+      background: linear-gradient(135deg, var(--gold), #f59e0b);
+      color: #111827;
+      box-shadow: 0 10px 26px rgba(245, 158, 11, 0.28);
+    }
+
+    .btn-secondary {
+      background: linear-gradient(135deg, rgba(56, 189, 248, 0.18), rgba(167, 139, 250, 0.18));
+      border: 1px solid var(--border);
+      color: var(--text);
+    }
+
+    .btn-ghost {
+      border: 1px solid rgba(255, 255, 255, 0.16);
+      color: var(--muted);
+      background: rgba(255, 255, 255, 0.03);
+    }
+
+    .bundle {
+      margin: 26px auto 44px;
+      padding: 30px;
+      border-radius: 22px;
+      background:
+        linear-gradient(135deg, rgba(251, 191, 36, 0.1), rgba(167, 139, 250, 0.12)),
+        var(--card);
+      border: 1px solid var(--border-gold);
+      box-shadow: var(--shadow);
+      display: grid;
+      grid-template-columns: 1.4fr 1fr;
+      gap: 28px;
+      align-items: center;
+    }
+
+    .badge-gold {
+      display: inline-block;
+      padding: 5px 12px;
+      border-radius: 999px;
+      background: rgba(251, 191, 36, 0.16);
+      color: var(--gold);
+      font-size: 12px;
+      font-weight: 700;
+      letter-spacing: 0.03em;
+      text-transform: uppercase;
+      margin-bottom: 12px;
+    }
+
+    .bundle h2 {
+      margin: 0 0 10px;
+      font-size: clamp(22px, 3vw, 30px);
+    }
+
+    .bundle p {
+      margin: 0 0 16px;
+      color: var(--muted);
+    }
+
+    .check-list {
+      margin: 0;
+      padding: 0;
+      list-style: none;
+      display: grid;
+      gap: 8px;
+      font-size: 14px;
+    }
+
+    .check-list li::before {
+      content: "✓";
+      color: var(--gold);
+      font-weight: 800;
+      margin-right: 8px;
+    }
+
+    .price-panel {
+      background: rgba(7, 11, 20, 0.65);
+      border: 1px solid rgba(251, 191, 36, 0.25);
+      border-radius: 16px;
+      padding: 24px;
+      text-align: center;
+    }
+
+    .old-price {
+      font-size: 16px;
+      color: var(--muted);
+      text-decoration: line-through;
+      margin-bottom: 4px;
+    }
+
+    .price-big {
+      font-size: 42px;
+      font-weight: 800;
+      color: var(--gold);
+      line-height: 1.05;
+      margin-bottom: 6px;
+    }
+
+    .price-note {
+      font-size: 13px;
+      color: var(--muted);
+      margin-bottom: 18px;
+    }
+
+    .section-title {
+      font-size: 26px;
+      margin: 0 0 8px;
+    }
+
+    .section-lead {
+      color: var(--muted);
+      margin: 0 0 24px;
+    }
+
+    .grid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 20px;
+      margin-bottom: 48px;
+    }
+
+    .card {
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      padding: 24px;
+      display: flex;
+      flex-direction: column;
+      gap: 12px;
+      box-shadow: var(--shadow);
+    }
+
+    .book-tag {
+      font-size: 12px;
+      font-weight: 700;
+      color: var(--cyan);
+      text-transform: uppercase;
+      letter-spacing: 0.06em;
+    }
+
+    .card h3 {
+      margin: 0;
+      font-size: 20px;
+      line-height: 1.3;
+    }
+
+    .meta {
+      font-size: 13px;
+      color: var(--muted);
+    }
+
+    .card p {
+      margin: 0;
+      color: #d6e0f5;
+      font-size: 14.5px;
+      flex-grow: 1;
+    }
+
+    .card-footer {
+      padding-top: 14px;
+      border-top: 1px solid rgba(255, 255, 255, 0.08);
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+    }
+
+    .price {
+      font-size: 24px;
+      font-weight: 800;
+      color: var(--text);
+    }
+
+    .donut-box {
+      margin: 0 auto 48px;
+      padding: 26px 28px;
+      border-radius: var(--radius);
+      background: linear-gradient(135deg, rgba(56, 189, 248, 0.09), rgba(167, 139, 250, 0.1));
+      border: 1px solid rgba(167, 139, 250, 0.3);
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 20px;
+      flex-wrap: wrap;
+    }
+
+    .donut-box h3 {
+      margin: 0 0 6px;
+      font-size: 20px;
+    }
+
+    .donut-box p {
+      margin: 0;
+      color: var(--muted);
+      max-width: 660px;
+      font-size: 14.5px;
+    }
+
+    .faq {
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
+      gap: 16px;
+      margin-bottom: 52px;
+    }
+
+    .faq-item {
+      background: rgba(13, 20, 36, 0.72);
+      border: 1px solid rgba(255, 255, 255, 0.08);
+      border-radius: 14px;
+      padding: 18px 20px;
+    }
+
+    .faq-item h4 {
+      margin: 0 0 6px;
+      font-size: 15px;
+      color: var(--cyan);
+    }
+
+    .faq-item p {
+      margin: 0;
+      font-size: 14px;
+      color: var(--muted);
+    }
+
+    footer {
+      border-top: 1px solid rgba(255, 255, 255, 0.08);
+      padding: 28px 0 40px;
+      color: var(--muted);
+      font-size: 13px;
+    }
+
+    .footer-grid {
+      display: flex;
+      justify-content: space-between;
+      gap: 16px;
+      flex-wrap: wrap;
+    }
+
+    .footer-links {
+      display: flex;
+      gap: 16px;
+      flex-wrap: wrap;
+    }
+
+    .footer-links a:hover { color: var(--text); }
+
+    @media (max-width: 900px) {
+      .bundle { grid-template-columns: 1fr; }
+      .grid { grid-template-columns: 1fr; }
+      .faq { grid-template-columns: 1fr; }
+    }
+
+    /* Fiction series additions */
+    .scifi-cover {
+      width: 100%;
+      aspect-ratio: 148 / 210;
+      object-fit: cover;
+      border-radius: 12px;
+      border: 1px solid rgba(212, 175, 55, 0.35);
+      margin-bottom: 14px;
+      background: #070D1E;
+      display: block;
+    }
+    .scifi-bundle-cover {
+      width: 100%;
+      max-width: 260px;
+      aspect-ratio: 1 / 1;
+      object-fit: cover;
+      border-radius: 14px;
+      border: 1px solid rgba(212, 175, 55, 0.45);
+      margin: 0 auto 14px auto;
+      display: block;
+    }
+    .scifi-actions {
+      display: flex;
+      gap: 8px;
+      flex-wrap: wrap;
+      margin-top: 10px;
+    }
+    .scifi-actions .btn {
+      flex: 1 1 110px;
+      text-align: center;
+      padding: 9px 12px;
+      font-size: 13px;
+    }
+    .scifi-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(230px, 1fr));
+      gap: 20px;
+      margin-top: 24px;
+    }
+  
+    .nk-new-section { margin: 56px 0; }
+    .nk-section-head { margin-bottom: 22px; }
+    .nk-section-head h2 { margin: 0 0 8px; font-size: clamp(24px, 3vw, 32px); line-height: 1.2; }
+    .nk-section-head p { margin: 0; color: var(--muted); max-width: 780px; line-height: 1.55; }
+    .nk-badge { display: inline-block; font-size: 11px; font-weight: 700; letter-spacing: .04em; text-transform: uppercase;
+      padding: 4px 10px; border-radius: 999px; background: rgba(56,189,248,.14); color: var(--cyan);
+      border: 1px solid rgba(56,189,248,.35); margin-bottom: 10px; }
+    .nk-badge-gold { background: rgba(251,191,36,.14); color: var(--gold); border-color: rgba(251,191,36,.4); }
+    .nk-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(260px, 1fr)); gap: 18px; }
+    .nk-card { background: var(--card); border: 1px solid var(--border); border-radius: var(--radius);
+      padding: 20px; display: flex; flex-direction: column; gap: 10px; box-shadow: var(--shadow); }
+    .nk-card.nk-bundle { border-color: var(--border-gold); }
+    .nk-card h3 { margin: 0; font-size: 18px; line-height: 1.3; color: var(--text); }
+    .nk-meta { font-size: 13px; color: var(--muted); line-height: 1.45; }
+    .nk-price { font-size: 20px; font-weight: 800; color: var(--text); margin-top: auto; padding-top: 6px; }
+    .nk-price s { font-size: 14px; font-weight: 500; color: var(--muted); margin-left: 8px; }
+    .nk-actions { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 4px; }
+    .nk-btn { display: inline-flex; align-items: center; justify-content: center; gap: 6px;
+      padding: 9px 14px; border-radius: 10px; font-size: 13px; font-weight: 700; text-decoration: none;
+      transition: transform .15s ease, opacity .15s ease; }
+    .nk-btn:hover { transform: translateY(-1px); opacity: .94; }
+    .nk-btn-ym { background: #fc3f1d; color: #fff; }
+    .nk-btn-boosty { background: #f15f2c; color: #fff; }
+    .nk-btn-ghost { background: rgba(255,255,255,.06); color: var(--text); border: 1px solid var(--border); }
+    .nk-note { font-size: 13px; color: var(--muted); background: rgba(16,24,42,.55);
+      border: 1px solid var(--border); border-radius: 12px; padding: 12px 16px; margin-bottom: 18px; }
+
+  </style>
+<body>
+  <header style="padding:18px 0;border-bottom:1px solid var(--border);">
+    <div class="container" style="display:flex;align-items:center;justify-content:space-between;gap:16px;flex-wrap:wrap;max-width:1160px;margin:0 auto;padding:0 20px;">
+      <a href="index.html" style="color:var(--text);text-decoration:none;font-weight:800;font-size:18px;">НЕЙРОКОСМОС</a>
+      <nav style="display:flex;gap:16px;flex-wrap:wrap;font-size:14px;">
+        <a href="index.html" style="color:var(--muted);text-decoration:none;">Главная</a>
+        <a href="books.html" style="color:var(--muted);text-decoration:none;">Книги</a>
+        <a href="audiobooks.html" style="color:var(--cyan);text-decoration:none;font-weight:700;">Аудиокниги</a>
+        <a href="index.html#platforms" style="color:var(--muted);text-decoration:none;">Площадки</a>
+      </nav>
     </div>
-  </section>
-  <section class="grid grid-cols-1 md:grid-cols-2 gap-5">
-    <article class="glass-card rounded-2xl p-6 flex flex-col justify-between gap-5">
-      <div class="space-y-2">
-        <span class="text-[11px] font-bold uppercase tracking-wider text-magentaCyber">Книга № 1 · серия «ИИ для всех»</span>
-        <h2 class="text-lg font-extrabold text-iceWhite">Искусственный интеллект: от первых идей до новой эпохи</h2>
-        <p class="text-sm text-slate-400">Полное практическое руководство: 219 страниц, 19 глав, 20 таблиц.</p>
+  </header>
+
+  <main style="max-width:1160px;margin:0 auto;padding:36px 20px 64px;">
+    <section style="margin-bottom:28px;">
+      <span class="nk-badge nk-badge-gold">20 аудиоизданий MP3 на Яндекс Маркете</span>
+      <h1 style="margin:8px 0 12px;font-size:clamp(28px,4vw,44px);line-height:1.15;">Аудиокниги проекта НЕЙРОКОСМОС</h1>
+      <p style="color:var(--muted);max-width:760px;line-height:1.6;margin:0 0 18px;">
+        Все 4 цикла детективов о Кире Вороновой («Архитектор лжи», «Чайная на краю причала», «Маяк и ночной поезд», «Ладожская пристань») и нуар-трилогия «Ночной» в формате MP3. Скачивание файлов сразу после покупки на Яндекс Маркете.
+      </p>
+      <div class="nk-actions">
+        <a class="nk-btn nk-btn-ym" href="https://market.yandex.ru/business--neirokosmos/217164337" target="_blank" rel="noopener">Все 61 книга и аудиокнига на Яндекс Маркете</a>
+        <a class="nk-btn nk-btn-boosty" href="https://boosty.to/neyro_kosmos/showcase" target="_blank" rel="noopener">Витрина Boosty (электронные книги)</a>
       </div>
-      <div class="grid grid-cols-1 sm:grid-cols-2 gap-2.5">
-        <a href="https://www.litres.ru/75253464/" target="_blank" rel="noopener noreferrer" class="live-btn is-main">🎧 Открыть на Литрес</a>
-        <a href="https://vk.ru/market-243820089?screen=group" target="_blank" rel="noopener noreferrer" class="live-btn">📚 Магазин книг ВК</a>
+    </section>
+
+    <div class="nk-note">
+      На Boosty аудиокниги пока не размещены — все 20 аудиоизданий и аудиокомплектов 3-в-1 сейчас доступны на Яндекс Маркете.
+    </div>
+
+    
+    <section class="nk-new-section">
+      <div class="nk-section-head">
+        <h2>Цикл I · «Архитектор лжи» (16+)</h2>
+        <p>Аудиокниги MP3 · Автор: Алексей Б.</p>
       </div>
-    </article>
-    <article class="glass-card rounded-2xl p-6 flex flex-col justify-between gap-5">
-      <div class="space-y-2">
-        <span class="text-[11px] font-bold uppercase tracking-wider text-magentaCyber">Книга № 1 трилогии «Живой интеллект»</span>
-        <h2 class="text-lg font-extrabold text-iceWhite">Анатомия искусственного интеллекта</h2>
-        <p class="text-sm text-slate-400">Как устроены современные нейросети, логика моделей и работа с текстом без сложной математики.</p>
+      <div class="nk-grid">
+        <article class="nk-card">
+          <span class="nk-badge ">16+ · MP3</span>
+          <h3>Второй ключ от 404-й (аудио)</h3>
+          <div class="nk-meta">Книга 1 · MP3 · 1 ч 22 мин</div>
+          <div class="nk-price">59 ₽ <s>290 ₽</s></div>
+          <div class="nk-actions"><a class="nk-btn nk-btn-ym" href="https://market.yandex.ru/business--neirokosmos/217164337" target="_blank" rel="noopener">Слушать на Яндекс Маркете</a></div>
+        </article>
+        <article class="nk-card">
+          <span class="nk-badge ">16+ · MP3</span>
+          <h3>Квартира без седьмого этажа (аудио)</h3>
+          <div class="nk-meta">Книга 2 · MP3 · 59 мин</div>
+          <div class="nk-price">99 ₽ <s>290 ₽</s></div>
+          <div class="nk-actions"><a class="nk-btn nk-btn-ym" href="https://market.yandex.ru/business--neirokosmos/217164337" target="_blank" rel="noopener">Слушать на Яндекс Маркете</a></div>
+        </article>
+        <article class="nk-card">
+          <span class="nk-badge ">16+ · MP3</span>
+          <h3>Чертежи чужого алиби (аудио)</h3>
+          <div class="nk-meta">Книга 3 · MP3 · 51 мин</div>
+          <div class="nk-price">99 ₽ <s>290 ₽</s></div>
+          <div class="nk-actions"><a class="nk-btn nk-btn-ym" href="https://market.yandex.ru/business--neirokosmos/217164337" target="_blank" rel="noopener">Слушать на Яндекс Маркете</a></div>
+        </article>
+        <article class="nk-card nk-bundle">
+          <span class="nk-badge nk-badge-gold">Комплект 3 в 1</span>
+          <h3>Архитектор лжи (аудиокомплект 3 в 1)</h3>
+          <div class="nk-meta">Книги 1–3 · MP3 · 3 ч 12 мин</div>
+          <div class="nk-price">199 ₽ <s>690 ₽</s></div>
+          <div class="nk-actions"><a class="nk-btn nk-btn-ym" href="https://market.yandex.ru/business--neirokosmos/217164337" target="_blank" rel="noopener">Слушать на Яндекс Маркете</a></div>
+        </article>
       </div>
-      <div class="grid grid-cols-1 sm:grid-cols-2 gap-2.5">
-        <a href="https://www.litres.ru/75252759/" target="_blank" rel="noopener noreferrer" class="live-btn is-main">🎧 Открыть на Литрес</a>
-        <a href="https://vk.ru/market-243820089?screen=group" target="_blank" rel="noopener noreferrer" class="live-btn">📚 Магазин книг ВК</a>
+    </section>
+    <section class="nk-new-section">
+      <div class="nk-section-head">
+        <h2>Цикл II · «Чайная на краю причала» (12+)</h2>
+        <p>Аудиокниги MP3 · Автор: Алексей Б.</p>
       </div>
-    </article>
-    <article class="glass-card rounded-2xl p-6 flex flex-col justify-between gap-5">
-      <div class="space-y-2">
-        <span class="text-[11px] font-bold uppercase tracking-wider text-magentaCyber">Книга № 2 трилогии «Живой интеллект»</span>
-        <h2 class="text-lg font-extrabold text-iceWhite">Визуал, звук и движение</h2>
-        <p class="text-sm text-slate-400">Генерация графики, музыки, голоса и видео для ваших проектов.</p>
+      <div class="nk-grid">
+        <article class="nk-card">
+          <span class="nk-badge ">12+ · MP3</span>
+          <h3>Пропавший судовой журнал (аудио)</h3>
+          <div class="nk-meta">Книга 4 · MP3 · 1 ч 23 мин</div>
+          <div class="nk-price">59 ₽ <s>290 ₽</s></div>
+          <div class="nk-actions"><a class="nk-btn nk-btn-ym" href="https://market.yandex.ru/business--neirokosmos/217164337" target="_blank" rel="noopener">Слушать на Яндекс Маркете</a></div>
+        </article>
+        <article class="nk-card">
+          <span class="nk-badge ">12+ · MP3</span>
+          <h3>Чашка для незнакомца (аудио)</h3>
+          <div class="nk-meta">Книга 5 · MP3 · 1 ч 08 мин</div>
+          <div class="nk-price">99 ₽ <s>290 ₽</s></div>
+          <div class="nk-actions"><a class="nk-btn nk-btn-ym" href="https://market.yandex.ru/business--neirokosmos/217164337" target="_blank" rel="noopener">Слушать на Яндекс Маркете</a></div>
+        </article>
+        <article class="nk-card">
+          <span class="nk-badge ">12+ · MP3</span>
+          <h3>Медный жетон номер четыре (аудио)</h3>
+          <div class="nk-meta">Книга 6 · MP3 · 1 ч 02 мин</div>
+          <div class="nk-price">99 ₽ <s>290 ₽</s></div>
+          <div class="nk-actions"><a class="nk-btn nk-btn-ym" href="https://market.yandex.ru/business--neirokosmos/217164337" target="_blank" rel="noopener">Слушать на Яндекс Маркете</a></div>
+        </article>
+        <article class="nk-card nk-bundle">
+          <span class="nk-badge nk-badge-gold">Комплект 3 в 1</span>
+          <h3>Чайная на краю причала (аудиокомплект 3 в 1)</h3>
+          <div class="nk-meta">Книги 4–6 · MP3 · 3 ч 33 мин</div>
+          <div class="nk-price">199 ₽ <s>690 ₽</s></div>
+          <div class="nk-actions"><a class="nk-btn nk-btn-ym" href="https://market.yandex.ru/business--neirokosmos/217164337" target="_blank" rel="noopener">Слушать на Яндекс Маркете</a></div>
+        </article>
       </div>
-      <div class="grid grid-cols-1 sm:grid-cols-2 gap-2.5">
-        <a href="https://www.litres.ru/75253429/" target="_blank" rel="noopener noreferrer" class="live-btn is-main">🎧 Открыть на Литрес</a>
-        <a href="https://vk.ru/market-243820089?screen=group" target="_blank" rel="noopener noreferrer" class="live-btn">📚 Магазин книг ВК</a>
+    </section>
+    <section class="nk-new-section">
+      <div class="nk-section-head">
+        <h2>Цикл III · «Маяк и ночной поезд» (12+)</h2>
+        <p>Аудиокниги MP3 · Автор: Алексей Б.</p>
       </div>
-    </article>
-    <article class="glass-card rounded-2xl p-6 flex flex-col justify-between gap-5">
-      <div class="space-y-2">
-        <span class="text-[11px] font-bold uppercase tracking-wider text-magentaCyber">Книга № 3 трилогии «Живой интеллект»</span>
-        <h2 class="text-lg font-extrabold text-iceWhite">Проекты на ИИ от А до Я</h2>
-        <p class="text-sm text-slate-400">Сайты и медиасообщества с нуля: как собрать систему контента и запустить проект с помощью ИИ.</p>
+      <div class="nk-grid">
+        <article class="nk-card">
+          <span class="nk-badge ">12+ · Прямая ссылка</span>
+          <h3>Билет на ночной поезд (аудио)</h3>
+          <div class="nk-meta">Книга 7 · MP3 · 59:58</div>
+          <div class="nk-price">59 ₽ <s>290 ₽</s></div>
+          <div class="nk-actions"><a class="nk-btn nk-btn-ym" href="https://market.yandex.ru/card/-/264658578760892416?businessId=217164337" target="_blank" rel="noopener">Слушать на Яндекс Маркете</a></div>
+        </article>
+        <article class="nk-card">
+          <span class="nk-badge ">12+ · MP3</span>
+          <h3>Компас без стекла (аудио)</h3>
+          <div class="nk-meta">Книга 8 · MP3 · 48 мин</div>
+          <div class="nk-price">99 ₽ <s>290 ₽</s></div>
+          <div class="nk-actions"><a class="nk-btn nk-btn-ym" href="https://market.yandex.ru/business--neirokosmos/217164337" target="_blank" rel="noopener">Слушать на Яндекс Маркете</a></div>
+        </article>
+        <article class="nk-card">
+          <span class="nk-badge ">12+ · MP3</span>
+          <h3>Третий замок (аудио)</h3>
+          <div class="nk-meta">Книга 9 · MP3 · 47 мин</div>
+          <div class="nk-price">99 ₽ <s>290 ₽</s></div>
+          <div class="nk-actions"><a class="nk-btn nk-btn-ym" href="https://market.yandex.ru/business--neirokosmos/217164337" target="_blank" rel="noopener">Слушать на Яндекс Маркете</a></div>
+        </article>
+        <article class="nk-card nk-bundle">
+          <span class="nk-badge nk-badge-gold">Комплект 3 в 1 · Прямая ссылка</span>
+          <h3>Маяк и ночной поезд (аудиокомплект 3 в 1)</h3>
+          <div class="nk-meta">Книги 7–9 · MP3 · 2 ч 35 мин</div>
+          <div class="nk-price">199 ₽ <s>690 ₽</s></div>
+          <div class="nk-actions"><a class="nk-btn nk-btn-ym" href="https://market.yandex.ru/card/-/264662713719316480?businessId=217164337" target="_blank" rel="noopener">Слушать на Яндекс Маркете</a></div>
+        </article>
       </div>
-      <div class="grid grid-cols-1 sm:grid-cols-2 gap-2.5">
-        <a href="https://www.litres.ru/75253449/" target="_blank" rel="noopener noreferrer" class="live-btn is-main">🎧 Открыть на Литрес</a>
-        <a href="https://vk.ru/market-243820089?screen=group" target="_blank" rel="noopener noreferrer" class="live-btn">📚 Магазин книг ВК</a>
+    </section>
+    <section class="nk-new-section">
+      <div class="nk-section-head">
+        <h2>Цикл IV · «Ладожская пристань» (12+)</h2>
+        <p>Аудиокниги MP3 · Автор: Алексей Б.</p>
       </div>
-    </article>
-  </section>
-</main>
-<footer class="border-t border-cyan-400/20 px-4 py-6 text-center text-xs text-slate-400">© 2026 НЕЙРОСЕТИ • Алексей Богатырь • <a href="privacy.html" class="underline hover:text-cyanNeon">Политика конфиденциальности</a></footer>
-<script src="notice.js" defer></script>
+      <div class="nk-grid">
+        <article class="nk-card">
+          <span class="nk-badge ">12+ · MP3</span>
+          <h3>Пуговица номер десять (аудио)</h3>
+          <div class="nk-meta">Книга 10 · MP3 · 56 мин</div>
+          <div class="nk-price">59 ₽ <s>290 ₽</s></div>
+          <div class="nk-actions"><a class="nk-btn nk-btn-ym" href="https://market.yandex.ru/business--neirokosmos/217164337" target="_blank" rel="noopener">Слушать на Яндекс Маркете</a></div>
+        </article>
+        <article class="nk-card">
+          <span class="nk-badge ">12+ · MP3</span>
+          <h3>Туман над шхерами (аудио)</h3>
+          <div class="nk-meta">Книга 11 · MP3 · 44 мин</div>
+          <div class="nk-price">99 ₽ <s>290 ₽</s></div>
+          <div class="nk-actions"><a class="nk-btn nk-btn-ym" href="https://market.yandex.ru/business--neirokosmos/217164337" target="_blank" rel="noopener">Слушать на Яндекс Маркете</a></div>
+        </article>
+        <article class="nk-card">
+          <span class="nk-badge ">12+ · MP3</span>
+          <h3>Четвёртый пост (аудио)</h3>
+          <div class="nk-meta">Книга 12 · MP3 · 38 мин</div>
+          <div class="nk-price">99 ₽ <s>290 ₽</s></div>
+          <div class="nk-actions"><a class="nk-btn nk-btn-ym" href="https://market.yandex.ru/business--neirokosmos/217164337" target="_blank" rel="noopener">Слушать на Яндекс Маркете</a></div>
+        </article>
+        <article class="nk-card nk-bundle">
+          <span class="nk-badge nk-badge-gold">Комплект 3 в 1</span>
+          <h3>Ладожская пристань (аудиокомплект 3 в 1)</h3>
+          <div class="nk-meta">Книги 10–12 · MP3 · 2 ч 18 мин</div>
+          <div class="nk-price">199 ₽ <s>690 ₽</s></div>
+          <div class="nk-actions"><a class="nk-btn nk-btn-ym" href="https://market.yandex.ru/business--neirokosmos/217164337" target="_blank" rel="noopener">Слушать на Яндекс Маркете</a></div>
+        </article>
+      </div>
+    </section>
+    <section class="nk-new-section">
+      <div class="nk-section-head">
+        <h2>Трилогия «Ночной» (нуар-триллер, 18+)</h2>
+        <p>Аудиокниги MP3 · Автор: Алексей Б.</p>
+      </div>
+      <div class="nk-grid">
+        <article class="nk-card">
+          <span class="nk-badge ">18+ · MP3</span>
+          <h3>Второй билет на ночной (аудио)</h3>
+          <div class="nk-meta">Книга 1 · MP3 · 38 мин</div>
+          <div class="nk-price">59 ₽ <s>290 ₽</s></div>
+          <div class="nk-actions"><a class="nk-btn nk-btn-ym" href="https://market.yandex.ru/business--neirokosmos/217164337" target="_blank" rel="noopener">Слушать на Яндекс Маркете</a></div>
+        </article>
+        <article class="nk-card">
+          <span class="nk-badge ">18+ · MP3</span>
+          <h3>Тот, кто не оборачивается (аудио)</h3>
+          <div class="nk-meta">Книга 2 · MP3 · 48 мин</div>
+          <div class="nk-price">99 ₽ <s>290 ₽</s></div>
+          <div class="nk-actions"><a class="nk-btn nk-btn-ym" href="https://market.yandex.ru/business--neirokosmos/217164337" target="_blank" rel="noopener">Слушать на Яндекс Маркете</a></div>
+        </article>
+        <article class="nk-card">
+          <span class="nk-badge ">18+ · MP3</span>
+          <h3>Девятая строка (аудио)</h3>
+          <div class="nk-meta">Книга 3 · MP3 · 28 мин</div>
+          <div class="nk-price">99 ₽ <s>290 ₽</s></div>
+          <div class="nk-actions"><a class="nk-btn nk-btn-ym" href="https://market.yandex.ru/business--neirokosmos/217164337" target="_blank" rel="noopener">Слушать на Яндекс Маркете</a></div>
+        </article>
+        <article class="nk-card nk-bundle">
+          <span class="nk-badge nk-badge-gold">Комплект 3 в 1</span>
+          <h3>Ночной (аудиокомплект 3 в 1)</h3>
+          <div class="nk-meta">Книги 1–3 · MP3 · 1 ч 54 мин</div>
+          <div class="nk-price">199 ₽ <s>690 ₽</s></div>
+          <div class="nk-actions"><a class="nk-btn nk-btn-ym" href="https://market.yandex.ru/business--neirokosmos/217164337" target="_blank" rel="noopener">Слушать на Яндекс Маркете</a></div>
+        </article>
+      </div>
+    </section>
+    
+    <section class="nk-new-section" id="litres-ebooks">
+      <div class="nk-section-head">
+        <span class="nk-badge">Электронные книги (PDF) на Литрес</span>
+        <h2>Книги по ИИ на Литрес</h2>
+        <p>Уточнение: эти ссылки на Литрес ведут на электронные книги (текст / PDF), а не на аудиоверсии.</p>
+      </div>
+      <div class="nk-grid">
+        <article class="nk-card">
+          <span class="nk-badge">Электронная книга · Литрес</span>
+          <h3>Искусственный интеллект: от первых идей до новой эпохи</h3>
+          <div class="nk-meta">Серия «ИИ для всех», книга №1 · PDF</div>
+          <div class="nk-actions">
+            <a class="nk-btn nk-btn-ghost" href="https://www.litres.ru/75253464/" target="_blank" rel="noopener">Открыть на Литрес</a>
+          </div>
+        </article>
+        <article class="nk-card">
+          <span class="nk-badge">Электронная книга · Литрес</span>
+          <h3>Анатомия искусственного интеллекта</h3>
+          <div class="nk-meta">Трилогия «Живой интеллект», книга №1</div>
+          <div class="nk-actions">
+            <a class="nk-btn nk-btn-ghost" href="https://www.litres.ru/75252759/" target="_blank" rel="noopener">Открыть на Литрес</a>
+          </div>
+        </article>
+        <article class="nk-card">
+          <span class="nk-badge">Электронная книга · Литрес</span>
+          <h3>Визуал, звук и движение</h3>
+          <div class="nk-meta">Трилогия «Живой интеллект», книга №2</div>
+          <div class="nk-actions">
+            <a class="nk-btn nk-btn-ghost" href="https://www.litres.ru/75253429/" target="_blank" rel="noopener">Открыть на Литрес</a>
+          </div>
+        </article>
+        <article class="nk-card">
+          <span class="nk-badge">Электронная книга · Литрес</span>
+          <h3>Проекты на ИИ от А до Я</h3>
+          <div class="nk-meta">Трилогия «Живой интеллект», книга №3</div>
+          <div class="nk-actions">
+            <a class="nk-btn nk-btn-ghost" href="https://www.litres.ru/75253449/" target="_blank" rel="noopener">Открыть на Литрес</a>
+          </div>
+        </article>
+      </div>
+    </section>
+  </main>
+
+  <footer style="border-top:1px solid var(--border);padding:24px 20px;color:var(--muted);font-size:13px;">
+    <div style="max-width:1160px;margin:0 auto;display:flex;justify-content:space-between;flex-wrap:wrap;gap:12px;">
+      <div>© 2027 НЕЙРОКОСМОС · Алексей Богатырь (самозанятый, плательщик НПД)</div>
+      <div style="display:flex;gap:16px;flex-wrap:wrap;">
+        <a href="https://vk.ru/neyro_kosmos" target="_blank" rel="noopener" style="color:var(--muted);">ВКонтакте</a>
+        <a href="https://t.me/neyro_kosmos" target="_blank" rel="noopener" style="color:var(--muted);">Telegram</a>
+        <a href="https://dzen.ru/neyro_kosmos" target="_blank" rel="noopener" style="color:var(--muted);">Дзен</a>
+        <a href="https://boosty.to/neyro_kosmos/showcase" target="_blank" rel="noopener" style="color:var(--muted);">Boosty</a>
+      </div>
+    </div>
+  </footer>
 </body>
 </html>

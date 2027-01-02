@@ -423,6 +423,34 @@
       gap: 20px;
       margin-top: 24px;
     }
+  
+    .nk-new-section { margin: 56px 0; }
+    .nk-section-head { margin-bottom: 22px; }
+    .nk-section-head h2 { margin: 0 0 8px; font-size: clamp(24px, 3vw, 32px); line-height: 1.2; }
+    .nk-section-head p { margin: 0; color: var(--muted); max-width: 780px; line-height: 1.55; }
+    .nk-badge { display: inline-block; font-size: 11px; font-weight: 700; letter-spacing: .04em; text-transform: uppercase;
+      padding: 4px 10px; border-radius: 999px; background: rgba(56,189,248,.14); color: var(--cyan);
+      border: 1px solid rgba(56,189,248,.35); margin-bottom: 10px; }
+    .nk-badge-gold { background: rgba(251,191,36,.14); color: var(--gold); border-color: rgba(251,191,36,.4); }
+    .nk-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(260px, 1fr)); gap: 18px; }
+    .nk-card { background: var(--card); border: 1px solid var(--border); border-radius: var(--radius);
+      padding: 20px; display: flex; flex-direction: column; gap: 10px; box-shadow: var(--shadow); }
+    .nk-card.nk-bundle { border-color: var(--border-gold); }
+    .nk-card h3 { margin: 0; font-size: 18px; line-height: 1.3; color: var(--text); }
+    .nk-meta { font-size: 13px; color: var(--muted); line-height: 1.45; }
+    .nk-price { font-size: 20px; font-weight: 800; color: var(--text); margin-top: auto; padding-top: 6px; }
+    .nk-price s { font-size: 14px; font-weight: 500; color: var(--muted); margin-left: 8px; }
+    .nk-actions { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 4px; }
+    .nk-btn { display: inline-flex; align-items: center; justify-content: center; gap: 6px;
+      padding: 9px 14px; border-radius: 10px; font-size: 13px; font-weight: 700; text-decoration: none;
+      transition: transform .15s ease, opacity .15s ease; }
+    .nk-btn:hover { transform: translateY(-1px); opacity: .94; }
+    .nk-btn-ym { background: #fc3f1d; color: #fff; }
+    .nk-btn-boosty { background: #f15f2c; color: #fff; }
+    .nk-btn-ghost { background: rgba(255,255,255,.06); color: var(--text); border: 1px solid var(--border); }
+    .nk-note { font-size: 13px; color: var(--muted); background: rgba(16,24,42,.55);
+      border: 1px solid var(--border); border-radius: 12px; padding: 12px 16px; margin-bottom: 18px; }
+
   </style>
 </head>
 <body>
@@ -448,7 +476,7 @@
       </p>
       <div class="hero-actions">
         <a class="btn btn-primary" href="#bundle">Забрать все 3 книги за 990 ₽</a>
-        <a class="btn btn-secondary" href="#catalog">Выбрать одну книгу — 490 ₽</a> <a class="btn btn-secondary" href="https://market.yandex.ru/business--neirokosmos/217164337" target="_blank" rel="noopener">Все 21 книга на Яндекс Маркете</a>
+        <a class="btn btn-secondary" href="#catalog">Выбрать одну книгу — 490 ₽</a> <a class="btn btn-secondary" href="https://market.yandex.ru/business--neirokosmos/217164337" target="_blank" rel="noopener">Все 61 книга и аудиокнига на Яндекс Маркете</a>
       </div>
     </section>
 
@@ -698,11 +726,223 @@
         </div>
       </div>
     </section>
+  
+    <!-- === ДОБАВЛЕНО: ПОЛНЫЙ КАТАЛОГ (Кира Воронова I-IV, Глубина, нон-фикшн Boosty) === -->
+
+    <section class="nk-new-section" id="kira-voronova">
+      <div class="nk-section-head">
+        <span class="nk-badge">Вселенная «Четыре поста» · 16 изданий</span>
+        <h2>Кира Воронова — все 4 цикла (книги 1–12 и трилогии)</h2>
+        <p>Автор: Алексей Б. Электронные книги в форматах EPUB, FB2 и PDF на Яндекс Маркете (сейчас со скидками) и на витрине Boosty. Аудиоверсии всех 16 изданий собраны в разделе <a href="audiobooks.html" style="color:var(--cyan)">«Аудиокниги»</a>.</p>
+      </div>
+
+      <div style="margin-top:28px;">
+        <h3 style="margin:0 0 6px;font-size:21px;">Цикл I · «Архитектор лжи» (16+)</h3>
+        <p style="margin:0 0 14px;color:var(--muted);font-size:14px;">Первое дело Киры Вороновой: три книги в форматах EPUB, FB2 и PDF и полный комплект трилогии.</p>
+        <div class="nk-grid">
+        <article class="nk-card">
+          <span class="nk-badge ">16+</span>
+          <h3>Второй ключ от 404-й</h3>
+          <div class="nk-meta">Книга 1 · Городской детектив · EPUB, FB2, PDF</div>
+          <div class="nk-price">29 ₽ <s>190 ₽</s></div>
+          <div class="nk-actions"><a class="nk-btn nk-btn-ym" href="https://market.yandex.ru/business--neirokosmos/217164337" target="_blank" rel="noopener">Яндекс Маркет</a><a class="nk-btn nk-btn-boosty" href="https://boosty.to/neyro_kosmos/showcase" target="_blank" rel="noopener">Boosty</a></div>
+        </article>
+        <article class="nk-card">
+          <span class="nk-badge ">16+</span>
+          <h3>Квартира без седьмого этажа</h3>
+          <div class="nk-meta">Книга 2 · Городской детектив · EPUB, FB2, PDF</div>
+          <div class="nk-price">59 ₽ <s>390 ₽</s></div>
+          <div class="nk-actions"><a class="nk-btn nk-btn-ym" href="https://market.yandex.ru/business--neirokosmos/217164337" target="_blank" rel="noopener">Яндекс Маркет</a><a class="nk-btn nk-btn-boosty" href="https://boosty.to/neyro_kosmos/showcase" target="_blank" rel="noopener">Boosty</a></div>
+        </article>
+        <article class="nk-card">
+          <span class="nk-badge ">16+</span>
+          <h3>Чертежи чужого алиби</h3>
+          <div class="nk-meta">Книга 3 · Городской детектив · EPUB, FB2, PDF</div>
+          <div class="nk-price">59 ₽ <s>390 ₽</s></div>
+          <div class="nk-actions"><a class="nk-btn nk-btn-ym" href="https://market.yandex.ru/business--neirokosmos/217164337" target="_blank" rel="noopener">Яндекс Маркет</a><a class="nk-btn nk-btn-boosty" href="https://boosty.to/neyro_kosmos/showcase" target="_blank" rel="noopener">Boosty</a></div>
+        </article>
+        <article class="nk-card nk-bundle">
+          <span class="nk-badge nk-badge-gold">Комплект 3 в 1</span>
+          <h3>Архитектор лжи (3 книги в 1)</h3>
+          <div class="nk-meta">Полная трилогия · EPUB, FB2, PDF</div>
+          <div class="nk-price">199 ₽ <s>790 ₽</s></div>
+          <div class="nk-actions"><a class="nk-btn nk-btn-ym" href="https://market.yandex.ru/business--neirokosmos/217164337" target="_blank" rel="noopener">Яндекс Маркет</a><a class="nk-btn nk-btn-boosty" href="https://boosty.to/neyro_kosmos/showcase" target="_blank" rel="noopener">Boosty</a></div>
+        </article>
+        </div>
+      </div>
+
+      <div style="margin-top:28px;">
+        <h3 style="margin:0 0 6px;font-size:21px;">Цикл II · «Чайная на краю причала» (12+)</h3>
+        <p style="margin:0 0 14px;color:var(--muted);font-size:14px;">Уютный детектив Киры Вороновой на причале: книги 4–6 и полная трилогия.</p>
+        <div class="nk-grid">
+        <article class="nk-card">
+          <span class="nk-badge ">12+</span>
+          <h3>Пропавший судовой журнал</h3>
+          <div class="nk-meta">Книга 4 · Уютный детектив · EPUB, FB2, PDF</div>
+          <div class="nk-price">29 ₽ <s>190 ₽</s></div>
+          <div class="nk-actions"><a class="nk-btn nk-btn-ym" href="https://market.yandex.ru/business--neirokosmos/217164337" target="_blank" rel="noopener">Яндекс Маркет</a><a class="nk-btn nk-btn-boosty" href="https://boosty.to/neyro_kosmos/showcase" target="_blank" rel="noopener">Boosty</a></div>
+        </article>
+        <article class="nk-card">
+          <span class="nk-badge ">12+</span>
+          <h3>Чашка для незнакомца</h3>
+          <div class="nk-meta">Книга 5 · Уютный детектив · EPUB, FB2, PDF</div>
+          <div class="nk-price">59 ₽ <s>390 ₽</s></div>
+          <div class="nk-actions"><a class="nk-btn nk-btn-ym" href="https://market.yandex.ru/business--neirokosmos/217164337" target="_blank" rel="noopener">Яндекс Маркет</a><a class="nk-btn nk-btn-boosty" href="https://boosty.to/neyro_kosmos/showcase" target="_blank" rel="noopener">Boosty</a></div>
+        </article>
+        <article class="nk-card">
+          <span class="nk-badge ">12+</span>
+          <h3>Медный жетон номер четыре</h3>
+          <div class="nk-meta">Книга 6 · Уютный детектив · EPUB, FB2, PDF</div>
+          <div class="nk-price">59 ₽ <s>390 ₽</s></div>
+          <div class="nk-actions"><a class="nk-btn nk-btn-ym" href="https://market.yandex.ru/business--neirokosmos/217164337" target="_blank" rel="noopener">Яндекс Маркет</a><a class="nk-btn nk-btn-boosty" href="https://boosty.to/neyro_kosmos/showcase" target="_blank" rel="noopener">Boosty</a></div>
+        </article>
+        <article class="nk-card nk-bundle">
+          <span class="nk-badge nk-badge-gold">Комплект 3 в 1</span>
+          <h3>Чайная на краю причала (3 книги в 1)</h3>
+          <div class="nk-meta">Полная трилогия · EPUB, FB2, PDF</div>
+          <div class="nk-price">199 ₽ <s>790 ₽</s></div>
+          <div class="nk-actions"><a class="nk-btn nk-btn-ym" href="https://market.yandex.ru/business--neirokosmos/217164337" target="_blank" rel="noopener">Яндекс Маркет</a><a class="nk-btn nk-btn-boosty" href="https://boosty.to/neyro_kosmos/showcase" target="_blank" rel="noopener">Boosty</a></div>
+        </article>
+        </div>
+      </div>
+
+      <div style="margin-top:28px;">
+        <h3 style="margin:0 0 6px;font-size:21px;">Цикл III · «Маяк и ночной поезд» (12+)</h3>
+        <p style="margin:0 0 14px;color:var(--muted);font-size:14px;">Третье расследование Киры Вороновой: старый маяк, ночной поезд и пропавшие следы.</p>
+        <div class="nk-grid">
+        <article class="nk-card">
+          <span class="nk-badge ">12+ · Прямая ссылка</span>
+          <h3>Билет на ночной поезд</h3>
+          <div class="nk-meta">Книга 7 · Уютный детектив · EPUB, FB2, PDF</div>
+          <div class="nk-price">29 ₽ <s>190 ₽</s></div>
+          <div class="nk-actions"><a class="nk-btn nk-btn-ym" href="https://market.yandex.ru/card/-/264236900847267840?businessId=217164337" target="_blank" rel="noopener">Яндекс Маркет</a><a class="nk-btn nk-btn-boosty" href="https://boosty.to/neyro_kosmos/showcase" target="_blank" rel="noopener">Boosty</a></div>
+        </article>
+        <article class="nk-card">
+          <span class="nk-badge ">12+</span>
+          <h3>Компас без стекла</h3>
+          <div class="nk-meta">Книга 8 · Уютный детектив · EPUB, FB2, PDF</div>
+          <div class="nk-price">59 ₽ <s>390 ₽</s></div>
+          <div class="nk-actions"><a class="nk-btn nk-btn-ym" href="https://market.yandex.ru/business--neirokosmos/217164337" target="_blank" rel="noopener">Яндекс Маркет</a><a class="nk-btn nk-btn-boosty" href="https://boosty.to/neyro_kosmos/showcase" target="_blank" rel="noopener">Boosty</a></div>
+        </article>
+        <article class="nk-card">
+          <span class="nk-badge ">12+</span>
+          <h3>Третий замок</h3>
+          <div class="nk-meta">Книга 9 · Уютный детектив · EPUB, FB2, PDF</div>
+          <div class="nk-price">59 ₽ <s>390 ₽</s></div>
+          <div class="nk-actions"><a class="nk-btn nk-btn-ym" href="https://market.yandex.ru/business--neirokosmos/217164337" target="_blank" rel="noopener">Яндекс Маркет</a><a class="nk-btn nk-btn-boosty" href="https://boosty.to/neyro_kosmos/showcase" target="_blank" rel="noopener">Boosty</a></div>
+        </article>
+        <article class="nk-card nk-bundle">
+          <span class="nk-badge nk-badge-gold">Комплект 3 в 1 · Прямая ссылка</span>
+          <h3>Маяк и ночной поезд (3 книги в 1)</h3>
+          <div class="nk-meta">Полная трилогия · EPUB, FB2, PDF</div>
+          <div class="nk-price">199 ₽ <s>790 ₽</s></div>
+          <div class="nk-actions"><a class="nk-btn nk-btn-ym" href="https://market.yandex.ru/card/-/264239452422430720?businessId=217164337" target="_blank" rel="noopener">Яндекс Маркет</a><a class="nk-btn nk-btn-boosty" href="https://boosty.to/neyro_kosmos/showcase" target="_blank" rel="noopener">Boosty</a></div>
+        </article>
+        </div>
+      </div>
+
+      <div style="margin-top:28px;">
+        <h3 style="margin:0 0 6px;font-size:21px;">Цикл IV · «Ладожская пристань» (12+)</h3>
+        <p style="margin:0 0 14px;color:var(--muted);font-size:14px;">Финальный цикл вселенной «Четыре поста»: шхеры Ладоги, туман и разгадка четвёртого поста.</p>
+        <div class="nk-grid">
+        <article class="nk-card">
+          <span class="nk-badge ">12+</span>
+          <h3>Пуговица номер десять</h3>
+          <div class="nk-meta">Книга 10 · Уютный детектив · EPUB, FB2, PDF</div>
+          <div class="nk-price">29 ₽ <s>190 ₽</s></div>
+          <div class="nk-actions"><a class="nk-btn nk-btn-ym" href="https://market.yandex.ru/business--neirokosmos/217164337" target="_blank" rel="noopener">Яндекс Маркет</a><a class="nk-btn nk-btn-boosty" href="https://boosty.to/neyro_kosmos/showcase" target="_blank" rel="noopener">Boosty</a></div>
+        </article>
+        <article class="nk-card">
+          <span class="nk-badge ">12+</span>
+          <h3>Туман над шхерами</h3>
+          <div class="nk-meta">Книга 11 · Уютный детектив · EPUB, FB2, PDF</div>
+          <div class="nk-price">59 ₽ <s>390 ₽</s></div>
+          <div class="nk-actions"><a class="nk-btn nk-btn-ym" href="https://market.yandex.ru/business--neirokosmos/217164337" target="_blank" rel="noopener">Яндекс Маркет</a><a class="nk-btn nk-btn-boosty" href="https://boosty.to/neyro_kosmos/showcase" target="_blank" rel="noopener">Boosty</a></div>
+        </article>
+        <article class="nk-card">
+          <span class="nk-badge ">12+</span>
+          <h3>Четвёртый пост</h3>
+          <div class="nk-meta">Книга 12 · Финал вселенной · EPUB, FB2, PDF</div>
+          <div class="nk-price">59 ₽ <s>390 ₽</s></div>
+          <div class="nk-actions"><a class="nk-btn nk-btn-ym" href="https://market.yandex.ru/business--neirokosmos/217164337" target="_blank" rel="noopener">Яндекс Маркет</a><a class="nk-btn nk-btn-boosty" href="https://boosty.to/neyro_kosmos/showcase" target="_blank" rel="noopener">Boosty</a></div>
+        </article>
+        <article class="nk-card nk-bundle">
+          <span class="nk-badge nk-badge-gold">Комплект 3 в 1</span>
+          <h3>Ладожская пристань (3 книги в 1)</h3>
+          <div class="nk-meta">Полная трилогия · EPUB, FB2, PDF</div>
+          <div class="nk-price">199 ₽ <s>790 ₽</s></div>
+          <div class="nk-actions"><a class="nk-btn nk-btn-ym" href="https://market.yandex.ru/business--neirokosmos/217164337" target="_blank" rel="noopener">Яндекс Маркет</a><a class="nk-btn nk-btn-boosty" href="https://boosty.to/neyro_kosmos/showcase" target="_blank" rel="noopener">Boosty</a></div>
+        </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="nk-new-section" id="glubina">
+      <div class="nk-section-head">
+        <span class="nk-badge">Научная фантастика · 4 издания</span>
+        <h2>Трилогия «Глубина» («НЕЙРОКОСМОС»)</h2>
+        <p>Отдельные книги и комплект 3-в-1 в форматах EPUB, FB2 и PDF на Яндекс Маркете и на витрине Boosty.</p>
+      </div>
+      <div class="nk-grid">
+        <article class="nk-card">
+          <span class="nk-badge ">12+</span>
+          <h3>Подводный меридиан</h3>
+          <div class="nk-meta">Книга 1 · Научная фантастика · EPUB, FB2, PDF</div>
+          <div class="nk-price">29 ₽ <s>190 ₽</s></div>
+          <div class="nk-actions"><a class="nk-btn nk-btn-ym" href="https://market.yandex.ru/business--neirokosmos/217164337" target="_blank" rel="noopener">Яндекс Маркет</a><a class="nk-btn nk-btn-boosty" href="https://boosty.to/neyro_kosmos/showcase" target="_blank" rel="noopener">Boosty</a></div>
+        </article>
+        <article class="nk-card">
+          <span class="nk-badge ">12+</span>
+          <h3>Полюс тишины</h3>
+          <div class="nk-meta">Книга 2 · Научная фантастика · EPUB, FB2, PDF</div>
+          <div class="nk-price">59 ₽ <s>390 ₽</s></div>
+          <div class="nk-actions"><a class="nk-btn nk-btn-ym" href="https://market.yandex.ru/business--neirokosmos/217164337" target="_blank" rel="noopener">Яндекс Маркет</a><a class="nk-btn nk-btn-boosty" href="https://boosty.to/neyro_kosmos/showcase" target="_blank" rel="noopener">Boosty</a></div>
+        </article>
+        <article class="nk-card">
+          <span class="nk-badge ">12+</span>
+          <h3>Архипелаг рассвета</h3>
+          <div class="nk-meta">Книга 3 · Научная фантастика · EPUB, FB2, PDF</div>
+          <div class="nk-price">59 ₽ <s>390 ₽</s></div>
+          <div class="nk-actions"><a class="nk-btn nk-btn-ym" href="https://market.yandex.ru/business--neirokosmos/217164337" target="_blank" rel="noopener">Яндекс Маркет</a><a class="nk-btn nk-btn-boosty" href="https://boosty.to/neyro_kosmos/showcase" target="_blank" rel="noopener">Boosty</a></div>
+        </article>
+        <article class="nk-card nk-bundle">
+          <span class="nk-badge nk-badge-gold">Комплект 3 в 1</span>
+          <h3>Нейрокосмос. Глубина (3 книги в 1)</h3>
+          <div class="nk-meta">Полная трилогия · EPUB, FB2, PDF</div>
+          <div class="nk-price">199 ₽ <s>790 ₽</s></div>
+          <div class="nk-actions"><a class="nk-btn nk-btn-ym" href="https://market.yandex.ru/business--neirokosmos/217164337" target="_blank" rel="noopener">Яндекс Маркет</a><a class="nk-btn nk-btn-boosty" href="https://boosty.to/neyro_kosmos/showcase" target="_blank" rel="noopener">Boosty</a></div>
+        </article>
+      </div>
+    </section>
+
+    <section class="nk-new-section" id="ai-practice-boosty">
+      <div class="nk-section-head">
+        <span class="nk-badge">Практика и ИИ · Boosty</span>
+        <h2>Дополнительные книги на Boosty</h2>
+        <p>Практические издания, доступные на витрине проекта Boosty без подписки (разовая покупка).</p>
+      </div>
+      <div class="nk-grid">
+        <article class="nk-card">
+          <span class="nk-badge ">Boosty</span>
+          <h3>ИИ на практике: смешно, странно, полезно</h3>
+          <div class="nk-meta">Практическая книга · Только Boosty</div>
+          <div class="nk-price">290 ₽ </div>
+          <div class="nk-actions"><a class="nk-btn nk-btn-boosty" href="https://boosty.to/neyro_kosmos/showcase" target="_blank" rel="noopener">Boosty</a></div>
+        </article>
+        <article class="nk-card">
+          <span class="nk-badge ">Boosty</span>
+          <h3>500 000 ₽ за 14 дней с искусственным интеллектом</h3>
+          <div class="nk-meta">Практическое руководство · Только Boosty</div>
+          <div class="nk-price">499 ₽ </div>
+          <div class="nk-actions"><a class="nk-btn nk-btn-boosty" href="https://boosty.to/neyro_kosmos/showcase" target="_blank" rel="noopener">Boosty</a></div>
+        </article>
+      </div>
+    </section>
   </main>
 
   <footer>
     <div class="container footer-grid">
-      <div>© 2026 НЕЙРОКОСМОС · Алексей Богатырь (самозанятый, плательщик НПД)</div>
+      <div>© 2027 НЕЙРОКОСМОС · Алексей Богатырь (самозанятый, плательщик НПД)</div>
       <div class="footer-links">
         <a href="mailto:alekseybogatyr211200@gmail.com">alekseybogatyr211200@gmail.com</a>
         <a href="https://vk.ru/neyro_kosmos" target="_blank" rel="noopener">ВКонтакте</a>
